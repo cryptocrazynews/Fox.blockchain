@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="60" y="88" font-size="44" font-weight="900" fill="#2b2320">MAX 推薦碼怎麼填：5 個步驟</text>
+  <text x="60" y="130" font-size="23" fill="#8a7a6d">推薦碼 35d1aa4c，用推薦連結註冊會自動帶入</text>
+  <rect x="60" y="165" width="200" height="250" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="160" cy="215" r="30" fill="#e8722a"/>
+  <text x="160" y="226" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="160" y="292" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">推薦連結註冊</text>
+  <text x="160" y="338" font-size="19" fill="#8a7a6d" text-anchor="middle">開啟 MAX</text>
+  <text x="160" y="366" font-size="19" fill="#8a7a6d" text-anchor="middle">註冊頁</text>
+  <rect x="280" y="165" width="200" height="250" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="380" cy="215" r="30" fill="#e8722a"/>
+  <text x="380" y="226" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="380" y="292" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">手機信箱驗證</text>
+  <text x="380" y="338" font-size="19" fill="#8a7a6d" text-anchor="middle">設定密碼</text>
+  <text x="380" y="366" font-size="19" fill="#8a7a6d" text-anchor="middle">收驗證碼</text>
+  <rect x="500" y="165" width="200" height="250" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="600" cy="215" r="30" fill="#e8722a"/>
+  <text x="600" y="226" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="600" y="292" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">確認推薦碼</text>
+  <text x="600" y="338" font-size="19" fill="#8a7a6d" text-anchor="middle">欄位填入</text>
+  <text x="600" y="366" font-size="19" fill="#8a7a6d" text-anchor="middle">35d1aa4c</text>
+  <rect x="720" y="165" width="200" height="250" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="820" cy="215" r="30" fill="#e8722a"/>
+  <text x="820" y="226" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="820" y="292" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">KYC 與綁銀行</text>
+  <text x="820" y="338" font-size="19" fill="#8a7a6d" text-anchor="middle">兩證件上傳</text>
+  <text x="820" y="366" font-size="19" fill="#8a7a6d" text-anchor="middle">同一天送件</text>
+  <rect x="940" y="165" width="200" height="250" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="1040" cy="215" r="30" fill="#e8722a"/>
+  <text x="1040" y="226" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="1040" y="292" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">開 MAX Token</text>
+  <text x="1040" y="338" font-size="19" fill="#8a7a6d" text-anchor="middle">交易手續費</text>
+  <text x="1040" y="366" font-size="19" fill="#8a7a6d" text-anchor="middle">折扣 30%</text>
+  <rect x="60" y="440" width="1080" height="160" rx="18" fill="#fff1e4" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="90" y="485" font-size="26" font-weight="700" fill="#e8722a">忘了填？App 內補填</text>
+  <text x="90" y="527" font-size="23" fill="#2b2320">使用者 ＞ 分享推薦連結 ＞ 設定推薦人 ＞ 輸入 35d1aa4c ＞ 送出</text>
+  <text x="90" y="568" font-size="20" fill="#8a7a6d">只能綁比你早註冊的人，送出後不能改；8 折期限仍從註冊日起算 6 個月</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

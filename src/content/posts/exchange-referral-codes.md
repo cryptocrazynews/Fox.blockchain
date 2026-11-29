@@ -75,6 +75,8 @@ MAX Token 折抵的比例，依另一篇 [如何使用 MAX Token 折抵手續費
 
 兩個折扣相乘：0.8 × 0.7 = 0.56，等於交易手續費約省 44%。這也是為什麼我說「省 60%」的寫法過期了，那是用舊版 MAX Token 5 折去算的。MAX 的出入金、信託與費率細節，可以看 [MAX 交易所評價](/posts/max-intro/)。
 
+延伸閱讀：[MAX 推薦碼 35d1aa4c 完整說明，含最新費率試算與補填步驟](/posts/max-referral-code/)
+
 ### 幣託推薦碼 9066419187：通過 Level 2 起 180 天 20% 獎勵
 
 依幣託官方 [推薦獎勵活動頁](https://www.bitopro.com/ns/referral/event)，原文是：「被推薦人如為尚未完成 Level 2 驗證的新戶，可於通過 Level 2 驗證起，享 180 天交易手續費 20% 獎勵。」
