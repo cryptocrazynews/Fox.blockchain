@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="60" y="88" font-size="44" font-weight="900" fill="#2b2320">看盤軟體怎麼選：先看你看什麼市場</text>
+  <text x="60" y="130" font-size="23" fill="#8a7a6d">不用全有全無，依市場拆開用最省</text>
+  <rect x="60" y="165" width="530" height="190" rx="18" fill="#ffffff" stroke="#e8722a" stroke-width="2.5"/>
+  <text x="88" y="215" font-size="26" font-weight="700" fill="#2b2320">只看加密貨幣</text>
+  <text x="88" y="273" font-size="30" font-weight="900" fill="#e8722a">OpenMarket ＋ Velo</text>
+  <text x="88" y="317" font-size="19" fill="#8a7a6d">畫線多圖用前者，資金費率與清算看後者</text>
+  <rect x="610" y="165" width="530" height="190" rx="18" fill="#ffffff" stroke="#e8722a" stroke-width="2.5"/>
+  <text x="638" y="215" font-size="26" font-weight="700" fill="#2b2320">看美股波段</text>
+  <text x="638" y="273" font-size="30" font-weight="900" fill="#e8722a">OpenMarket 免費版</text>
+  <text x="638" y="317" font-size="19" fill="#8a7a6d">免費延遲 10 到 15 分鐘，日線週線不影響</text>
+  <rect x="60" y="380" width="530" height="190" rx="18" fill="#ffffff" stroke="#2b2320" stroke-width="2.5"/>
+  <text x="88" y="430" font-size="26" font-weight="700" fill="#2b2320">看台股、台指期</text>
+  <text x="88" y="488" font-size="30" font-weight="900" fill="#2b2320">TradingView 或券商</text>
+  <text x="88" y="532" font-size="19" fill="#8a7a6d">OpenMarket、Velo 目前都沒有台股</text>
+  <rect x="610" y="380" width="530" height="190" rx="18" fill="#ffffff" stroke="#2b2320" stroke-width="2.5"/>
+  <text x="638" y="430" font-size="26" font-weight="700" fill="#2b2320">Pine 腳本、Webhook</text>
+  <text x="638" y="488" font-size="30" font-weight="900" fill="#2b2320">留在付費 TradingView</text>
+  <text x="638" y="532" font-size="19" fill="#8a7a6d">選年繳最多省 17%，在網頁版結帳</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

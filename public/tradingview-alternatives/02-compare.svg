@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="40" y="78" font-size="42" font-weight="900" fill="#2b2320">三款看盤工具並排比較</text>
+  <text x="40" y="116" font-size="22" fill="#8a7a6d">TradingView 免費版 vs OpenMarket 免費版 vs Velo</text>
+  <rect x="40" y="138" width="1120" height="50" rx="12" fill="#e8722a"/>
+  <text x="60" y="171" font-size="20" font-weight="700" fill="#ffffff">項目</text>
+  <text x="430" y="171" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">TradingView 免費</text>
+  <text x="728" y="171" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">OpenMarket 免費</text>
+  <text x="1010" y="171" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Velo</text>
+  <rect x="40" y="196" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="226" font-size="19" font-weight="700" fill="#2b2320">一個畫面幾張圖</text>
+  <text x="430" y="226" font-size="19" fill="#8a7a6d" text-anchor="middle">1 張</text>
+  <text x="728" y="226" font-size="19" fill="#2b2320" text-anchor="middle">16 張</text>
+  <text x="1010" y="226" font-size="19" fill="#2b2320" text-anchor="middle">最多 16 窗格</text>
+  <rect x="40" y="246" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="276" font-size="19" font-weight="700" fill="#2b2320">指標</text>
+  <text x="430" y="276" font-size="19" fill="#8a7a6d" text-anchor="middle">每張圖 2 個</text>
+  <text x="728" y="276" font-size="19" fill="#2b2320" text-anchor="middle">經典不限，自訂 3 個</text>
+  <text x="1010" y="276" font-size="19" fill="#2b2320" text-anchor="middle">內建衍生品指標</text>
+  <rect x="40" y="296" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="326" font-size="19" font-weight="700" fill="#2b2320">價格快訊</text>
+  <text x="430" y="326" font-size="19" fill="#8a7a6d" text-anchor="middle">3 個，1 個月過期</text>
+  <text x="728" y="326" font-size="19" fill="#2b2320" text-anchor="middle">200 個</text>
+  <text x="1010" y="326" font-size="19" fill="#2b2320" text-anchor="middle">有，需登入</text>
+  <rect x="40" y="346" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="376" font-size="19" font-weight="700" fill="#2b2320">訂單流、熱圖</text>
+  <text x="430" y="376" font-size="19" fill="#8a7a6d" text-anchor="middle">要付費</text>
+  <text x="728" y="376" font-size="19" fill="#2b2320" text-anchor="middle">免費（深度精簡）</text>
+  <text x="1010" y="376" font-size="19" fill="#2b2320" text-anchor="middle">Hyperliquid 熱圖</text>
+  <rect x="40" y="396" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="426" font-size="19" font-weight="700" fill="#2b2320">資金費率、未平倉</text>
+  <text x="430" y="426" font-size="19" fill="#8a7a6d" text-anchor="middle">部分要付費</text>
+  <text x="728" y="426" font-size="19" fill="#2b2320" text-anchor="middle">有清算等工具</text>
+  <text x="1010" y="426" font-size="19" fill="#2b2320" text-anchor="middle">強項</text>
+  <rect x="40" y="446" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="476" font-size="19" font-weight="700" fill="#2b2320">美股</text>
+  <text x="430" y="476" font-size="19" fill="#8a7a6d" text-anchor="middle">有</text>
+  <text x="728" y="476" font-size="19" fill="#2b2320" text-anchor="middle">免費延遲 10 到 15 分</text>
+  <text x="1010" y="476" font-size="19" fill="#2b2320" text-anchor="middle">Trade.xyz 永續合約</text>
+  <rect x="40" y="496" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="526" font-size="19" font-weight="700" fill="#2b2320">台股、台指期</text>
+  <text x="430" y="526" font-size="19" fill="#8a7a6d" text-anchor="middle">有，即時要加購</text>
+  <text x="728" y="526" font-size="19" fill="#2b2320" text-anchor="middle">沒有</text>
+  <text x="1010" y="526" font-size="19" fill="#2b2320" text-anchor="middle">沒有</text>
+  <rect x="40" y="546" width="1120" height="44" rx="10" fill="#ffffff" stroke="#f2c9a3" stroke-width="1.5"/>
+  <text x="60" y="576" font-size="19" font-weight="700" fill="#2b2320">手機 App</text>
+  <text x="430" y="576" font-size="19" fill="#8a7a6d" text-anchor="middle">iOS、Android</text>
+  <text x="728" y="576" font-size="19" fill="#2b2320" text-anchor="middle">Android，iOS 測試</text>
+  <text x="1010" y="576" font-size="19" fill="#2b2320" text-anchor="middle">無原生 App</text>
+  <text x="40" y="618" font-size="18" fill="#8a7a6d">以官方文件為主，部分引用第三方評測，平台隨時調整</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
