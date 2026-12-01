@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="50" y="72" font-size="42" font-weight="900" fill="#2b2320">推薦獎勵能拿多少？每月交易試算</text>
+<text x="50" y="110" font-size="22" fill="#8a7a6d">全部吃單 0.2%、有開 BITO 折抵；1 USDT 約 32 元粗估，180 天以 6 個月計</text>
+<rect x="50" y="140" width="1100" height="440" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="50" y="140" width="1100" height="70" rx="20" fill="#fdeede"/>
+<rect x="50" y="190" width="1100" height="20" fill="#fdeede"/>
+<g font-size="22" font-weight="700" fill="#2b2320" text-anchor="middle">
+<text x="150" y="184">每月交易</text><text x="330" y="184">原價</text><text x="500" y="184">BITO 折抵後</text><text x="680" y="184">推薦獎勵</text><text x="850" y="184">淨成本</text><text x="1030" y="184">180 天獎勵</text>
+</g>
+<g font-size="26" fill="#2b2320" text-anchor="middle">
+<text x="150" y="275" font-weight="900">10 萬元</text><text x="330" y="275">200 元</text><text x="500" y="275">160 元</text><text x="680" y="275" fill="#e8722a" font-weight="700">32 元</text><text x="850" y="275">128 元</text><text x="1030" y="275" font-weight="700">約 6 USDT</text>
+<text x="150" y="395" font-weight="900">30 萬元</text><text x="330" y="395">600 元</text><text x="500" y="395">480 元</text><text x="680" y="395" fill="#e8722a" font-weight="700">96 元</text><text x="850" y="395">384 元</text><text x="1030" y="395" font-weight="700">約 18 USDT</text>
+<text x="150" y="515" font-weight="900">100 萬元</text><text x="330" y="515">2,000 元</text><text x="500" y="515">1,600 元</text><text x="680" y="515" fill="#e8722a" font-weight="700">320 元</text><text x="850" y="515">1,280 元</text><text x="1030" y="515" font-weight="700">約 60 USDT</text>
+</g>
+<g font-size="18" text-anchor="middle">
+<text x="1030" y="305" fill="#e8722a">未滿 10 USDT 門檻</text>
+<text x="1030" y="425" fill="#8a7a6d">可領</text>
+<text x="1030" y="545" fill="#8a7a6d">可領</text>
+</g>
+<line x1="80" y1="330" x2="1120" y2="330" stroke="#f2c9a3" stroke-width="2"/>
+<line x1="80" y1="450" x2="1120" y2="450" stroke="#f2c9a3" stroke-width="2"/>
+<text x="50" y="620" font-size="18" fill="#8a7a6d">獎勵按實付手續費 20% 估算，實際以帳號內推薦獎勵頁顯示為準</text>
+<text x="1150" y="650" font-size="18" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

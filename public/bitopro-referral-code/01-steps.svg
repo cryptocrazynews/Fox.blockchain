@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="50" y="72" font-size="42" font-weight="900" fill="#2b2320">幣託推薦碼怎麼填：5 個步驟</text>
+<text x="50" y="110" font-size="22" fill="#8a7a6d">推薦碼 9066419187，180 天獎勵從第 4 步通過那天開始計算</text>
+<rect x="50" y="160" width="180" height="260" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="140" cy="210" r="28" fill="#e8722a"/>
+<text x="140" y="221" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">1</text>
+<text x="140" y="285" font-size="26" font-weight="900" fill="#2b2320" text-anchor="middle">推薦連結</text>
+<text x="140" y="335" font-size="19" fill="#2b2320" text-anchor="middle">開啟註冊頁</text>
+<text x="140" y="370" font-size="19" fill="#2b2320" text-anchor="middle" font-weight="400">推薦碼自動帶入</text>
+<path d="M236 290 l38 0 m-12 -10 l12 10 l-12 10" stroke="#f0a35e" stroke-width="4" fill="none"/>
+<rect x="280" y="160" width="180" height="260" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="370" cy="210" r="28" fill="#e8722a"/>
+<text x="370" y="221" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">2</text>
+<text x="370" y="285" font-size="26" font-weight="900" fill="#2b2320" text-anchor="middle">確認推薦碼</text>
+<text x="370" y="335" font-size="19" fill="#2b2320" text-anchor="middle">送出前看一眼</text>
+<text x="370" y="370" font-size="19" fill="#2b2320" text-anchor="middle" font-weight="700">9066419187</text>
+<path d="M466 290 l38 0 m-12 -10 l12 10 l-12 10" stroke="#f0a35e" stroke-width="4" fill="none"/>
+<rect x="510" y="160" width="180" height="260" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="600" cy="210" r="28" fill="#e8722a"/>
+<text x="600" y="221" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">3</text>
+<text x="600" y="285" font-size="26" font-weight="900" fill="#2b2320" text-anchor="middle">Level 1</text>
+<text x="600" y="335" font-size="19" fill="#2b2320" text-anchor="middle">上傳證件</text>
+<text x="600" y="370" font-size="19" fill="#2b2320" text-anchor="middle" font-weight="400">臉部辨識</text>
+<path d="M696 290 l38 0 m-12 -10 l12 10 l-12 10" stroke="#f0a35e" stroke-width="4" fill="none"/>
+<rect x="740" y="160" width="180" height="260" rx="20" fill="#e8722a" stroke="#e8722a" stroke-width="2"/>
+<circle cx="830" cy="210" r="28" fill="#ffffff"/>
+<text x="830" y="221" font-size="30" font-weight="900" fill="#e8722a" text-anchor="middle">4</text>
+<text x="830" y="285" font-size="26" font-weight="900" fill="#ffffff" text-anchor="middle">Level 2</text>
+<text x="830" y="335" font-size="19" fill="#ffffff" text-anchor="middle">綁同名銀行</text>
+<text x="830" y="370" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="400">180 天起算</text>
+<path d="M926 290 l38 0 m-12 -10 l12 10 l-12 10" stroke="#f0a35e" stroke-width="4" fill="none"/>
+<rect x="970" y="160" width="180" height="260" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="1060" cy="210" r="28" fill="#e8722a"/>
+<text x="1060" y="221" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1060" y="285" font-size="26" font-weight="900" fill="#2b2320" text-anchor="middle">開啟折抵</text>
+<text x="1060" y="335" font-size="19" fill="#2b2320" text-anchor="middle">BITO 折抵</text>
+<text x="1060" y="370" font-size="19" fill="#2b2320" text-anchor="middle" font-weight="400">雙重驗證</text>
+<rect x="50" y="460" width="1100" height="130" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="510" font-size="24" font-weight="900" fill="#e8722a">小狐狸提醒</text>
+<text x="80" y="550" font-size="20" fill="#2b2320">官方活動頁沒有寫補填規則，註冊時一定要確認推薦碼欄位有字。</text>
+<text x="80" y="578" font-size="20" fill="#2b2320">Level 2 跟第一筆交易安排在同一週，180 天才不會白白流掉。</text>
+<text x="1150" y="645" font-size="18" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
