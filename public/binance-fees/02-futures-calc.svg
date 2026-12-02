@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="600" y="72" font-size="44" font-weight="900" fill="#2b2320" text-anchor="middle">合約手續費試算：1,000 USDT 開 10 倍</text>
+  <text x="600" y="110" font-size="23" fill="#8a7a6d" text-anchor="middle">名目價值 10,000 USDT，掛單 0.02%、吃單 0.05%，開倉平倉各收一次</text>
+  <rect x="60" y="140" width="1080" height="56" rx="14" fill="#e8722a"/>
+  <text x="90" y="177" font-size="23" font-weight="700" fill="#ffffff">下單方式</text>
+  <text x="560" y="177" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">開倉</text>
+  <text x="700" y="177" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">平倉</text>
+  <text x="850" y="177" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">來回合計</text>
+  <text x="1030" y="177" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">開 BNB 後</text>
+  <rect x="60" y="206" width="1080" height="64" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="90" y="247" font-size="22" fill="#2b2320">市價開、市價平（吃單＋吃單）</text>
+  <text x="560" y="247" font-size="24" fill="#2b2320" text-anchor="middle">5</text>
+  <text x="700" y="247" font-size="24" fill="#2b2320" text-anchor="middle">5</text>
+  <text x="850" y="247" font-size="26" font-weight="900" fill="#e8722a" text-anchor="middle">10 USDT</text>
+  <text x="1030" y="247" font-size="24" fill="#2b2320" text-anchor="middle">9 USDT</text>
+  <rect x="60" y="280" width="1080" height="64" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="90" y="321" font-size="22" fill="#2b2320">限價開、市價平（掛單＋吃單）</text>
+  <text x="560" y="321" font-size="24" fill="#2b2320" text-anchor="middle">2</text>
+  <text x="700" y="321" font-size="24" fill="#2b2320" text-anchor="middle">5</text>
+  <text x="850" y="321" font-size="26" font-weight="900" fill="#e8722a" text-anchor="middle">7 USDT</text>
+  <text x="1030" y="321" font-size="24" fill="#2b2320" text-anchor="middle">6.3 USDT</text>
+  <rect x="60" y="354" width="1080" height="64" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="90" y="395" font-size="22" fill="#2b2320">限價開、限價平（掛單＋掛單）</text>
+  <text x="560" y="395" font-size="24" fill="#2b2320" text-anchor="middle">2</text>
+  <text x="700" y="395" font-size="24" fill="#2b2320" text-anchor="middle">2</text>
+  <text x="850" y="395" font-size="26" font-weight="900" fill="#e8722a" text-anchor="middle">4 USDT</text>
+  <text x="1030" y="395" font-size="24" fill="#2b2320" text-anchor="middle">3.6 USDT</text>
+  <rect x="60" y="440" width="525" height="170" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="90" y="485" font-size="24" font-weight="700" fill="#e8722a">市價進出一趟</text>
+  <text x="90" y="535" font-size="34" font-weight="900" fill="#2b2320">吃掉保證金 1%</text>
+  <text x="90" y="580" font-size="19" fill="#8a7a6d">一天來回 3 次，一個月就很可觀</text>
+  <rect x="615" y="440" width="525" height="170" rx="18" fill="#fff3e6" stroke="#f0a35e" stroke-width="2"/>
+  <text x="645" y="485" font-size="24" font-weight="700" fill="#e8722a">再加資金費率（每期 0.01% 時）</text>
+  <text x="645" y="535" font-size="34" font-weight="900" fill="#2b2320">抱 7 天約 21 USDT</text>
+  <text x="645" y="580" font-size="19" fill="#8a7a6d">每 8 小時 1 USDT，實際費率會浮動</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="600" y="72" font-size="44" font-weight="900" fill="#2b2320" text-anchor="middle">幣安省錢順序：7 步照做</text>
+  <text x="600" y="110" font-size="23" fill="#8a7a6d" text-anchor="middle">由上往下，越前面越有感、越容易做到</text>
+  <rect x="60" y="135" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="110" cy="185" r="30" fill="#e8722a"/>
+  <text x="110" y="196" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="160" y="179" font-size="25" font-weight="700" fill="#2b2320">註冊填推薦碼 38825428</text>
+  <text x="160" y="213" font-size="19" fill="#8a7a6d">回饋比例以註冊頁為準，事後補填很難</text>
+  <rect x="620" y="135" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="670" cy="185" r="30" fill="#e8722a"/>
+  <text x="670" y="196" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="720" y="179" font-size="25" font-weight="700" fill="#2b2320">開啟 BNB 折抵</text>
+  <text x="720" y="213" font-size="19" fill="#8a7a6d">現貨帳戶留 BNB，現貨省 25%</text>
+  <rect x="60" y="250" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="110" cy="300" r="30" fill="#e8722a"/>
+  <text x="110" y="311" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="160" y="294" font-size="25" font-weight="700" fill="#2b2320">合約帳戶也放 BNB</text>
+  <text x="160" y="328" font-size="19" fill="#8a7a6d">U 本位合約再省 10%</text>
+  <rect x="620" y="250" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="670" cy="300" r="30" fill="#e8722a"/>
+  <text x="670" y="311" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="720" y="294" font-size="25" font-weight="700" fill="#2b2320">合約用限價單</text>
+  <text x="720" y="328" font-size="19" fill="#8a7a6d">掛單 0.02% 對吃單 0.05%</text>
+  <rect x="60" y="365" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="110" cy="415" r="30" fill="#e8722a"/>
+  <text x="110" y="426" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="160" y="409" font-size="25" font-weight="700" fill="#2b2320">少抱合約，看資金費率</text>
+  <text x="160" y="443" font-size="19" fill="#8a7a6d">長期持有用現貨買</text>
+  <rect x="620" y="365" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="670" cy="415" r="30" fill="#e8722a"/>
+  <text x="670" y="426" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="720" y="409" font-size="25" font-weight="700" fill="#2b2320">提幣選便宜鏈</text>
+  <text x="720" y="443" font-size="19" fill="#8a7a6d">固定費，合併提領最省</text>
+  <rect x="60" y="480" width="520" height="100" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="110" cy="530" r="30" fill="#e8722a"/>
+  <text x="110" y="541" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">7</text>
+  <text x="160" y="524" font-size="25" font-weight="700" fill="#2b2320">大額不用閃兌</text>
+  <text x="160" y="558" font-size="19" fill="#8a7a6d">先比現貨價，差超過 0.1% 改用現貨</text>
+  <rect x="620" y="480" width="520" height="100" rx="18" fill="#fff3e6" stroke="#f0a35e" stroke-width="2"/>
+  <text x="650" y="522" font-size="22" font-weight="700" fill="#e8722a">為什麼沒有「升 VIP」？</text>
+  <text x="650" y="556" font-size="19" fill="#8a7a6d">VIP 1 要 30 天現貨交易 100 萬美元，散戶不實際</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
