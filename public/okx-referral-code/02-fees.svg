@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="70" y="95" font-size="44" font-weight="900" fill="#2b2320">OKX 手續費 <tspan fill="#e8722a">2026 最新</tspan></text>
+  <text x="70" y="138" font-size="23" fill="#8a7a6d">標準交易對費率，2026 年 8 月 14 日生效，實際以登入後顯示為準</text>
+  <rect x="70" y="165" width="620" height="300" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <rect x="70" y="165" width="620" height="56" rx="18" fill="#f0a35e"/>
+  <rect x="70" y="200" width="620" height="21" fill="#f0a35e"/>
+  <text x="95" y="202" font-size="22" font-weight="700" fill="#ffffff">等級</text>
+  <text x="330" y="202" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">現貨 掛單／吃單</text>
+  <text x="560" y="202" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">合約 掛單／吃單</text>
+  <text x="95" y="270" font-size="24" font-weight="700" fill="#2b2320">一般用戶</text>
+  <text x="330" y="270" font-size="24" font-weight="700" fill="#e8722a" text-anchor="middle">0.08%／0.1%</text>
+  <text x="560" y="270" font-size="24" font-weight="700" fill="#e8722a" text-anchor="middle">0.02%／0.05%</text>
+  <line x1="90" y1="295" x2="670" y2="295" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="95" y="335" font-size="24" fill="#2b2320">VIP 1</text>
+  <text x="330" y="335" font-size="24" fill="#2b2320" text-anchor="middle">0.0675%／0.08%</text>
+  <text x="560" y="335" font-size="24" fill="#2b2320" text-anchor="middle">0.016%／0.045%</text>
+  <line x1="90" y1="360" x2="670" y2="360" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="95" y="400" font-size="24" fill="#2b2320">VIP 2</text>
+  <text x="330" y="400" font-size="24" fill="#2b2320" text-anchor="middle">0.06%／0.07%</text>
+  <text x="560" y="400" font-size="24" fill="#2b2320" text-anchor="middle">0.015%／0.036%</text>
+  <text x="95" y="447" font-size="19" fill="#8a7a6d">VIP 1 門檻：資產 10 萬美元，或 30 天現貨量 100 萬美元</text>
+  <rect x="720" y="165" width="410" height="300" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="745" y="210" font-size="24" font-weight="700" fill="#2b2320">合約試算</text>
+  <text x="745" y="248" font-size="20" fill="#8a7a6d">本金 1,000 USDT 開 10 倍</text>
+  <text x="745" y="278" font-size="20" fill="#8a7a6d">名目價值 10,000 USDT</text>
+  <text x="745" y="325" font-size="21" fill="#2b2320">一進一出都吃單</text>
+  <text x="1105" y="325" font-size="28" font-weight="700" fill="#e8722a" text-anchor="end">10 USDT</text>
+  <text x="745" y="372" font-size="21" fill="#2b2320">一進一出都掛單</text>
+  <text x="1105" y="372" font-size="28" font-weight="700" fill="#e8722a" text-anchor="end">4 USDT</text>
+  <line x1="745" y1="395" x2="1105" y2="395" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="745" y="432" font-size="19" fill="#8a7a6d">每月進出 10 次：100 對 40 USDT</text>
+  <rect x="70" y="490" width="1060" height="120" rx="18" fill="#fff3e8" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="95" y="535" font-size="24" font-weight="700" fill="#2b2320">OKB 不能折抵交易手續費，持有 OKB 也不影響等級</text>
+  <text x="95" y="575" font-size="21" fill="#8a7a6d">手續費從成交的幣裡扣，等級只看資產或 30 天交易量，每天 04:00 到 06:00 更新</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
