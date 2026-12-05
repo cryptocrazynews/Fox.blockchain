@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="70" y="95" font-size="44" font-weight="900" fill="#2b2320">Gate 邀請盲盒 <tspan fill="#e8722a">要交易多少</tspan></text>
+  <text x="70" y="138" font-size="23" fill="#8a7a6d">繁中活動頁版本：被推薦人現貨加合約累積交易量，雙方各得一盒，只取最高一檔</text>
+  <rect x="70" y="390" width="320" height="90" rx="14" fill="#f0a35e" opacity="0.55"/>
+  <rect x="440" y="300" width="320" height="180" rx="14" fill="#f0a35e" opacity="0.8"/>
+  <rect x="810" y="200" width="320" height="280" rx="14" fill="#e8722a"/>
+  <text x="230" y="370" font-size="24" fill="#2b2320" text-anchor="middle">累積 1 萬 USDT</text>
+  <text x="230" y="446" font-size="30" font-weight="900" fill="#2b2320" text-anchor="middle">最高 100</text>
+  <text x="600" y="280" font-size="24" fill="#2b2320" text-anchor="middle">累積 5 萬 USDT</text>
+  <text x="600" y="400" font-size="34" font-weight="900" fill="#ffffff" text-anchor="middle">最高 500</text>
+  <text x="970" y="180" font-size="24" fill="#2b2320" text-anchor="middle">累積 10 萬 USDT</text>
+  <text x="970" y="350" font-size="38" font-weight="900" fill="#ffffff" text-anchor="middle">最高 1,000</text>
+  <line x1="70" y1="482" x2="1130" y2="482" stroke="#f2c9a3" stroke-width="3"/>
+  <rect x="70" y="505" width="520" height="115" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="95" y="545" font-size="23" font-weight="700" fill="#2b2320">盲盒內容：金額隨機，不是現金</text>
+  <text x="95" y="585" font-size="19" fill="#8a7a6d">抵用券、合約體驗金、返還券、倉位體驗券</text>
+  <rect x="610" y="505" width="520" height="115" rx="18" fill="#fff3e8" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="635" y="545" font-size="23" font-weight="700" fill="#2b2320">刷到第一檔要付多少手續費</text>
+  <text x="635" y="585" font-size="19" fill="#8a7a6d">現貨吃單約 10 USDT，合約掛單約 2 USDT</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

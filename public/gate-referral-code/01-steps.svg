@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="70" y="95" font-size="44" font-weight="900" fill="#2b2320">Gate 推薦碼 <tspan fill="#e8722a">怎麼填</tspan></text>
+  <text x="70" y="138" font-size="23" fill="#8a7a6d">註冊 5 步驟，第 2 步和第 5 步最多人漏掉</text>
+  <rect x="70" y="170" width="200" height="270" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="170" cy="220" r="30" fill="#e8722a"/>
+  <text x="170" y="231" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="170" y="295" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">開推薦連結</text>
+  <text x="170" y="345" font-size="19" fill="#8a7a6d" text-anchor="middle">邀請碼自動帶入</text>
+  <text x="170" y="375" font-size="19" fill="#8a7a6d" text-anchor="middle">點過別人連結</text>
+  <text x="170" y="405" font-size="19" fill="#8a7a6d" text-anchor="middle">建議開無痕視窗</text>
+  <rect x="290" y="170" width="200" height="270" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="390" cy="220" r="30" fill="#e8722a"/>
+  <text x="390" y="231" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="390" y="295" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">確認邀請碼</text>
+  <text x="390" y="345" font-size="19" fill="#8a7a6d" text-anchor="middle">VLEQAFBXVA</text>
+  <text x="390" y="375" font-size="19" fill="#8a7a6d" text-anchor="middle">全大寫英文字母</text>
+  <text x="390" y="405" font-size="19" fill="#8a7a6d" text-anchor="middle">空白就手動填</text>
+  <rect x="510" y="170" width="200" height="270" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="610" cy="220" r="30" fill="#e8722a"/>
+  <text x="610" y="231" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="610" y="295" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">註冊帳號</text>
+  <text x="610" y="345" font-size="19" fill="#8a7a6d" text-anchor="middle">信箱或手機</text>
+  <text x="610" y="375" font-size="19" fill="#8a7a6d" text-anchor="middle">輸入驗證碼</text>
+  <text x="610" y="405" font-size="19" fill="#8a7a6d" text-anchor="middle">設定獨立密碼</text>
+  <rect x="730" y="170" width="200" height="270" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="830" cy="220" r="30" fill="#e8722a"/>
+  <text x="830" y="231" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="830" y="295" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">身分驗證</text>
+  <text x="830" y="345" font-size="19" fill="#8a7a6d" text-anchor="middle">身分證或護照</text>
+  <text x="830" y="375" font-size="19" fill="#8a7a6d" text-anchor="middle">拍照加臉部辨識</text>
+  <text x="830" y="405" font-size="19" fill="#8a7a6d" text-anchor="middle">活動資格必備</text>
+  <rect x="950" y="170" width="200" height="270" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+  <circle cx="1050" cy="220" r="30" fill="#e8722a"/>
+  <text x="1050" y="231" font-size="30" font-weight="900" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="1050" y="295" font-size="24" font-weight="700" fill="#2b2320" text-anchor="middle">報名活動</text>
+  <text x="1050" y="345" font-size="19" fill="#8a7a6d" text-anchor="middle">活動頁點</text>
+  <text x="1050" y="375" font-size="19" fill="#8a7a6d" text-anchor="middle">立即參與</text>
+  <text x="1050" y="405" font-size="19" fill="#8a7a6d" text-anchor="middle">再到去完成</text>
+  <rect x="70" y="475" width="1060" height="125" rx="18" fill="#fff3e8" stroke="#f2c9a3" stroke-width="2"/>
+  <text x="95" y="522" font-size="25" font-weight="700" fill="#2b2320">官方未公開交易所帳號的補綁規則，註冊當下就要填好</text>
+  <text x="95" y="565" font-size="21" fill="#8a7a6d">唯一寫明期限的是 Web3 錢包：建立後 7 天內可綁定。漏填請問客服，以客服回覆為準</text>
+  <text x="1150" y="652" font-size="20" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
