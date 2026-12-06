@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="70" font-size="42" fill="#2b2320" font-weight="bold" text-anchor="start">推薦碼忘了填，照這個順序處理</text>
+<text x="60" y="108" font-size="22" fill="#8a7a6d" font-weight="normal" text-anchor="start">先停手，再確認，最後才補填或改用其他方式降費</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8722a"/></marker></defs><rect x="60" y="140" rx="14" width="330" height="70" fill="#e8722a" stroke="#e8722a" stroke-width="2"/><text x="225.0" y="183.0" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">發現推薦碼忘了填</text>
+<line x1="225" y1="210" x2="225" y2="245" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><rect x="60" y="250" rx="14" width="330" height="80" fill="#ffffff" stroke="#e8722a" stroke-width="2"/><text x="225.0" y="283.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">步驟 1：先停手</text>
+<text x="225.0" y="313.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">不要入金、不要下單</text>
+<line x1="225" y1="330" x2="225" y2="365" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><rect x="60" y="370" rx="14" width="330" height="80" fill="#fff4ea" stroke="#e8722a" stroke-width="2"/><text x="225.0" y="403.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">步驟 2：帳號已經</text>
+<text x="225.0" y="433.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">綁了推薦人嗎？</text>
+<line x1="390" y1="410" x2="460" y2="410" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><text x="425" y="400" font-size="18" fill="#e8722a" font-weight="bold" text-anchor="middle">是</text>
+<rect x="465" y="370" rx="14" width="330" height="80" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/><text x="630.0" y="403.0" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="middle">不能再補</text>
+<text x="630.0" y="433.0" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="middle">推薦關係建立後無法更改</text>
+<line x1="225" y1="450" x2="225" y2="485" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><text x="245" y="475" font-size="18" fill="#e8722a" font-weight="bold" text-anchor="start">否</text>
+<rect x="60" y="490" rx="14" width="330" height="80" fill="#fff4ea" stroke="#e8722a" stroke-width="2"/><text x="225.0" y="523.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">步驟 3：還在</text>
+<text x="225.0" y="553.0" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">補填期限內嗎？</text>
+<line x1="390" y1="530" x2="460" y2="530" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><text x="425" y="520" font-size="18" fill="#e8722a" font-weight="bold" text-anchor="middle">是</text>
+<rect x="465" y="490" rx="14" width="330" height="80" fill="#ffffff" stroke="#e8722a" stroke-width="2"/><text x="630.0" y="523.0" font-size="20" fill="#2b2320" font-weight="bold" text-anchor="middle">到官方頁面或 App 補填</text>
+<text x="630.0" y="553.0" font-size="20" fill="#2b2320" font-weight="bold" text-anchor="middle">送出前確認推薦碼</text>
+<line x1="225" y1="570" x2="225" y2="600" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><line x1="225" y1="600" x2="880" y2="600" stroke="#e8722a" stroke-width="3"/><line x1="880" y1="600" x2="880" y2="575" stroke="#e8722a" stroke-width="3" marker-end="url(#ah)"/><text x="245" y="592" font-size="18" fill="#e8722a" font-weight="bold" text-anchor="start">否</text>
+<rect x="830" y="140" rx="14" width="320" height="190" fill="#fff4ea" stroke="#f2c9a3" stroke-width="2"/><text x="990.0" y="198.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">期限速查</text>
+<text x="990.0" y="228.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">幣安 30 天｜派網 14 天</text>
+<text x="990.0" y="258.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">Bybit 14 天｜MAX 沒寫期限</text>
+<text x="990.0" y="288.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">OKX 註冊後不能加</text>
+<rect x="830" y="370" rx="14" width="320" height="200" fill="#ffffff" stroke="#e8722a" stroke-width="2"/><text x="990.0" y="418.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">超過期限的做法</text>
+<text x="990.0" y="448.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">平台幣折抵、多掛單</text>
+<text x="990.0" y="478.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">交易量大再升 VIP</text>
+<text x="990.0" y="508.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">不要重開帳號</text>
+<text x="990.0" y="538.0" font-size="20" fill="#2b2320" font-weight="normal" text-anchor="middle">不要付費換綁</text>
+<text x="1160" y="655" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

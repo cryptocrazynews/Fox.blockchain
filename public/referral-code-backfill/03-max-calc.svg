@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="70" font-size="42" fill="#2b2320" font-weight="bold" text-anchor="start">MAX 推薦碼晚補，少省多少？</text>
+<text x="60" y="108" font-size="22" fill="#8a7a6d" font-weight="normal" text-anchor="start">假設每月吃單 10 萬元，費率 0.16%，每月手續費 160 元，推薦碼 8 折每月省 32 元</text>
+<rect x="40" y="135" rx="18" width="1120" height="480" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/><line x1="100" y1="540" x2="1100" y2="540" stroke="#f2c9a3" stroke-width="2"/><rect x="165" y="232.79999999999995" width="120" height="307.20000000000005" rx="10" fill="#e8722a"/><text x="225" y="218.79999999999995" font-size="24" fill="#e8722a" font-weight="bold" text-anchor="middle">省 192 元</text>
+<text x="225" y="574" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">註冊當天就填</text>
+<text x="225" y="602" font-size="19" fill="#8a7a6d" font-weight="normal" text-anchor="middle">剩 6 個月 8 折</text>
+<rect x="415" y="335.2" width="120" height="204.8" rx="10" fill="#f0a35e"/><text x="475" y="321.2" font-size="24" fill="#e8722a" font-weight="bold" text-anchor="middle">約省 128 元</text>
+<text x="475" y="574" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">第 2 個月才補</text>
+<text x="475" y="602" font-size="19" fill="#8a7a6d" font-weight="normal" text-anchor="middle">剩 約 4 個月 8 折</text>
+<rect x="665" y="437.6" width="120" height="102.4" rx="10" fill="#f0a35e"/><text x="725" y="423.6" font-size="24" fill="#e8722a" font-weight="bold" text-anchor="middle">約省 64 元</text>
+<text x="725" y="574" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">第 4 個月才補</text>
+<text x="725" y="602" font-size="19" fill="#8a7a6d" font-weight="normal" text-anchor="middle">剩 約 2 個月 8 折</text>
+<text x="975" y="526.0" font-size="24" fill="#8a7a6d" font-weight="bold" text-anchor="middle">省 0 元</text>
+<text x="975" y="574" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="middle">滿 6 個月後補</text>
+<text x="975" y="602" font-size="19" fill="#8a7a6d" font-weight="normal" text-anchor="middle">剩 0 個月 8 折</text>
+<text x="600" y="648" font-size="19" fill="#8a7a6d" font-weight="normal" text-anchor="middle">MAX 官方：補填也有 8 折，但 6 個月從註冊日起算，不是補填日（試算未含 MAX Token 折抵）</text>
+</svg>
