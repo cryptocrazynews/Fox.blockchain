@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="72" font-size="42" fill="#2b2320" font-weight="bold" text-anchor="start">MAX 轉幣安 5 步驟</text>
+<text x="60" y="112" font-size="22" fill="#8a7a6d" font-weight="normal" text-anchor="start">USDT 走 BEP20 或 Polygon，MAX 提領費 0.02 USDT</text>
+<rect x="45" y="150" width="205" height="350" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="147" cy="205" r="32" fill="#e8722a"/>
+<text x="147" y="216" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">1</text>
+<text x="147" y="285" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="middle">先填推薦碼</text>
+<text x="147" y="335" font-size="21" fill="#e8722a" font-weight="bold" text-anchor="middle">幣安 38825428</text>
+<text x="147" y="373" font-size="21" fill="#e8722a" font-weight="bold" text-anchor="middle">MAX 35d1aa4c</text>
+<text x="147" y="411" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">USDT 入金後</text>
+<text x="147" y="449" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">就不能補填</text>
+<path d="M253 317 L267 325 L253 333 Z" fill="#f0a35e"/>
+<rect x="270" y="150" width="205" height="350" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="372" cy="205" r="32" fill="#e8722a"/>
+<text x="372" y="216" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">2</text>
+<text x="372" y="285" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="middle">MAX 買 USDT</text>
+<text x="372" y="335" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">台幣入金</text>
+<text x="372" y="373" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">USDT/TWD 買進</text>
+<text x="372" y="411" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">掛單 0.08%</text>
+<text x="372" y="449" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">吃單 0.16%</text>
+<path d="M478 317 L492 325 L478 333 Z" fill="#f0a35e"/>
+<rect x="495" y="150" width="205" height="350" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="597" cy="205" r="32" fill="#e8722a"/>
+<text x="597" y="216" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">3</text>
+<text x="597" y="285" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="middle">複製幣安地址</text>
+<text x="597" y="335" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">幣安點充值</text>
+<text x="597" y="373" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">幣種選 USDT</text>
+<text x="597" y="411" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">選 BEP20 或</text>
+<text x="597" y="449" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">Polygon POS</text>
+<path d="M703 317 L717 325 L703 333 Z" fill="#f0a35e"/>
+<rect x="720" y="150" width="205" height="350" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="822" cy="205" r="32" fill="#e8722a"/>
+<text x="822" y="216" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">4</text>
+<text x="822" y="285" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="middle">MAX 新增地址</text>
+<text x="822" y="335" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">錢包、USDT、發送</text>
+<text x="822" y="373" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">選同一條鏈</text>
+<text x="822" y="411" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">接收方選境外</text>
+<text x="822" y="449" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">交易所選幣安</text>
+<path d="M928 317 L942 325 L928 333 Z" fill="#f0a35e"/>
+<rect x="945" y="150" width="205" height="350" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="1047" cy="205" r="32" fill="#e8722a"/>
+<text x="1047" y="216" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">5</text>
+<text x="1047" y="285" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="middle">先測試再轉</text>
+<text x="1047" y="335" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">先轉 10 USDT</text>
+<text x="1047" y="373" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">確認幣安到帳</text>
+<text x="1047" y="411" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">同地址同鏈</text>
+<text x="1047" y="449" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="middle">再轉剩下的</text>
+<rect x="45" y="525" width="1105" height="92" rx="16" fill="#fff4ea" stroke="#f2c9a3" stroke-width="2"/>
+<text x="600" y="562" font-size="24" fill="#2b2320" font-weight="bold" text-anchor="middle">時間抓 2 小時：MAX 官方寫處理 1 到 2 小時都屬正常</text>
+<text x="600" y="598" font-size="21" fill="#8a7a6d" font-weight="normal" text-anchor="middle">有開新地址提幣防護的人，新地址要先等 24 小時</text>
+<text x="1160" y="656" font-size="18" fill="#8a7a6d" font-weight="normal" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

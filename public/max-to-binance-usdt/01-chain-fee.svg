@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="72" font-size="42" fill="#2b2320" font-weight="bold" text-anchor="start">MAX 提領 USDT：7 條鏈費用比較</text>
+<text x="60" y="112" font-size="22" fill="#8a7a6d" font-weight="normal" text-anchor="start">MAX 官方 API，2026/12/08 查核，最低提領都是 6 USDT，台幣以 1 USDT 約 33 元估算</text>
+<rect x="40" y="135" width="1120" height="490" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="75" y="172" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="start">MAX 的鏈</text>
+<text x="400" y="172" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="start">提領費</text>
+<text x="620" y="172" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="start">約台幣</text>
+<text x="800" y="172" font-size="20" fill="#8a7a6d" font-weight="bold" text-anchor="start">小狐狸建議</text>
+<rect x="52" y="188" width="1096" height="54" rx="10" fill="#ffe9d6"/>
+<text x="75" y="224" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">BSC-BEP20</text>
+<text x="400" y="224" font-size="23" fill="#e8722a" font-weight="bold" text-anchor="start">0.02 USDT</text>
+<text x="620" y="224" font-size="23" fill="#e8722a" font-weight="bold" text-anchor="start">0.7 元</text>
+<text x="800" y="224" font-size="21" fill="#e8722a" font-weight="bold" text-anchor="start">首選，平常用這條</text>
+<rect x="52" y="249" width="1096" height="54" rx="10" fill="#ffe9d6"/>
+<text x="75" y="285" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Polygon-ERC20</text>
+<text x="400" y="285" font-size="23" fill="#e8722a" font-weight="bold" text-anchor="start">0.02 USDT</text>
+<text x="620" y="285" font-size="23" fill="#e8722a" font-weight="bold" text-anchor="start">0.7 元</text>
+<text x="800" y="285" font-size="21" fill="#e8722a" font-weight="bold" text-anchor="start">首選備案，BSC 維護時用</text>
+<rect x="52" y="310" width="1096" height="54" rx="10" fill="#fffaf5"/>
+<text x="75" y="346" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Avalanche C-Chain</text>
+<text x="400" y="346" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">0 USDT</text>
+<text x="620" y="346" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">0 元</text>
+<text x="800" y="346" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="start">免費，但要核對清楚</text>
+<rect x="52" y="371" width="1096" height="54" rx="10" fill="#fffaf5"/>
+<text x="75" y="407" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Arbitrum-ERC20</text>
+<text x="400" y="407" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">0.11 USDT</text>
+<text x="620" y="407" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">3.6 元</text>
+<text x="800" y="407" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="start">可以，沒必要</text>
+<rect x="52" y="432" width="1096" height="54" rx="10" fill="#fffaf5"/>
+<text x="75" y="468" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Aptos</text>
+<text x="400" y="468" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">0.11 USDT</text>
+<text x="620" y="468" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">3.6 元</text>
+<text x="800" y="468" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="start">可以，沒必要</text>
+<rect x="52" y="493" width="1096" height="54" rx="10" fill="#fffaf5"/>
+<text x="75" y="529" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Ethereum-ERC20</text>
+<text x="400" y="529" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">0.4 USDT</text>
+<text x="620" y="529" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">13 元</text>
+<text x="800" y="529" font-size="21" fill="#2b2320" font-weight="normal" text-anchor="start">不必，除非對方只收這條</text>
+<rect x="52" y="554" width="1096" height="54" rx="10" fill="#f1ece8"/>
+<text x="75" y="590" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">TRON-TRC20</text>
+<text x="400" y="590" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">3 USDT</text>
+<text x="620" y="590" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">99 元</text>
+<text x="800" y="590" font-size="21" fill="#2b2320" font-weight="bold" text-anchor="start">最貴，避開</text>
+<text x="1160" y="656" font-size="18" fill="#8a7a6d" font-weight="normal" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

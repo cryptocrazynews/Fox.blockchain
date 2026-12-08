@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="70" y="165" font-size="62" fill="#2b2320" font-weight="bold" text-anchor="start">MAX 轉幣安教學</text>
+<text x="70" y="245" font-size="62" fill="#e8722a" font-weight="bold" text-anchor="start">USDT 選哪條鏈？</text>
+<text x="72" y="305" font-size="26" fill="#8a7a6d" font-weight="normal" text-anchor="start">最省的鏈、完整步驟、多久到、轉錯怎麼辦</text>
+<rect x="70" y="350" width="430" height="70" rx="35" fill="#e8722a"/>
+<text x="285" y="396" font-size="30" fill="#ffffff" font-weight="bold" text-anchor="middle">幣安推薦碼 38825428</text>
+<text x="72" y="475" font-size="20" fill="#8a7a6d" font-weight="normal" text-anchor="start">MAX 官方 API 核對｜查核日期 2026/12/08</text>
+<rect x="650" y="110" width="490" height="440" rx="22" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="682" y="162" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="start">MAX 提領 USDT 一次多少</text>
+<rect x="682" y="190" width="426" height="66" rx="12" fill="#fff4ea"/>
+<text x="706" y="233" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="start">BEP20</text>
+<text x="1084" y="234" font-size="28" fill="#e8722a" font-weight="bold" text-anchor="end">0.02 USDT</text>
+<rect x="682" y="272" width="426" height="66" rx="12" fill="#fff4ea"/>
+<text x="706" y="315" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="start">Polygon</text>
+<text x="1084" y="316" font-size="28" fill="#e8722a" font-weight="bold" text-anchor="end">0.02 USDT</text>
+<rect x="682" y="354" width="426" height="66" rx="12" fill="#f7f2ed"/>
+<text x="706" y="397" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="start">ERC20</text>
+<text x="1084" y="398" font-size="28" fill="#8a7a6d" font-weight="bold" text-anchor="end">0.4 USDT</text>
+<rect x="682" y="436" width="426" height="66" rx="12" fill="#f7f2ed"/>
+<text x="706" y="479" font-size="26" fill="#2b2320" font-weight="bold" text-anchor="start">TRC20</text>
+<text x="1084" y="480" font-size="28" fill="#8a7a6d" font-weight="bold" text-anchor="end">3 USDT</text>
+<text x="895" y="533" font-size="20" fill="#8a7a6d" font-weight="normal" text-anchor="middle">TRC20 已經是最貴的一條</text>
+<text x="1160" y="656" font-size="18" fill="#8a7a6d" font-weight="normal" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

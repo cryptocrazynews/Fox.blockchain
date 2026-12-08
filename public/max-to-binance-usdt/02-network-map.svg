@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="72" font-size="42" fill="#2b2320" font-weight="bold" text-anchor="start">鏈名對照：MAX 和幣安的寫法不一樣</text>
+<text x="60" y="112" font-size="22" fill="#8a7a6d" font-weight="normal" text-anchor="start">兩邊要選同一條鏈，名字裡都有 ERC20 也不代表一樣</text>
+<text x="80" y="165" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">MAX 的寫法</text>
+<text x="540" y="165" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">幣安充值頁要選</text>
+<text x="975" y="165" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">地址長相</text>
+<rect x="60" y="182" width="370" height="52" rx="12" fill="#ffe9d6" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="217" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">BSC-BEP20</text>
+<path d="M445 208 H500 M488 198 L502 208 L488 218" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="182" width="400" height="52" rx="12" fill="#ffe9d6" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="217" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">BNB Smart Chain（BEP20）</text>
+<text x="975" y="217" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">0x 開頭</text>
+<rect x="60" y="244" width="370" height="52" rx="12" fill="#ffe9d6" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="279" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Polygon-ERC20</text>
+<path d="M445 270 H500 M488 260 L502 270 L488 280" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="244" width="400" height="52" rx="12" fill="#ffe9d6" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="279" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Polygon POS</text>
+<text x="975" y="279" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">0x 開頭</text>
+<rect x="60" y="306" width="370" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="341" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Arbitrum-ERC20</text>
+<path d="M445 332 H500 M488 322 L502 332 L488 342" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="306" width="400" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="341" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Arbitrum One</text>
+<text x="975" y="341" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">0x 開頭</text>
+<rect x="60" y="368" width="370" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="403" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Avalanche C-Chain</text>
+<path d="M445 394 H500 M488 384 L502 394 L488 404" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="368" width="400" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="403" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">AVAX C-Chain</text>
+<text x="975" y="403" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">0x 開頭</text>
+<rect x="60" y="430" width="370" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="465" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Ethereum-ERC20</text>
+<path d="M445 456 H500 M488 446 L502 456 L488 466" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="430" width="400" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="465" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Ethereum（ERC20）</text>
+<text x="975" y="465" font-size="22" fill="#8a7a6d" font-weight="bold" text-anchor="start">0x 開頭</text>
+<rect x="60" y="492" width="370" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="82" y="527" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">TRON-TRC20</text>
+<path d="M445 518 H500 M488 508 L502 518 L488 528" stroke="#e8722a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="492" width="400" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="542" y="527" font-size="23" fill="#2b2320" font-weight="bold" text-anchor="start">Tron（TRC20）</text>
+<text x="975" y="527" font-size="22" fill="#e8722a" font-weight="bold" text-anchor="start">T 開頭</text>
+<rect x="60" y="568" width="1080" height="52" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="600" y="602" font-size="23" fill="#e8722a" font-weight="bold" text-anchor="middle">五條鏈的地址都是 0x 開頭，地址像不代表鏈選對，先轉 10 USDT 測試</text>
+<text x="1160" y="656" font-size="18" fill="#8a7a6d" font-weight="normal" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
