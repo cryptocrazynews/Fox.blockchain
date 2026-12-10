@@ -34,6 +34,8 @@ faqs:
 
 所以我把它一次整理清楚。想直接看各家推薦碼與優惠，請看 [交易所推薦碼總整理](/posts/exchange-referral-codes/)；還在挑交易所的話，先看 [交易所推薦 2026](/posts/crypto-exchange-recommendation/)。
 
+延伸閱讀：還不確定推薦碼到底是什麼、填了會不會多付錢，先看 [交易所推薦碼是什麼？推薦人拿多少一次說清楚](/posts/what-is-referral-code/)。
+
 ## 10 家交易所推薦碼補填規則一覽表
 
 <img src="/referral-code-backfill/01-deadline-table.png" alt="10 家交易所推薦碼補填期限比較圖：MAX 可補但折扣從註冊日起算 6 個月、Crypto.com 交易所 1 年內、幣安 30 天且未入金未交易、派網 14 天且下過單剩 3 天、Bybit 14 天只收聯盟碼、OKX 與 XREX 註冊後不能補、幣託 Gate HOYA BIT 官方未公開" loading="lazy" />

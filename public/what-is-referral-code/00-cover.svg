@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e8722a"/></marker></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+
+<text x="70" y="200" font-size="64" font-weight="700" fill="#2b2320">交易所推薦碼</text>
+<text x="70" y="282" font-size="64" font-weight="700" fill="#e8722a">是什麼？</text>
+<text x="72" y="342" font-size="27" fill="#8a7a6d">填了會多付錢嗎？推薦人拿多少一次說清楚</text>
+<rect x="70" y="392" width="470" height="76" rx="38" fill="#e8722a"/>
+<text x="305" y="443" text-anchor="middle" font-size="34" font-weight="700" fill="#ffffff">幣安推薦碼 38825428</text>
+<text x="72" y="520" font-size="22" fill="#8a7a6d">對照幣安、MAX、OKX、Bybit、XREX 官方說明</text>
+<g>
+<rect x="690" y="120" width="440" height="430" rx="24" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="910" y="178" text-anchor="middle" font-size="26" font-weight="700" fill="#2b2320">你的手續費率</text>
+<rect x="725" y="205" width="175" height="150" rx="16" fill="#fff8f1" stroke="#f2c9a3"/>
+<text x="812" y="245" text-anchor="middle" font-size="22" fill="#8a7a6d">沒填推薦碼</text>
+<text x="812" y="312" text-anchor="middle" font-size="44" font-weight="700" fill="#2b2320">0.1%</text>
+<rect x="920" y="205" width="175" height="150" rx="16" fill="#fdeede" stroke="#e8722a" stroke-width="2"/>
+<text x="1007" y="245" text-anchor="middle" font-size="22" fill="#e8722a">填了推薦碼</text>
+<text x="1007" y="312" text-anchor="middle" font-size="44" font-weight="700" fill="#2b2320">0.1%</text>
+<text x="910" y="405" text-anchor="middle" font-size="30" font-weight="700" fill="#e8722a">填了不會多付錢</text>
+<text x="910" y="450" text-anchor="middle" font-size="21" fill="#2b2320">佣金由交易所從手續費撥出</text>
+<text x="910" y="485" text-anchor="middle" font-size="21" fill="#2b2320">推薦人分你多少，就是你省多少</text>
+<text x="910" y="525" text-anchor="middle" font-size="18" fill="#8a7a6d">以幣安一般用戶現貨費率為例</text>
+</g>
+<text x="1168" y="650" text-anchor="end" font-size="20" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
