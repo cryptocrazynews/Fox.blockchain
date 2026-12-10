@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="50" y="74" font-size="42" fill="#2b2320" font-weight="700" text-anchor="start">台幣出金：什麼時候拿得到錢？</text>
+<text x="50" y="112" font-size="22" fill="#8a7a6d" font-weight="400" text-anchor="start">銀行營業日申請、沒有遇到風控審核的情況，假日順延</text>
+<rect x="50" y="135" width="1100" height="470" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="50" y="135" width="1100" height="70" rx="18" fill="#fdeede"/>
+<rect x="50" y="185" width="1100" height="20" rx="0" fill="#fdeede"/>
+<text x="80" y="178" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">申請時間</text>
+<text x="430" y="178" font-size="24" fill="#2b2320" font-weight="700" text-anchor="middle">MAX 一般銀行</text>
+<text x="690" y="178" font-size="24" fill="#2b2320" font-weight="700" text-anchor="middle">MAX 綁 Bankee</text>
+<text x="975" y="178" font-size="24" fill="#2b2320" font-weight="700" text-anchor="middle">幣託一般銀行</text>
+<text x="80" y="267" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">早上 10 點</text>
+<rect x="312" y="219" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="430" y="253" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">0 到 1 個工作日</text>
+<text x="430" y="283" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">17:00 前匯出</text>
+<rect x="572" y="219" width="236" height="80" rx="12" fill="#e8722a"/>
+<text x="690" y="253" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">當天</text>
+<text x="690" y="283" font-size="20" fill="#ffffff" font-weight="400" text-anchor="middle">15:00 前</text>
+<rect x="845" y="219" width="260" height="80" rx="12" fill="#e8722a"/>
+<text x="975" y="253" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">當天</text>
+<text x="975" y="283" font-size="20" fill="#ffffff" font-weight="400" text-anchor="middle">15:30 前</text>
+<line x1="75" y1="308" x2="1125" y2="308" stroke="#f7e3d0" stroke-width="1"/>
+<text x="80" y="365" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">中午 12 點</text>
+<rect x="312" y="317" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="430" y="351" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">1 到 2 個工作日</text>
+<text x="430" y="381" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">17:00 前匯出</text>
+<rect x="572" y="317" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="690" y="351" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">下個營業日</text>
+<text x="690" y="381" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">9:30 前</text>
+<rect x="845" y="317" width="260" height="80" rx="12" fill="#e8722a"/>
+<text x="975" y="351" font-size="23" fill="#ffffff" font-weight="700" text-anchor="middle">當天</text>
+<text x="975" y="381" font-size="20" fill="#ffffff" font-weight="400" text-anchor="middle">15:30 前</text>
+<line x1="75" y1="406" x2="1125" y2="406" stroke="#f7e3d0" stroke-width="1"/>
+<text x="80" y="463" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">下午 4 點</text>
+<rect x="312" y="415" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="430" y="449" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">1 到 2 個工作日</text>
+<text x="430" y="479" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">17:00 前匯出</text>
+<rect x="572" y="415" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="690" y="449" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">下個營業日</text>
+<text x="690" y="479" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">15:00 前</text>
+<rect x="845" y="415" width="260" height="80" rx="12" fill="#fff4ea"/>
+<text x="975" y="449" font-size="23" fill="#2b2320" font-weight="700" text-anchor="middle">下個營業日</text>
+<text x="975" y="479" font-size="20" fill="#2b2320" font-weight="400" text-anchor="middle">15:30 前</text>
+<line x1="75" y1="504" x2="1125" y2="504" stroke="#f7e3d0" stroke-width="1"/>
+<text x="80" y="561" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">每筆手續費</text>
+<rect x="312" y="513" width="236" height="80" rx="12" fill="#fff4ea"/>
+<text x="430" y="562" font-size="25" fill="#2b2320" font-weight="700" text-anchor="middle">30 元</text>
+<rect x="572" y="513" width="236" height="80" rx="12" fill="#e8722a"/>
+<text x="690" y="562" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">免費</text>
+<rect x="845" y="513" width="260" height="80" rx="12" fill="#fff4ea"/>
+<text x="975" y="562" font-size="25" fill="#2b2320" font-weight="700" text-anchor="middle">30 元</text>
+<text x="50" y="640" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="start">橘色代表當天入帳或免費</text>
+<text x="1150" y="652" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

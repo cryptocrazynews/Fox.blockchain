@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="50" y="74" font-size="42" fill="#2b2320" font-weight="700" text-anchor="start">一年手續費差多少？</text>
+<text x="50" y="112" font-size="22" fill="#8a7a6d" font-weight="400" text-anchor="start">全部吃單、開平台幣折抵、註冊有填推薦碼；幣託已扣可領的推薦獎勵</text>
+<rect x="50" y="138" width="1100" height="144" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="203" font-size="27" fill="#2b2320" font-weight="700" text-anchor="start">每月 10 萬元</text>
+<text x="80" y="242" font-size="23" fill="#e8722a" font-weight="700" text-anchor="start">差 710.4 元</text>
+<text x="345" y="191" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">MAX</text>
+<rect x="360" y="160" width="353" height="44" rx="6" fill="#e8722a"/>
+<text x="727" y="191" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">1,209.6 元</text>
+<text x="345" y="247" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">幣託</text>
+<rect x="360" y="216" width="560" height="44" rx="6" fill="#b9a797"/>
+<text x="934" y="247" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">1,920 元</text>
+<rect x="50" y="296" width="1100" height="144" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="361" font-size="27" fill="#2b2320" font-weight="700" text-anchor="start">每月 30 萬元</text>
+<text x="80" y="400" font-size="23" fill="#e8722a" font-weight="700" text-anchor="start">差 1,555.2 元</text>
+<text x="345" y="349" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">MAX</text>
+<rect x="360" y="318" width="392" height="44" rx="6" fill="#e8722a"/>
+<text x="766" y="349" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">3,628.8 元</text>
+<text x="345" y="405" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">幣託</text>
+<rect x="360" y="374" width="560" height="44" rx="6" fill="#b9a797"/>
+<text x="934" y="405" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">5,184 元</text>
+<rect x="50" y="454" width="1100" height="144" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="519" font-size="27" fill="#2b2320" font-weight="700" text-anchor="start">每月 100 萬元</text>
+<text x="80" y="558" font-size="23" fill="#e8722a" font-weight="700" text-anchor="start">差 5,184 元</text>
+<text x="345" y="507" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">MAX</text>
+<rect x="360" y="476" width="392" height="44" rx="6" fill="#e8722a"/>
+<text x="766" y="507" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">12,096 元</text>
+<text x="345" y="563" font-size="22" fill="#2b2320" font-weight="700" text-anchor="end">幣託</text>
+<rect x="360" y="532" width="560" height="44" rx="6" fill="#b9a797"/>
+<text x="934" y="563" font-size="23" fill="#2b2320" font-weight="700" text-anchor="start">17,280 元</text>
+<text x="50" y="634" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="start">各組長條依該組幣託金額等比例繪製。每月 10 萬元的幣託獎勵未滿 10 USDT，領不到</text>
+<text x="1150" y="652" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

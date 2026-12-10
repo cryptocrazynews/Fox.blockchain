@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="70" y="160" font-size="64" fill="#2b2320" font-weight="700" text-anchor="start">MAX 和幣託</text>
+<text x="70" y="242" font-size="64" fill="#e8722a" font-weight="700" text-anchor="start">哪個好？</text>
+<text x="72" y="300" font-size="28" fill="#8a7a6d" font-weight="400" text-anchor="start">2026 手續費、出金、幣種 8 項比較</text>
+<rect x="70" y="345" width="470" height="66" rx="33" fill="#e8722a"/>
+<text x="305" y="388" font-size="29" fill="#ffffff" font-weight="700" text-anchor="middle">MAX 推薦碼 35d1aa4c</text>
+<rect x="70" y="427" width="470" height="66" rx="33" fill="#e8722a"/>
+<text x="305" y="470" font-size="29" fill="#ffffff" font-weight="700" text-anchor="middle">幣託推薦碼 9066419187</text>
+<text x="72" y="545" font-size="20" fill="#8a7a6d" font-weight="400" text-anchor="start">查核日期 2026/12/09</text>
+<rect x="620" y="100" width="530" height="470" rx="22" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="885" y="160" font-size="34" fill="#2b2320" font-weight="700" text-anchor="middle">MAX</text>
+<text x="1050" y="160" font-size="34" fill="#2b2320" font-weight="700" text-anchor="middle">幣託</text>
+<rect x="645" y="190" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="235" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">吃單手續費</text>
+<text x="885" y="236" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">0.16%</text>
+<text x="1050" y="236" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">0.2%</text>
+<rect x="645" y="278" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="323" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">可買幣種</text>
+<text x="885" y="324" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">52 種</text>
+<text x="1050" y="324" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">19 種</text>
+<rect x="645" y="366" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="411" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">中午申請出金</text>
+<text x="885" y="412" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">1 到 2 天</text>
+<text x="1050" y="412" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">當天</text>
+<rect x="645" y="454" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="499" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">定期定額</text>
+<text x="885" y="500" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">無傳統型</text>
+<text x="1050" y="500" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">100 元起</text>
+<text x="885" y="553" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="middle">橘色代表該項勝出</text>
+<text x="1150" y="652" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

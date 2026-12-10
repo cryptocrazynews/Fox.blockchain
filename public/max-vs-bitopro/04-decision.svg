@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="50" y="74" font-size="42" fill="#2b2320" font-weight="700" text-anchor="start">MAX 和幣託怎麼選？</text>
+<text x="50" y="112" font-size="22" fill="#8a7a6d" font-weight="400" text-anchor="start">看你最在意哪一件事，兩家都開當備援最穩</text>
+<rect x="50" y="140" width="535" height="470" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="50" y="140" width="535" height="80" rx="20" fill="#e8722a"/>
+<rect x="50" y="195" width="535" height="25" rx="0" fill="#e8722a"/>
+<text x="317" y="194" font-size="36" fill="#ffffff" font-weight="700" text-anchor="middle">選 MAX</text>
+<rect x="75" y="240" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="105" cy="268" r="14" fill="#e8722a"/><path d="M98 268 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="277" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">想要比較低的手續費</text>
+<rect x="75" y="308" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="105" cy="336" r="14" fill="#e8722a"/><path d="M98 336 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="345" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">想買更多幣種，有 52 種</text>
+<rect x="75" y="376" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="105" cy="404" r="14" fill="#e8722a"/><path d="M98 404 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="413" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">願意開 Bankee 換免費出金</text>
+<rect x="75" y="444" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="105" cy="472" r="14" fill="#e8722a"/><path d="M98 472 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="481" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">希望有實體門市可以問</text>
+<rect x="127" y="532" width="380" height="58" rx="29" fill="#e8722a"/>
+<text x="317" y="571" font-size="27" fill="#ffffff" font-weight="700" text-anchor="middle">推薦碼 35d1aa4c</text>
+<rect x="615" y="140" width="535" height="470" rx="20" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="615" y="140" width="535" height="80" rx="20" fill="#e8722a"/>
+<rect x="615" y="195" width="535" height="25" rx="0" fill="#e8722a"/>
+<text x="882" y="194" font-size="36" fill="#ffffff" font-weight="700" text-anchor="middle">選幣託</text>
+<rect x="640" y="240" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="670" cy="268" r="14" fill="#e8722a"/><path d="M663 268 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="277" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">想 100 元起定期定額</text>
+<rect x="640" y="308" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="670" cy="336" r="14" fill="#e8722a"/><path d="M663 336 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="345" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">想中午前申請、當天拿台幣</text>
+<rect x="640" y="376" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="670" cy="404" r="14" fill="#e8722a"/><path d="M663 404 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="413" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">單筆出金會超過 100 萬元</text>
+<rect x="640" y="444" width="485" height="56" rx="12" fill="#fff4ea"/>
+<circle cx="670" cy="472" r="14" fill="#e8722a"/><path d="M663 472 l5 6 l10 -11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="481" font-size="25" fill="#2b2320" font-weight="700" text-anchor="start">跑網格，或用全家點數換幣</text>
+<rect x="692" y="532" width="380" height="58" rx="29" fill="#e8722a"/>
+<text x="882" y="571" font-size="27" fill="#ffffff" font-weight="700" text-anchor="middle">推薦碼 9066419187</text>
+<text x="1150" y="652" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
