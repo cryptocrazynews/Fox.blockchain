@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="70" y="160" font-size="64" fill="#2b2320" font-weight="700" text-anchor="start">OKX 和幣安</text>
+<text x="70" y="242" font-size="64" fill="#e8722a" font-weight="700" text-anchor="start">哪個好？</text>
+<text x="72" y="300" font-size="28" fill="#8a7a6d" font-weight="400" text-anchor="start">2026 手續費、幣種、Web3 錢包 9 項比較</text>
+<rect x="70" y="345" width="470" height="66" rx="33" fill="#e8722a"/>
+<text x="305" y="388" font-size="29" fill="#ffffff" font-weight="700" text-anchor="middle">幣安推薦碼 38825428</text>
+<rect x="70" y="427" width="470" height="66" rx="33" fill="#e8722a"/>
+<text x="305" y="470" font-size="29" fill="#ffffff" font-weight="700" text-anchor="middle">OKX 推薦碼 5758217</text>
+<text x="72" y="545" font-size="20" fill="#8a7a6d" font-weight="400" text-anchor="start">查核日期 2026/12/11</text>
+<rect x="620" y="100" width="530" height="470" rx="22" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="885" y="160" font-size="34" fill="#2b2320" font-weight="700" text-anchor="middle">幣安</text>
+<text x="1050" y="160" font-size="34" fill="#2b2320" font-weight="700" text-anchor="middle">OKX</text>
+<rect x="645" y="190" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="235" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">現貨手續費</text>
+<text x="885" y="236" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">0.075%</text>
+<text x="1050" y="236" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">0.08%</text>
+<rect x="645" y="278" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="323" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">可交易幣種</text>
+<text x="885" y="324" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">約 466</text>
+<text x="1050" y="324" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">約 306</text>
+<rect x="645" y="366" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="411" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">Web3 錢包</text>
+<text x="885" y="412" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">MPC</text>
+<text x="1050" y="412" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">100+ 鏈</text>
+<rect x="645" y="454" width="480" height="72" rx="12" fill="#fff4ea"/>
+<text x="665" y="499" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">推薦碼補填</text>
+<text x="885" y="500" font-size="26" fill="#e8722a" font-weight="700" text-anchor="middle">30 天內</text>
+<text x="1050" y="500" font-size="26" fill="#8a7a6d" font-weight="700" text-anchor="middle">不能補</text>
+<text x="885" y="553" font-size="18" fill="#8a7a6d" font-weight="400" text-anchor="middle">橘色代表該項勝出</text>
+<text x="1150" y="655" font-size="18" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

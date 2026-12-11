@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="78" font-size="44" fill="#2b2320" font-weight="700" text-anchor="start">一年手續費試算：幣安 vs OKX</text>
+<text x="62" y="116" font-size="22" fill="#8a7a6d" font-weight="400" text-anchor="start">一般用戶、全部吃單，未計推薦碼回饋，單位 USDT</text>
+<rect x="50" y="140" width="530" height="450" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="190" font-size="28" fill="#2b2320" font-weight="700" text-anchor="start">現貨每月 1 萬 USDT</text>
+<text x="80" y="224" font-size="20" fill="#8a7a6d" font-weight="400" text-anchor="start">幣安 0.1%，BNB 0.075%；OKX 0.1%</text>
+<text x="80" y="292" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">幣安 不開 BNB</text>
+<rect x="80" y="306" width="300" height="34" rx="8" fill="#f0a35e"/>
+<text x="390" y="332" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">120</text>
+<text x="80" y="396" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">幣安 開 BNB</text>
+<rect x="80" y="410" width="225" height="34" rx="8" fill="#e8722a"/>
+<text x="315" y="436" font-size="24" fill="#e8722a" font-weight="700" text-anchor="start">90</text>
+<text x="80" y="500" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">OKX</text>
+<rect x="80" y="514" width="300" height="34" rx="8" fill="#f0a35e"/>
+<text x="390" y="540" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">120</text>
+<rect x="620" y="140" width="530" height="450" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="650" y="190" font-size="28" fill="#2b2320" font-weight="700" text-anchor="start">合約名目每月 10 萬 USDT</text>
+<text x="650" y="224" font-size="20" fill="#8a7a6d" font-weight="400" text-anchor="start">兩家吃單 0.05%，幣安 BNB 再 9 折</text>
+<text x="650" y="292" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">幣安 不開 BNB</text>
+<rect x="650" y="306" width="300" height="34" rx="8" fill="#f0a35e"/>
+<text x="960" y="332" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">600</text>
+<text x="650" y="396" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">幣安 開 BNB</text>
+<rect x="650" y="410" width="270" height="34" rx="8" fill="#e8722a"/>
+<text x="930" y="436" font-size="24" fill="#e8722a" font-weight="700" text-anchor="start">540</text>
+<text x="650" y="500" font-size="20" fill="#2b2320" font-weight="700" text-anchor="start">OKX</text>
+<rect x="650" y="514" width="300" height="34" rx="8" fill="#f0a35e"/>
+<text x="960" y="540" font-size="24" fill="#2b2320" font-weight="700" text-anchor="start">600</text>
+<text x="62" y="625" font-size="20" fill="#8a7a6d" font-weight="400" text-anchor="start">只掛單的話：現貨 OKX 一年 96、幣安開 BNB 90；合約 OKX 240、幣安開 BNB 216</text>
+<text x="1150" y="655" font-size="18" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

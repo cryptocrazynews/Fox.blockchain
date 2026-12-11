@@ -111,3 +111,5 @@ faqs:
 延伸閱讀：[幣安推薦碼 38825428｜2026年11月最新：返佣怎麼算、忘了填怎麼補](/posts/binance-referral-code/)
 
 延伸閱讀：[幣安手續費怎麼算？2026 現貨、合約、提幣、P2P 全拆解](/posts/binance-fees/)
+
+延伸閱讀：[OKX 和幣安哪個好？2026 手續費、幣種、錢包 9 項比較](/posts/okx-vs-binance/)

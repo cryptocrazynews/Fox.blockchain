@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="78" font-size="44" fill="#2b2320" font-weight="700" text-anchor="start">幣安和 OKX 怎麼選？</text>
+<text x="62" y="116" font-size="22" fill="#8a7a6d" font-weight="400" text-anchor="start">只開一家先開幣安，想分散風險就兩家都開</text>
+<rect x="50" y="140" width="530" height="420" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="50" y="140" width="530" height="70" rx="18" fill="#e8722a"/>
+<rect x="50" y="180" width="530" height="30" rx="0" fill="#e8722a"/>
+<text x="315" y="186" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle">選幣安，如果你</text>
+<circle cx="92" cy="254" r="7" fill="#e8722a"/>
+<text x="112" y="262" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">想要最多幣種、最深流動性</text>
+<circle cx="92" cy="310" r="7" fill="#e8722a"/>
+<text x="112" y="318" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">願意放 BNB 換 25% 折扣</text>
+<circle cx="92" cy="366" r="7" fill="#e8722a"/>
+<text x="112" y="374" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">只想開一家境外交易所</text>
+<circle cx="92" cy="422" r="7" fill="#e8722a"/>
+<text x="112" y="430" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">忘了填推薦碼，還在 30 天內</text>
+<rect x="145" y="490" width="340" height="50" rx="25" fill="#fff4ea"/>
+<text x="315" y="523" font-size="24" fill="#e8722a" font-weight="700" text-anchor="middle">推薦碼 38825428</text>
+<rect x="620" y="140" width="530" height="420" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<rect x="620" y="140" width="530" height="70" rx="18" fill="#e8722a"/>
+<rect x="620" y="180" width="530" height="30" rx="0" fill="#e8722a"/>
+<text x="885" y="186" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle">選 OKX，如果你</text>
+<circle cx="662" cy="254" r="7" fill="#e8722a"/>
+<text x="682" y="262" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">想用自託管 Web3 錢包跑多鏈</text>
+<circle cx="662" cy="310" r="7" fill="#e8722a"/>
+<text x="682" y="318" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">資產多交易少，好升 VIP</text>
+<circle cx="662" cy="366" r="7" fill="#e8722a"/>
+<text x="682" y="374" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">習慣掛單，不想囤平台幣</text>
+<circle cx="662" cy="422" r="7" fill="#e8722a"/>
+<text x="682" y="430" font-size="22" fill="#2b2320" font-weight="400" text-anchor="start">已有幣安，想分散風險</text>
+<rect x="715" y="490" width="340" height="50" rx="25" fill="#fff4ea"/>
+<text x="885" y="523" font-size="24" fill="#e8722a" font-weight="700" text-anchor="middle">推薦碼 5758217</text>
+<text x="62" y="610" font-size="22" fill="#2b2320" font-weight="700" text-anchor="start">只想用台幣買比特幣放著：直接用 MAX、幣託等登記名單內的本土交易所</text>
+<text x="1150" y="655" font-size="18" fill="#8a7a6d" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
