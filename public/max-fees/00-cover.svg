@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="990" cy="260" r="180" fill="#ffffff" stroke="#f2c9a3" stroke-width="3"/>
+<text x="990" y="215" font-size="30" font-weight="700" fill="#8a7a6d" text-anchor="middle">吃單</text>
+<text x="990" y="290" font-size="72" font-weight="700" fill="#e8722a" text-anchor="middle">0.16%</text>
+<text x="990" y="345" font-size="24" font-weight="400" fill="#2b2320" text-anchor="middle">最低可到 0.0896%</text>
+<text x="70" y="175" font-size="28" font-weight="700" fill="#e8722a" text-anchor="start">2026年12月最新</text>
+<text x="70" y="265" font-size="64" font-weight="700" fill="#2b2320" text-anchor="start">MAX 手續費</text>
+<text x="70" y="345" font-size="64" font-weight="700" fill="#2b2320" text-anchor="start">全攻略</text>
+<text x="70" y="405" font-size="26" font-weight="400" fill="#8a7a6d" text-anchor="start">掛單吃單、VIP、出金、提幣與折抵順序</text>
+<rect x="70" y="450" width="420" height="76" rx="38" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="280" y="500" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">推薦碼 35d1aa4c</text>
+<text x="70" y="575" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">疊 MAX Token 折抵，前 6 個月約省 44%</text>
+<text x="1140" y="645" font-size="20" fill="#e8722a" font-weight="700" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

@@ -70,3 +70,5 @@ MAX 是台灣加密貨幣的「出入金基礎建設」：台幣信託給了它�
 延伸閱讀：[MAX 推薦碼 35d1aa4c 最新說明：6 個月 8 折怎麼算、忘了填怎麼補](/posts/max-referral-code/)
 
 延伸閱讀：[MAX 轉幣安教學：USDT 選哪條鏈最省、多久到、轉錯怎麼辦](/posts/max-to-binance-usdt/)
+
+延伸閱讀：[MAX 手續費怎麼算？掛單吃單、出金、提幣一次看](/posts/max-fees/)

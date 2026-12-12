@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320">每月交易 30 萬元，一年手續費差多少</text>
+<text x="60" y="128" font-size="22" fill="#8a7a6d">VIP 0，推薦碼 8 折只算前 6 個月，未含出金</text>
+<text x="60" y="201" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">全部吃單，什麼都沒開</text>
+<rect x="420" y="173" width="520.0" height="44" rx="10" fill="#f7c89c"/>
+<text x="956.0" y="205" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">5,760 元</text>
+<text x="60" y="283" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">全部吃單，開 MAX Token</text>
+<rect x="420" y="255" width="364.0" height="44" rx="10" fill="#f7c89c"/>
+<text x="800.0" y="287" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">4,032 元</text>
+<text x="60" y="365" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">吃單＋MAX Token＋推薦碼</text>
+<rect x="420" y="337" width="327.6" height="44" rx="10" fill="#f0a35e"/>
+<text x="763.6" y="369" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">3,628.8 元</text>
+<text x="60" y="447" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">一半掛單＋MAX Token＋推薦碼</text>
+<rect x="420" y="419" width="245.7" height="44" rx="10" fill="#f0a35e"/>
+<text x="681.7" y="451" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">2,721.6 元</text>
+<text x="60" y="529" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">全部掛單＋MAX Token＋推薦碼</text>
+<rect x="420" y="501" width="163.8" height="44" rx="10" fill="#e8722a"/>
+<text x="599.8" y="533" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">1,814.4 元</text>
+<text x="60" y="600" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">最貴與最省差 3,945.6 元，最省的幾步都不用花錢</text>
+<text x="60" y="645" font-size="18" fill="#8a7a6d">小狐狸試算，手續費實際以等值 MAX Token 扣除</text>
+<text x="1140" y="645" font-size="18" fill="#e8722a" font-weight="700" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320">MAX 所有費用一張看懂</text>
+<text x="60" y="128" font-size="22" fill="#8a7a6d">一般用戶 VIP 0，查核日期 2026 年 12 月 12 日</text>
+<rect x="60" y="160" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">交易手續費</text>
+<text x="84" y="256" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">掛單 0.08%</text>
+<text x="84" y="292" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">吃單 0.16%</text>
+<text x="84" y="342" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">MAX Token 7 折＋推薦碼 8 折</text>
+<rect x="425" y="160" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="449" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">網格與 DCA 機器人</text>
+<text x="449" y="256" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">跟手動下單相同</text>
+<text x="449" y="292" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">掛單 0.08%、吃單 0.16%</text>
+<text x="449" y="342" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">可用 MAX Token 7 折</text>
+<rect x="790" y="160" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="814" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">一鍵閃兌</text>
+<text x="814" y="256" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">不另收手續費</text>
+<text x="814" y="292" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">成本含在報價裡</text>
+<text x="814" y="342" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">大額先跟限價單比價</text>
+<rect x="60" y="385" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="431" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">新臺幣入金</text>
+<text x="84" y="481" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">免費</text>
+<text x="84" y="567" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">自己銀行的轉帳費另計</text>
+<rect x="425" y="385" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="449" y="431" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">新臺幣出金</text>
+<text x="449" y="481" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">每筆 30 元，最低 100 元</text>
+<text x="449" y="517" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">綁 Bankee 免費</text>
+<text x="449" y="567" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">不能用 MAX Token 折抵</text>
+<rect x="790" y="385" width="345" height="205" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="814" y="431" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">USDT 提領</text>
+<text x="814" y="481" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">BSC、Polygon 0.02</text>
+<text x="814" y="517" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">TRC20 3 USDT</text>
+<text x="814" y="567" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">MAX Token 9 折</text>
+<text x="60" y="645" font-size="18" fill="#8a7a6d">來源：MAX 幫助中心、官方 API、App Store 介紹</text>
+<text x="1140" y="645" font-size="18" fill="#e8722a" font-weight="700" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

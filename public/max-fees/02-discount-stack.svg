@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320">折扣是相乘：0.16% 怎麼變 0.0896%</text>
+<text x="60" y="128" font-size="22" fill="#8a7a6d">VIP 0 為例，推薦碼 8 折限註冊日起 6 個月</text>
+<text x="360" y="182" font-size="22" font-weight="700" fill="#8a7a6d" text-anchor="middle">原價</text>
+<text x="675" y="182" font-size="22" font-weight="700" fill="#8a7a6d" text-anchor="middle">× 0.7 MAX Token</text>
+<text x="990" y="182" font-size="22" font-weight="700" fill="#8a7a6d" text-anchor="middle">× 0.8 推薦碼</text>
+<text x="60" y="262" font-size="26" font-weight="700" fill="#2b2320" text-anchor="start">吃單</text>
+<rect x="230" y="200" width="260" height="110" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="360" y="258" font-size="40" font-weight="700" fill="#2b2320" text-anchor="middle">0.16%</text>
+<text x="360" y="292" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="middle">市價單</text>
+<text x="517" y="264" font-size="34" font-weight="700" fill="#f0a35e" text-anchor="middle">→</text>
+<rect x="545" y="200" width="260" height="110" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="675" y="258" font-size="40" font-weight="700" fill="#2b2320" text-anchor="middle">0.112%</text>
+<text x="675" y="292" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="middle">長期都有</text>
+<text x="832" y="264" font-size="34" font-weight="700" fill="#f0a35e" text-anchor="middle">→</text>
+<rect x="860" y="200" width="260" height="110" rx="16" fill="#e8722a" stroke="#e8722a" stroke-width="2"/>
+<text x="990" y="258" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">0.0896%</text>
+<text x="990" y="292" font-size="19" font-weight="400" fill="#ffffff" text-anchor="middle">前 6 個月</text>
+<text x="60" y="402" font-size="26" font-weight="700" fill="#2b2320" text-anchor="start">掛單</text>
+<rect x="230" y="340" width="260" height="110" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="360" y="398" font-size="40" font-weight="700" fill="#2b2320" text-anchor="middle">0.08%</text>
+<text x="360" y="432" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="middle">限價單</text>
+<text x="517" y="404" font-size="34" font-weight="700" fill="#f0a35e" text-anchor="middle">→</text>
+<rect x="545" y="340" width="260" height="110" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="675" y="398" font-size="40" font-weight="700" fill="#2b2320" text-anchor="middle">0.056%</text>
+<text x="675" y="432" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="middle">長期都有</text>
+<text x="832" y="404" font-size="34" font-weight="700" fill="#f0a35e" text-anchor="middle">→</text>
+<rect x="860" y="340" width="260" height="110" rx="16" fill="#e8722a" stroke="#e8722a" stroke-width="2"/>
+<text x="990" y="398" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">0.0448%</text>
+<text x="990" y="432" font-size="19" font-weight="400" fill="#ffffff" text-anchor="middle">前 6 個月</text>
+<rect x="60" y="480" width="1080" height="120" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="90" y="522" font-size="24" font-weight="700" fill="#e8722a" text-anchor="start">小狐狸建議順序</text>
+<text x="90" y="566" font-size="23" font-weight="400" fill="#2b2320" text-anchor="start">1 註冊填推薦碼　2 開 MAX Token 折抵　3 市價改限價　4 交易量到了再看 VIP</text>
+<text x="60" y="645" font-size="18" fill="#8a7a6d">來源：MAX 交易手續費說明、推薦計劃說明；實際以成交明細為準</text>
+<text x="1140" y="645" font-size="18" fill="#e8722a" font-weight="700" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
