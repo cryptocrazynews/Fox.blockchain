@@ -98,11 +98,11 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
 
       {data.faqs.length > 0 && (
         <div class="faq">
-          <span class="lab">常見問題</span>
+          <h2 class="lab">常見問題</h2>
           <div style="margin-top:14px">
             {data.faqs.map((f) => (
               <details class="faq-item">
-                <summary>{f.q}<span class="pm">+</span></summary>
+                <summary><h3 class="faq-q">{f.q}</h3><span class="pm">+</span></summary>
                 <p class="faq-a">{f.a}</p>
               </details>
             ))}

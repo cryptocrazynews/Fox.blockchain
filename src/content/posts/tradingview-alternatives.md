@@ -30,7 +30,7 @@ TradingView 這一年一直在砍免費版：指標從 3 個變 2 個，快訊�
 
 <img src="/tradingview-alternatives/00-cover.png" alt="TradingView 替代軟體推薦 2026 封面：OpenMarket 與 Velo 實測比較，幣圈與美股夠用，台股仍需 TradingView 或券商軟體" loading="lazy" />
 
-先說這篇的範圍。我**實際用過**的是 OpenMarket 和 Velo，所以文章裡的使用心得只針對這兩款；其他功能數字我一律回到官方頁面或標註第三方來源，查不到的就寫查不到。如果你是剛入門、還在學看 K 線，可以先看 [比特幣抄底指標大全](/posts/2026-07-24-比特幣抄底指標大全/)，裡面用到的指標在這兩個平台都看得到。
+先說這篇的範圍。我**實際用過**的是 OpenMarket 和 Velo，所以文章裡的使用心得只針對這兩款；其他功能數字我一律回到官方頁面或標註第三方來源，查不到的就寫查不到。如果你是剛入門、還在學看 K 線，可以先看 [比特幣抄底指標與回測](/posts/bitcoin-buy-the-dip/)，裡面用到的指標在這兩個平台都看得到。
 
 ## TradingView 免費版到底砍了什麼？
 

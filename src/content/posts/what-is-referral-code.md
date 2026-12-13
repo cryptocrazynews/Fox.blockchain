@@ -168,7 +168,7 @@ faqs:
 
 截至證期局 [虛擬通貨平台洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8)（2026 年 11 月 30 日更新），完成登記的是 11 家，包含 MAX（現代財富科技）、幣託、XREX（鏈科）、HOYA BIT（禾亞數位科技）。**幣安、OKX、Bybit、Crypto.com 都不在名單內**，出問題時不受台灣監管保護。
 
-《虛擬資產服務法》已在 2026 年 6 月 30 日三讀，證期局表示預期專法與子法在 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)）。金管會也表示，新法上路後未經許可的境外業者不得在台招攬（[數位時代](https://www.bnext.com.tw/article/89608/fsc-unlicensed-crypto-platform-illegal-if-vasp-act-passes)），境外平台的推薦活動到時候可能跟著調整。新法重點可以看 [虛擬資產服務法白話整理](/posts/taiwan-vasp-act/)。
+《虛擬資產服務法》已在 2026 年 6 月 30 日三讀，證期局表示預期專法與子法在 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)）。金管會也表示，新法上路後未經許可的境外業者不得在台招攬（[數位時代](https://www.bnext.com.tw/article/89608/fsc-unlicensed-crypto-platform-illegal-if-vasp-act-passes)），境外平台的推薦活動到時候可能跟著調整。新法重點可以看 [虛擬資產服務法白話整理](/posts/2026-07-06-虛擬資產服務法完全指南/)。
 
 ## 小狐狸的建議
 

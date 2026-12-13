@@ -107,7 +107,8 @@ img{max-width:100%}
 
 /* FAQ (native details) */
 .faq{margin:46px 0 0;border-top:1px solid var(--line);padding-top:28px}
-.faq > .lab{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:600}
+.faq > .lab{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:600;margin:0;line-height:inherit}
+.faq-item summary .faq-q{font:inherit;color:inherit;margin:0;letter-spacing:inherit}
 .faq-item{border-bottom:1px solid var(--line)}
 .faq-item summary{list-style:none;cursor:pointer;padding:18px 0;font-size:16.5px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center}
 .faq-item summary::-webkit-details-marker{display:none}

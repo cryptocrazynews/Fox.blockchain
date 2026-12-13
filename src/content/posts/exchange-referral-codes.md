@@ -145,7 +145,7 @@ MAX 的規則出自上面引用的推薦計劃說明；幣安的六個條件出�
 
 **幣安、OKX、Gate、Bybit、Crypto.com 都不在這份名單上。** 依同一頁的說明，未完成登記的業者不得在台提供虛擬資產服務，違者有刑事責任；這個責任是針對業者，台灣用戶使用境外交易所目前沒有直接罰則，但你的資產出事時，不會受到台灣監管與消費者保護機制的照顧。
 
-法規也正在變。立法院在 2026 年 6 月 30 日三讀通過《虛擬資產服務法》，依 [金管會新聞稿](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202606300002&dtable=News)，施行日期由行政院另定，既有業者要在施行後 12 個月內申請許可、21 個月內取得執照。[中央社報導](https://www.cna.com.tw/news/afe/202606300370.aspx) 引述金管會說法，最快 2027 年第 1 季上路。新法的完整影響我整理在 [虛擬資產服務法懶人包](/posts/taiwan-vasp-act/)，合規業者的完整名單與比較可以看 [台灣合法交易所總整理](/posts/buy-bitcoin-taiwan/)。
+法規也正在變。立法院在 2026 年 6 月 30 日三讀通過《虛擬資產服務法》，依 [金管會新聞稿](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202606300002&dtable=News)，施行日期由行政院另定，既有業者要在施行後 12 個月內申請許可、21 個月內取得執照。[中央社報導](https://www.cna.com.tw/news/afe/202606300370.aspx) 引述金管會說法，最快 2027 年第 1 季上路。新法的完整影響我整理在 [虛擬資產服務法懶人包](/posts/2026-07-06-虛擬資產服務法完全指南/)，合規業者的完整名單與比較可以看 [台灣合法交易所總整理](/posts/buy-bitcoin-taiwan/)。
 
 ## 這些推薦碼適合誰、不適合誰
 
