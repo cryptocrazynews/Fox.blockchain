@@ -100,6 +100,8 @@ faqs:
 
 延伸閱讀：[MAX 和幣託哪個好？手續費、出金、幣種 8 項比較](/posts/max-vs-bitopro/)
 
+想看這些交易所在全球排第幾、誰被公會警示，可以看 [交易所排名 2026](/posts/crypto-exchange-ranking/)。
+
 ## 境外大所比較：幣安、OKX、Gate
 
 | 項目 | 幣安 Binance | OKX | Gate |

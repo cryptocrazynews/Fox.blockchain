@@ -17,6 +17,15 @@ const posts = defineCollection({
     updatedDate: z.coerce.date().optional(),
     draft: z.boolean().default(false),
     glyph: z.string().optional(),
+    // YouTube 影片：填了 url 就會在文章開頭嵌入影片，並自動加上 VideoObject 結構化資料
+    // url 貼 YouTube 網址（watch?v=、youtu.be、shorts 都可以）；uploadDate 填影片上傳日期
+    video: z
+      .object({
+        url: z.string(),
+        title: z.string().optional(),
+        uploadDate: z.coerce.date().optional(),
+      })
+      .optional(),
   }),
 });
 

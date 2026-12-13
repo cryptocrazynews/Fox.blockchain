@@ -12,22 +12,32 @@
     },
     {
       "source": "/posts/2026-07-10-8家合規VASP總覽",
-      "destination": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD/",
+      "destination": "/posts/buy-bitcoin-taiwan",
       "permanent": true
     },
     {
       "source": "/posts/2026-07-10-8家合規VASP總覽/",
-      "destination": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD/",
+      "destination": "/posts/buy-bitcoin-taiwan/",
       "permanent": true
     },
     {
       "source": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8FVASP%E7%B8%BD%E8%A6%BD",
-      "destination": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD/",
+      "destination": "/posts/buy-bitcoin-taiwan",
       "permanent": true
     },
     {
       "source": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8FVASP%E7%B8%BD%E8%A6%BD/",
-      "destination": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD/",
+      "destination": "/posts/buy-bitcoin-taiwan/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD",
+      "destination": "/posts/buy-bitcoin-taiwan",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026-07-10-8%E5%AE%B6%E5%90%88%E8%A6%8Fvasp%E7%B8%BD%E8%A6%BD/",
+      "destination": "/posts/buy-bitcoin-taiwan/",
       "permanent": true
     },
     {

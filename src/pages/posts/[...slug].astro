@@ -31,7 +31,11 @@ const articleSchema = {
   datePublished: iso(data.pubDate),
   dateModified: iso(updated),
   inLanguage: SITE.locale,
-  author: { "@type": "Person", name: author, url: new URL("/about/", SITE.url).href },
+  author: {
+    "@type": "Person",
+    name: author,
+    url: new URL(author === SITE.author ? "/author/" : "/about/", SITE.url).href,
+  },
   publisher: {
     "@type": "Organization",
     name: SITE.name,
@@ -52,6 +56,24 @@ const breadcrumbSchema = {
     { "@type": "ListItem", position: 3, name: data.title, item: canonical },
   ],
 };
+
+// YouTube 影片：從網址抓出影片 ID（支援 watch?v=、youtu.be、shorts、embed）
+const videoId = data.video?.url.match(
+  /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([A-Za-z0-9_-]{11})/
+)?.[1];
+const videoSchema = videoId
+  ? {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: data.video?.title ?? data.title,
+      description: data.answer ?? data.excerpt,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`],
+      uploadDate: iso(data.video?.uploadDate ?? data.pubDate),
+      embedUrl: `https://www.youtube.com/embed/${videoId}`,
+      contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
+      publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    }
+  : null;
 
 const faqSchema =
   data.faqs.length > 0
@@ -79,7 +101,7 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
       <span class="art-cat">{data.category}</span>
       <h1 class="art-title">{data.title}</h1>
       <div class="art-meta">
-        <span>{author}</span>
+        {author === SITE.author ? <a href="/author/" rel="author">{author}</a> : <span>{author}</span>}
         <span>更新於 {fmt(updated)}</span>
       </div>
 
@@ -87,6 +109,18 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
         <div class="answer">
           <span class="lab"><span class="d"></span> 一句話回答 · 可被 AI 引用</span>
           <p>{data.answer}</p>
+        </div>
+      )}
+
+      {videoId && (
+        <div class="video-embed">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+            title={data.video?.title ?? data.title}
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
         </div>
       )}
 
@@ -133,4 +167,5 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+  {videoSchema && <script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />}
 </Base>

@@ -133,6 +133,8 @@ Crypto.com 要先分清楚你用的是哪個產品，規則不一樣。
 
 另外，派網的折扣是以返佣方式發放：下單時先照標準費率收，之後再把折扣部分以 USDT 退到主帳戶。折扣比例由推薦人建立邀請碼時設定，可以在邀請碼欄位查看。
 
+派網本身安不安全、在台灣的法規狀態，整理在 [派網 Pionex 評價 2026](/posts/pionex-review/)。
+
 ### Bybit：14 天內，只收聯盟碼
 
 依 [Bybit 幫助中心](https://www.bybit.com/en/help-center/article/How-to-Add-and-Check-Registered-Affiliate-Code)（2026 年 6 月 5 日更新），註冊後 **14 天內**可以手動加入邀請碼，超過 14 天的申請不受理。條件有幾個：
