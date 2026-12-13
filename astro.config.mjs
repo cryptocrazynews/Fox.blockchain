@@ -1,11 +1,43 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import rehypeExternalLinks from "rehype-external-links";
-import { SITE } from "./src/config.ts";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, parse } from "node:path";
+import { SITE, PLATFORMS } from "./src/config.ts";
+
+// ── Sitemap lastmod：讀每篇文章 frontmatter 的 updatedDate / pubDate（取較新的）──
+const POSTS_DIR = "./src/content/posts";
+const lastmodBySlug = {};
+for (const file of readdirSync(POSTS_DIR)) {
+  if (!/\.md$/.test(file)) continue;
+  const text = readFileSync(join(POSTS_DIR, file), "utf8");
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? "";
+  const pick = (k) =>
+    fm.match(new RegExp(`^${k}:\\s*["']?(\\d{4}-\\d{2}-\\d{2})`, "m"))?.[1];
+  const dates = [pick("updatedDate"), pick("pubDate")].filter(Boolean).sort();
+  if (dates.length === 0) continue;
+  // Astro 的網址是檔名轉小寫（例：2026-07-10-8家合規VASP總覽 → 2026-07-10-8家合規vasp總覽）
+  lastmodBySlug[parse(file).name.toLowerCase()] = new Date(dates[dates.length - 1]).toISOString();
+}
+
+// ── 推薦連結判斷：網址含 config.ts 裡任何一個推薦碼，或帶 ref / referrer 等參數 ──
+const AFFILIATE_CODES = PLATFORMS.map((p) => p.code).filter((c) => c && c.length >= 6);
+const isAffiliate = (href = "") =>
+  AFFILIATE_CODES.some((code) => href.includes(code)) ||
+  /[?&](ref|referral|referrer|invite|inviteCode|invite_code)=/i.test(href);
 
 export default defineConfig({
   site: SITE.url,
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      serialize(item) {
+        const m = decodeURI(new URL(item.url).pathname).match(/^\/posts\/([^/]+)\/?$/);
+        const lastmod = m && lastmodBySlug[m[1].toLowerCase()];
+        if (lastmod) item.lastmod = lastmod;
+        return item;
+      },
+    }),
+  ],
   build: { format: "directory" },
   markdown: {
     rehypePlugins: [
@@ -13,7 +45,11 @@ export default defineConfig({
         rehypeExternalLinks,
         {
           target: "_blank",
-          rel: ["noopener", "noreferrer"],
+          // 推薦連結加上 sponsored nofollow，其他外部連結維持原本的 noopener noreferrer
+          rel: (element) =>
+            isAffiliate(String(element.properties?.href ?? ""))
+              ? ["sponsored", "nofollow", "noopener", "noreferrer"]
+              : ["noopener", "noreferrer"],
           protocols: ["http", "https"],
           // 自家網域一律視為「站內」，就算寫成完整網址也不開新分頁
           test: (element) => {

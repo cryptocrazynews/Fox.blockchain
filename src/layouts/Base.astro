@@ -33,6 +33,8 @@ const websiteSchema = {
   publisher: {
     "@type": "Organization",
     name: SITE.name,
+    url: SITE.url,
+    logo: new URL("/favicon.png", SITE.url).href,
     sameAs: [SITE.youtube],
   },
 };

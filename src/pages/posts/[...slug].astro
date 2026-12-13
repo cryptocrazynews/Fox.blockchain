@@ -31,9 +31,26 @@ const articleSchema = {
   datePublished: iso(data.pubDate),
   dateModified: iso(updated),
   inLanguage: SITE.locale,
-  author: { "@type": "Organization", name: author },
-  publisher: { "@type": "Organization", name: SITE.name },
+  author: { "@type": "Person", name: author, url: new URL("/about/", SITE.url).href },
+  publisher: {
+    "@type": "Organization",
+    name: SITE.name,
+    url: SITE.url,
+    logo: { "@type": "ImageObject", url: new URL("/favicon.png", SITE.url).href, width: 512, height: 512 },
+  },
+  image: new URL(ogImage ?? "/og-image.png", SITE.url).href,
   mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+};
+
+// 麵包屑：首頁 → 全部文章 → 本文
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "首頁", item: new URL("/", SITE.url).href },
+    { "@type": "ListItem", position: 2, name: "全部文章", item: new URL("/articles/", SITE.url).href },
+    { "@type": "ListItem", position: 3, name: data.title, item: canonical },
+  ],
 };
 
 const faqSchema =
@@ -114,5 +131,6 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 </Base>

@@ -16,7 +16,7 @@ const uid = `copy-${p.id}-${Math.random().toString(36).slice(2, 7)}`;
     <button class="copy-btn js-copy" type="button" data-code={p.code} id={uid}>
       <span aria-hidden="true">⧉</span> <span class="copy-label">複製優惠碼</span>
     </button>
-    <a class="cta-go" href={p.url} data-track={`article_cta:${p.id}`} target="_blank" rel="noopener noreferrer">
+    <a class="cta-go" href={p.url} data-track={`article_cta:${p.id}`} target="_blank" rel="sponsored nofollow noopener noreferrer">
       前往註冊 ↗
     </a>
   </div>
