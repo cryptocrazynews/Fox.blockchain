@@ -1,26 +1,33 @@
 ---
-import { PLATFORMS, getPlatform } from "../config";
-// 指定 platformId 顯示該平台；不指定則用第一個主打平台
+import { PLATFORMS, getPlatform, DEFAULT_CTA, OFFSHORE_NOTE, type Platform } from "../config";
+// 指定 platformId 顯示該平台；不指定則依序顯示 DEFAULT_CTA（MAX + 幣安）
 interface Props { platformId?: string }
 const { platformId } = Astro.props;
-const p = getPlatform(platformId) ?? PLATFORMS.find((x) => x.hot) ?? PLATFORMS[0];
-const uid = `copy-${p.id}-${Math.random().toString(36).slice(2, 7)}`;
+const picked = platformId ? [getPlatform(platformId)] : DEFAULT_CTA.map((id) => getPlatform(id));
+const list: Platform[] = picked.filter((x): x is Platform => !!x);
+if (list.length === 0) list.push(PLATFORMS.find((x) => x.hot) ?? PLATFORMS[0]);
+const cards = list.map((p) => ({ p, uid: `copy-${p.id}-${Math.random().toString(36).slice(2, 7)}` }));
 ---
 
-<div class="cta">
-  <span class="cta-lab">本站讀者優惠 · {p.type}</span>
-  <h3>在 {p.name} 註冊，{p.benefit}</h3>
-  <p class="sub">{p.activity}{p.activityNote ? `（${p.activityNote}）` : ""}</p>
-  <div class="code-row">
-    <span class="code-chip">{p.code}</span>
-    <button class="copy-btn js-copy" type="button" data-code={p.code} id={uid}>
-      <span aria-hidden="true">⧉</span> <span class="copy-label">複製優惠碼</span>
-    </button>
-    <a class="cta-go" href={p.url} data-track={`article_cta:${p.id}`} target="_blank" rel="sponsored nofollow noopener noreferrer">
-      前往註冊 ↗
-    </a>
+{cards.map(({ p, uid }) => (
+  <div class="cta">
+    <span class="cta-lab">本站讀者優惠 · {p.type}</span>
+    <h3>在 {p.name} 註冊，{p.benefit}</h3>
+    <p class="sub">{p.activity}{p.activityNote ? `（${p.activityNote}）` : ""}</p>
+    <div class="code-row">
+      <span class="code-chip">{p.code}</span>
+      <button class="copy-btn js-copy" type="button" data-code={p.code} id={uid}>
+        <span aria-hidden="true">⧉</span> <span class="copy-label">複製優惠碼</span>
+      </button>
+      <a class="cta-go" href={p.url} data-track={`article_cta:${p.id}`} target="_blank" rel="sponsored nofollow noopener noreferrer">
+        前往註冊 ↗
+      </a>
+    </div>
+    {p.offshore && (
+      <p class="cta-warn"><strong>⚠ 境外交易所提醒：</strong>{OFFSHORE_NOTE(p.name)}合法名單見<a href="/posts/buy-bitcoin-taiwan/">台灣合法交易所總整理</a>。</p>
+    )}
   </div>
-</div>
+))}
 
 <script>
   document.querySelectorAll<HTMLButtonElement>(".js-copy").forEach((btn) => {

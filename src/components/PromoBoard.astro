@@ -10,7 +10,7 @@ const today = new Date().toISOString().slice(0, 10);
         <span class="eyebrow">活動看板</span>
         <h3>目前各平台主推活動</h3>
       </div>
-      <span class="board-date">更新於 {today} · 活動可能隨時變動，以官方為準</span>
+      <span class="board-date">更新於 {today} · 活動可能隨時變動，以官方為準；標示境外的平台未在台灣登記</span>
     </div>
 
     <div class="board-track" role="list" id="board-track">
@@ -21,6 +21,7 @@ const today = new Date().toISOString().slice(0, 10);
           <h4>{p.name}</h4>
           <p class="deal-act">{p.activity}</p>
           {p.deadline && <p class="deal-deadline">⏳ 截止：{p.deadline}</p>}
+          {p.offshore && <p class="deal-warn">⚠ 境外交易所，未完成台灣洗錢防制登記、不受台灣監理</p>}
           <div class="deal-foot">
             <code>{p.code}</code>
             <div class="deal-links">

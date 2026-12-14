@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PromoCTA from "../../components/PromoCTA.astro";
-import { SITE } from "../../config";
+import { SITE, getPlatform, OFFSHORE_NOTE } from "../../config";
 import { getCollection, render } from "astro:content";
 
 export async function getStaticPaths() {
@@ -17,6 +17,8 @@ const fmt = (d: Date) => d.toISOString().slice(0, 10);
 const iso = (d: Date) => d.toISOString();
 const author = data.author ?? SITE.author;
 const updated = data.updatedDate ?? data.pubDate;
+const promo = getPlatform(data.platform);
+const offshoreNote = promo?.offshore ? OFFSHORE_NOTE(promo.name) : "";
 const canonical = new URL(`/posts/${entry.id}/`, SITE.url).href;
 
 // 分享縮圖：抓文章內文第一張圖；沒有圖就傳 undefined，Base 會自動用預設 og-image（logo）
@@ -110,6 +112,13 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
           <span class="lab"><span class="d"></span> 一句話回答 · 可被 AI 引用</span>
           <p>{data.answer}</p>
         </div>
+      )}
+
+      {offshoreNote && (
+        <aside class="offshore-warn" role="note">
+          <strong>⚠ 境外交易所提醒</strong>
+          <p>{offshoreNote}合法名單見<a href="/posts/buy-bitcoin-taiwan/">台灣合法交易所總整理</a>。</p>
+        </aside>
       )}
 
       {videoId && (

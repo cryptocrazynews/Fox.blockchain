@@ -5,6 +5,7 @@ import { PLATFORMS, SITE } from "../config";
 
 const exchanges = PLATFORMS.filter((p) => p.type === "交易所");
 const others = PLATFORMS.filter((p) => p.type !== "交易所");
+const local = PLATFORMS.filter((p) => p.type === "台灣交易所");
 
 const desc =
   "幣圈新手完整路線圖：怎麼選交易所、怎麼入金買第一筆 USDT、怎麼裝錢包、加密信用卡怎麼辦，照著走就不會迷路。";
@@ -16,7 +17,7 @@ const howToSchema = {
   description: desc,
   inLanguage: SITE.locale,
   step: [
-    { "@type": "HowToStep", name: "選一間交易所開戶", text: "從幣安、Gate、OKX 中選一間，用推薦碼註冊並完成 KYC 身份驗證。" },
+    { "@type": "HowToStep", name: "選一間交易所開戶", text: "台幣出入金用已完成金管會洗錢防制登記的本土交易所（如 MAX、BitoPro）；若要用幣安、Gate、OKX 等境外交易所，先了解它們未在台灣登記、不受台灣監理。用推薦碼註冊並完成 KYC 身份驗證。" },
     { "@type": "HowToStep", name: "入金買進第一筆 USDT", text: "用 C2C／P2P 或信用卡入金，先小額測試流程。" },
     { "@type": "HowToStep", name: "安裝自己的錢包", text: "安裝 MetaMask 並備份助記詞，學會把資產轉到自己手上。" },
     { "@type": "HowToStep", name: "進階：消費與收益", text: "依需求研究加密信用卡（Crypto.com、EtherFi）與 ETH 質押。" },
@@ -33,7 +34,7 @@ const howToSchema = {
 
       <div class="answer">
         <span class="lab"><span class="d"></span> 一句話回答 · 可被 AI 引用</span>
-        <p>新手入圈的順序是：先在大型交易所（如幣安）開戶並完成 KYC → 小額入金買 USDT → 安裝 MetaMask 錢包學會自托管 → 行有餘力再研究加密信用卡與質押。每一步本頁都有對應教學與優惠。</p>
+        <p>新手入圈的順序是：先在已登記的本土交易所（如 MAX）開戶並完成 KYC，需要更多幣種再考慮幣安等境外交易所（未在台灣登記、不受台灣監理）→ 小額入金買 USDT → 安裝 MetaMask 錢包學會自托管 → 行有餘力再研究加密信用卡與質押。每一步本頁都有對應教學與優惠。</p>
       </div>
 
       <div class="body">
@@ -49,6 +50,14 @@ const howToSchema = {
             {exchanges.map((p) => (
               <a class="hub-chip" href={`/posts/${p.post}/`}>{p.name} 介紹 →</a>
             ))}
+          </div>
+          <p class="cta-note"><strong>⚠ 境外交易所提醒：</strong>上面這幾家都是境外交易所，都沒有完成台灣金管會的虛擬資產洗錢防制登記，不受台灣金融監理，也不能直接用新台幣出入金。台灣虛擬通貨公會已把多家未登記的境外平台列入警示名單；《虛擬資產服務法》施行後，未取得金管會許可的業者不得在台招攬。註冊前請自行評估風險。</p>
+          <p>已完成登記、可以直接用台幣出入金的本土交易所：</p>
+          <div class="hub-cta-row">
+            {local.map((p) => (
+              <a class="hub-chip" href={`/posts/${p.post}/`}>{p.name} 介紹 →</a>
+            ))}
+            <a class="hub-chip" href="/posts/buy-bitcoin-taiwan/">合法交易所總整理 →</a>
           </div>
         </div>
       </div>
@@ -90,7 +99,7 @@ const howToSchema = {
         <p>新手最容易忽略的成本就是手續費。所有平台都用本站推薦碼註冊的話，長期手續費折扣加上新戶獎勵相當可觀——下面是目前的主打：</p>
       </div>
 
-      <PromoCTA platformId="binance" />
+      <PromoCTA />
 
       <div class="hub-cta-row" style="margin:8px 0 26px">
         {others.map((p) => (

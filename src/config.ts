@@ -38,12 +38,21 @@ export interface Platform {
   activityNote?: string;
   deadline?: string;     // 活動截止日 YYYY-MM-DD（沒有就留空＝常態活動）
   hot?: boolean;
+  offshore?: boolean;    // true = 境外、未完成台灣洗錢防制登記，卡片會自動加警語
   post: string;
 }
+
+// 沒有指定 platform 的文章，文末卡片顯示這幾家（依序）
+export const DEFAULT_CTA = ["max", "binance"];
+
+// 境外交易所警語：依 2026 年 12 月台灣現行規定撰寫，法規變動時請改這裡
+export const OFFSHORE_NOTE = (name: string) =>
+  `${name} 是境外交易所，沒有完成台灣金管會的虛擬資產洗錢防制登記，不受台灣金融監理，也不能直接用新台幣出入金，發生糾紛時較難求償。台灣虛擬通貨公會已把多家未登記的境外平台列入警示名單；《虛擬資產服務法》已在 2026 年 6 月 30 日三讀，施行後未取得金管會許可的業者不得在台招攬。註冊前請自行評估風險，台幣出入金建議使用已登記的本土交易所。`;
 
 export const PLATFORMS: Platform[] = [
   {
     id: "binance",
+    offshore: true,
     name: "幣安 Binance",
     type: "交易所",
     code: "38825428",
@@ -56,6 +65,7 @@ export const PLATFORMS: Platform[] = [
   },
   {
     id: "gate",
+    offshore: true,
     name: "Gate",
     type: "交易所",
     code: "VLEQAFBXVA",
@@ -68,6 +78,7 @@ export const PLATFORMS: Platform[] = [
   },
   {
     id: "okx",
+    offshore: true,
     name: "OKX",
     type: "交易所",
     code: "5758217",
@@ -80,6 +91,7 @@ export const PLATFORMS: Platform[] = [
   },
   {
     id: "crypto-com",
+    offshore: true,
     name: "Crypto.com",
     type: "交易所",
     code: "wu4v2eyk66",

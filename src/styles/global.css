@@ -109,6 +109,10 @@ img{max-width:100%}
 .copy-btn:hover{transform:translateY(-1px)}
 .cta-go{display:inline-flex;align-items:center;gap:6px;background:var(--amber);color:#231600;border:none;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;transition:transform .15s ease}
 .cta-go:hover{transform:translateY(-1px)}
+.cta + .cta{margin-top:-24px}
+.cta-warn{position:relative;margin:18px 0 0;padding:12px 14px;border-radius:10px;background:rgba(245,165,36,.12);border:1px solid rgba(245,165,36,.35);color:#E6D3B0;font-size:13px;line-height:1.7}
+.cta-warn strong{color:var(--amber)}
+.cta-warn a{color:#fff;text-decoration:underline}
 
 /* FAQ (native details) */
 .faq{margin:46px 0 0;border-top:1px solid var(--line);padding-top:28px}
@@ -212,6 +216,13 @@ img{max-width:100%}
 .hub-chip:hover{border-color:var(--cobalt);color:var(--cobalt)}
 
 .deal-deadline{font-family:var(--mono);font-size:11.5px;color:var(--amber-deep);background:var(--amber-tint);display:inline-block;padding:3px 8px;border-radius:6px;margin:8px 0 0;font-weight:600}
+.deal-warn{font-size:11.5px;color:var(--amber-deep);background:var(--amber-tint);padding:4px 8px;border-radius:6px;margin:8px 0 0;line-height:1.5}
+.offshore-warn{margin:22px 0;padding:14px 16px;border-radius:12px;background:var(--amber-tint);border:1px solid rgba(245,165,36,.45);font-size:14px;line-height:1.75;color:var(--ink)}
+.offshore-warn strong{color:var(--amber-deep)}
+.offshore-warn p{margin:6px 0 0}
+.offshore-warn a{text-decoration:underline}
+.cta-note{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:var(--amber-tint);font-size:13.5px;line-height:1.7}
+.cta-note strong{color:var(--amber-deep)}
 
 /* markdown tables (比較文用) */
 .body table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:14.5px;display:block;overflow-x:auto}
