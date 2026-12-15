@@ -77,6 +77,8 @@ VIP 門檻也不一樣。OKX 的 VIP 1 是資產 10 萬美元，或 30 天現貨
 
 合約手續費是用 **名目價值** 算，不是用本金算。本金 1,000 USDT 開 10 倍，名目價值就是 10,000 USDT，一進一出都吃單要付 10 USDT，等於本金的 1%。這部分在 [幣安手續費全拆解](/posts/binance-fees/) 有完整試算，資金費率怎麼扣也寫在那裡。
 
+延伸閱讀：[CoinGlass 教學：爆倉、清算地圖、資金費率怎麼看（2026 新手版）](/posts/coinglass-guide/)
+
 ### 一年試算：現貨每月 1 萬 USDT、合約每月 10 萬 USDT
 
 <img src="/okx-vs-binance/02-calc.png" alt="OKX 和幣安一年手續費試算圖：每月現貨吃單 1 萬 USDT，幣安開 BNB 一年 90 USDT、OKX 120 USDT；每月合約吃單名目 10 萬 USDT，幣安開 BNB 一年 540 USDT、OKX 600 USDT" loading="lazy" />
