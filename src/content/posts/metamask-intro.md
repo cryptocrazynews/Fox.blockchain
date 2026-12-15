@@ -5,6 +5,7 @@ excerpt: "從零認識小狐狸錢包（MetaMask）：它能做什麼、桌面�
 answer: "MetaMask（小狐狸錢包）是全球最多人用的自我保管加密錢包，你自己掌握助記詞、資產不歸任何公司控管，支援以太坊、Solana 與比特幣等多鏈。安裝只需下載官方擴充或 App、建立錢包並備份助記詞。Rewards 是它的點數計畫，靠交易、消費、推薦累積點數換手續費折扣與代幣分配，採季度制、規則每季調整，現行內容以 App 內為準。"
 author: "小狐狸"
 pubDate: 2026-06-16
+cover: "/metamask-intro/00-cover.png"
 glyph: "🦊"
 faqs:
   - q: "MetaMask（小狐狸錢包）安全嗎？"

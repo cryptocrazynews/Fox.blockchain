@@ -24,7 +24,7 @@ const canonical = new URL(`/posts/${entry.id}/`, SITE.url).href;
 
 // 分享縮圖：抓文章內文第一張圖；沒有圖就傳 undefined，Base 會自動用預設 og-image（logo）
 const firstImageMatch = entry.body?.match(/<img[^>]+src=["']([^"']+)["']/i);
-const ogImage = firstImageMatch ? firstImageMatch[1] : undefined;
+const ogImage = data.cover ?? (firstImageMatch ? firstImageMatch[1] : undefined);
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -64,6 +64,8 @@ const breadcrumbSchema = {
 const videoId = data.video?.url.match(
   /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([A-Za-z0-9_-]{11})/
 )?.[1];
+// 內文已經自己嵌了同一支影片時，上方就不再重複嵌入（結構化資料照樣輸出）
+const bodyHasVideo = !!videoId && (entry.body ?? "").includes(videoId);
 const videoSchema = videoId
   ? {
       "@context": "https://schema.org",
@@ -122,7 +124,7 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
         </aside>
       )}
 
-      {videoId && (
+      {videoId && !bodyHasVideo && (
         <div class="video-embed">
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${videoId}`}

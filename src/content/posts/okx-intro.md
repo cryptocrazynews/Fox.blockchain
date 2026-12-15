@@ -6,6 +6,7 @@ answer: "OKX 是全球交易量前列的大型交易所，特色是把交易所�
 platform: "okx"
 author: "編輯部"
 pubDate: 2026-06-10
+cover: "/okx-intro/00-cover.png"
 updatedDate: 2026-06-10
 glyph: "O"
 faqs:

@@ -6,6 +6,7 @@ answer: "Gate（前 Gate.io）是成立超過十年的老牌交易所，現貨�
 platform: "gate"
 author: "編輯部"
 pubDate: 2026-06-10
+cover: "/gate-intro/00-cover.png"
 updatedDate: 2026-06-10
 glyph: "G"
 faqs:

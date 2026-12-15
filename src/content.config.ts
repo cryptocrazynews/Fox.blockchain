@@ -17,6 +17,8 @@ const posts = defineCollection({
     updatedDate: z.coerce.date().optional(),
     draft: z.boolean().default(false),
     glyph: z.string().optional(),
+    // 封面圖：首頁、文章列表、繼續閱讀卡片與社群分享圖用；只放卡片，不會出現在文章內文
+    cover: z.string().optional(),
     // YouTube 影片：填了 url 就會在文章開頭嵌入影片，並自動加上 VideoObject 結構化資料
     // url 貼 YouTube 網址（watch?v=、youtu.be、shorts 都可以）；uploadDate 填影片上傳日期
     video: z

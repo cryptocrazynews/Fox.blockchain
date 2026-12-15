@@ -6,6 +6,7 @@ answer: "MAX 是 MaiCoin 集團旗下、台灣本土的合法加密貨幣交易�
 platform: "max"
 author: "小狐狸"
 pubDate: 2026-06-12
+cover: "/max-exchange-review/00-cover.png"
 updatedDate: 2026-12-13
 video:
   url: "https://www.youtube.com/watch?v=m3337lq3HuQ"

@@ -6,6 +6,7 @@ answer: "USDT（泰達幣）是 Tether 公司發行、跟美元 1 比 1 掛鉤�
 platform: "max"
 author: "小狐狸"
 pubDate: 2026-12-13
+cover: "/what-is-usdt/00-cover.png"
 glyph: "₮"
 faqs:
   - q: "USDT 是什麼？跟美元有什麼關係？"

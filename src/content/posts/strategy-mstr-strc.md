@@ -5,6 +5,7 @@ excerpt: "Strategy（前 MicroStrategy）推出「數位信用資本框架」，
 answer: "Strategy 在 2026 年 6 月 29 日推出新框架，正式放下 Michael Saylor 過去『永不賣出』的立場，給自己保留最高 12.5 億美元的比特幣變現額度，並備好約 25.5 億美元現金，專門用來付特別股股息和債息。消息帶動 MSTR 反彈約 4% 到 6%，但相對它從高點下跌約 82%，這只是小反彈。對幣圈來說，核心影響是比特幣財庫公司『發股票買幣』的飛輪在熊市轉不動了，市場開始擔心被迫賣幣的連鎖賣壓。不過要說清楚：Strategy 並沒有傳統的強制平倉（爆倉）機制。"
 author: "小狐狸"
 pubDate: "2026-06-30"
+cover: "/strategy-mstr-strc/00-cover.png"
 glyph: "🟠"
 faqs:
   - q: "Strategy 真的開始賣比特幣了嗎？"

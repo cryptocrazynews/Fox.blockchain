@@ -6,6 +6,7 @@ answer: "BitoPro（幣託）是 BitoGroup 旗下、2018 年上線的台灣老牌
 platform: "bitopro"
 author: "小狐狸"
 pubDate: 2026-06-12
+cover: "/bitopro-exchange-review/00-cover.png"
 updatedDate: 2026-12-13
 video:
   url: "https://www.youtube.com/watch?v=I8c1js2jyA0"

@@ -6,6 +6,7 @@ answer: "幣安（Binance）是全球交易量最大的加密貨幣交易所，�
 platform: "binance"
 author: "小狐狸"
 pubDate: 2026-06-10
+cover: "/binance-intro/00-cover.png"
 updatedDate: 2026-06-16
 glyph: "₿"
 faqs:

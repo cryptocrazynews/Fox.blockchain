@@ -5,6 +5,7 @@ excerpt: "黃立成（麻吉大哥）半年在 Hyperliquid 高槓桿做多以太
 answer: "根據 Arkham、Lookonchain、PANews 等鏈上追蹤資料，麻吉大哥黃立成（Machi Big Brother）從 2025 年 9 月開始，在去中心化合約交易所 Hyperliquid 用 25 到 40 倍槓桿一直做多以太坊。到 2026 年 6 月，鏈上查得到的累積虧損已經超過 7,900 萬美元（6 月 18 日約 7,987 萬美元），被強制清算超過 335 次，還一度從帳面賺 4,484 萬反轉成大賠。他也把多隻無聊猿 NFT 拿出來賣補倉，其中一隻當年 76.84 顆 ETH 買的，最後只賣 7.65 顆 ETH。以上都是公開鏈上數據，可以自己去 Arkham、HypurrScan 查，本文不構成投資建議。"
 author: "小狐狸"
 pubDate: 2026-06-29
+cover: "/machi/00-cover.png"
 video:
   url: "https://www.youtube.com/watch?v=7kE30msIfAk"
   title: "為什麼麻吉大哥不斷爆倉，卻可以一直開單？"
