@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">誰能發新台幣穩定幣？</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">依金管會 2026 年 11 月預告的草案，最終版本可能調整</text>
+<rect x="60" y="158" width="1080" height="414" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="197" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">項目</text>
+<text x="380" y="197" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">規定</text>
+<line x1="74" y1="218" x2="1126" y2="218" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="257" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">可以發行的機構</text>
+<text x="380" y="257" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">銀行、金控、其轉投資公司、金管會公告的機構</text>
+<line x1="74" y1="276" x2="1126" y2="276" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="315" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">非銀行業者資本額</text>
+<text x="380" y="315" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">實收資本額至少新台幣 3 億元，專營穩定幣</text>
+<line x1="74" y1="334" x2="1126" y2="334" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="373" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">股權結構</text>
+<text x="380" y="373" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">銀行與金控合計持股超過 50%，非金融業最多 49%</text>
+<line x1="74" y1="392" x2="1126" y2="392" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="431" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">科技、電支業者</text>
+<text x="380" y="431" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">不能單獨發行，要跟金融業合資</text>
+<line x1="74" y1="450" x2="1126" y2="450" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="489" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">可以掛鉤的貨幣</text>
+<text x="380" y="489" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">新台幣或單一外幣，不含人民幣、港幣、澳門幣</text>
+<line x1="74" y1="508" x2="1126" y2="508" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="547" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">許可方式</text>
+<text x="380" y="547" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">每一種穩定幣個別申請，核准前要經央行同意</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">資料：工商時報 2026/11/17、Grenade 2026/11/05 整理的金管會預告內容</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

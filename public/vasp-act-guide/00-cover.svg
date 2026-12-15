@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="990" cy="260" r="180" fill="#ffffff" stroke="#f2c9a3" stroke-width="3"/>
+<text x="990" y="215" font-size="30" font-weight="700" fill="#8a7a6d" text-anchor="middle">預計施行</text>
+<text x="990" y="290" font-size="72" font-weight="700" fill="#e8722a" text-anchor="middle">2027 Q1</text>
+<text x="990" y="345" font-size="24" font-weight="400" fill="#2b2320" text-anchor="middle">子法與母法同步</text>
+<text x="70" y="175" font-size="28" font-weight="700" fill="#e8722a" text-anchor="start">2026年12月更新</text>
+<text x="70" y="265" font-size="64" font-weight="700" fill="#2b2320" text-anchor="start">虛擬資產服務法</text>
+<text x="70" y="345" font-size="64" font-weight="700" fill="#2b2320" text-anchor="start">完全指南</text>
+<text x="70" y="405" font-size="26" font-weight="400" fill="#8a7a6d" text-anchor="start">三讀後進度、9 項子法、許可制與罰則白話整理</text>
+<text x="70" y="465" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">從登記制升級成許可制</text>
+<text x="1140" y="645" font-size="20" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

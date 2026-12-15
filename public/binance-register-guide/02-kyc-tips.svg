@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">KYC 一次就過：送出前確認四件事</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">官方說明通常 48 小時內審核完成</text>
+<rect x="60" y="160" width="530" height="210" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">資料一模一樣</text>
+<text x="84" y="256" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">姓名、生日、地址</text>
+<text x="84" y="294" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">跟證件完全相同</text>
+<text x="84" y="348" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">確認送出後就不能改</text>
+<rect x="610" y="160" width="530" height="210" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="634" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">證件拍清楚</text>
+<text x="634" y="256" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">四個角都在畫面裡</text>
+<text x="634" y="294" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">不要反光、不要模糊</text>
+<rect x="60" y="390" width="530" height="210" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="436" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">自拍不要遮</text>
+<text x="84" y="486" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">拿掉帽子和眼鏡</text>
+<text x="84" y="524" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">關掉美顏和濾鏡，不要背光</text>
+<rect x="610" y="390" width="530" height="210" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="634" y="436" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">不要一直重送</text>
+<text x="634" y="486" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">24 小時內最多驗證 10 次</text>
+<text x="634" y="524" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">失敗 10 次要等 24 小時</text>
+<text x="634" y="578" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">審核期間不要送新資料</text>
+<text x="1140" y="645" font-size="20" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

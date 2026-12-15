@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">穩定幣也會脫鉤：三次真實案例</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">有足額、透明準備金的穩定幣風險低，但不是零</text>
+<rect x="60" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">2022 年 5 月</text>
+<text x="84" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">UST 崩盤</text>
+<text x="84" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">跌到幾分錢</text>
+<text x="84" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">演算法失靈，LUNA 一起歸零</text>
+<rect x="427" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="451" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">2022 年 5 月</text>
+<text x="451" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">USDT 短暫跌到</text>
+<text x="451" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">約 0.95 美元</text>
+<text x="451" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">恐慌引發大量贖回，之後回穩</text>
+<rect x="793" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="817" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">2023 年 3 月</text>
+<text x="817" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">USDC 跌到</text>
+<text x="817" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">約 0.88 美元</text>
+<text x="817" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">部分準備金存在倒閉的矽谷銀行</text>
+<text x="1140" y="645" font-size="20" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

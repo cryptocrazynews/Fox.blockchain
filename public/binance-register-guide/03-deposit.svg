@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">最推薦的入金方式：從 MAX 轉 USDT</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">幣安沒有台幣銀行入金管道</text>
+<circle cx="95" cy="214.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="223.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="140" y="169" width="1000" height="92" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="222" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">在 MAX 用台幣買 USDT</text>
+<text x="441.875" y="222" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">MAX 有台灣銀行信託</text>
+<circle cx="95" cy="324.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="333.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="140" y="279" width="1000" height="92" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="332" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">幣安充值選 USDT、網路選 BEP20</text>
+<text x="559.875" y="332" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">複製充值地址</text>
+<circle cx="95" cy="434.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="443.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="140" y="389" width="1000" height="92" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="442" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">MAX 發送也選 BEP20</text>
+<text x="422.3828125" y="442" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">貼上地址，兩邊網路要一樣</text>
+<circle cx="95" cy="544.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="553.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="140" y="499" width="1000" height="92" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="552" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">先轉 10 USDT 測試</text>
+<text x="398.90625" y="552" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">到帳了再轉大額</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">MAX 用 BEP20 提領 0.02 USDT、TRC20 要 3 USDT（MAX 官方 API 2026/12/08）</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

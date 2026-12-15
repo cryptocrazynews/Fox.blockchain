@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">買回來之後：設定冷錢包五步驟</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">每一步都照做，再把大額轉進去</text>
+<circle cx="95" cy="204.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="213.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="140" y="169" width="1000" height="72" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="212" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">只從官網下載 App</text>
+<text x="384.4375" y="212" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">Ledger Live、Trezor Suite、CoolWallet App</text>
+<circle cx="95" cy="294.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="303.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="140" y="259" width="1000" height="72" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="302" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">讓裝置自己產生助記詞</text>
+<text x="436.0" y="302" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">12 或 24 個字，親手抄在紙上</text>
+<circle cx="95" cy="384.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="393.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="140" y="349" width="1000" height="72" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="392" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">助記詞絕對不碰網路</text>
+<text x="411.0" y="392" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">不拍照、不存手機和雲端</text>
+<circle cx="95" cy="474.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="483.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="140" y="439" width="1000" height="72" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="482" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">先轉小額測試</text>
+<text x="336.0" y="482" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">確認收得到、也轉得出去</text>
+<circle cx="95" cy="564.0" r="24" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="95" y="573.0" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="140" y="529" width="1000" height="72" rx="14" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="164" y="572" font-size="25" font-weight="700" fill="#2b2320" text-anchor="start">再轉大額</text>
+<text x="286.0" y="572" font-size="21" font-weight="400" fill="#8a7a6d" text-anchor="start">在冷錢包螢幕上核對地址和金額</text>
+<text x="1140" y="645" font-size="20" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

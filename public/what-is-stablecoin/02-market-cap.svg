@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">2026 年主要穩定幣市值</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">單位：億美元</text>
+<text x="60" y="201.0" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">USDT（Tether）</text>
+<rect x="420" y="173.0" width="520.0" height="44" rx="10" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="956.0" y="205.0" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 1,722</text>
+<text x="60" y="267.6666666666667" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">USDC（Circle）</text>
+<rect x="420" y="239.66666666666669" width="210.5" height="44" rx="10" fill="#f0a35e" stroke="#f0a35e" stroke-width="0"/>
+<text x="646.5" y="271.6666666666667" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 697</text>
+<text x="60" y="334.33333333333337" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">USDe（Ethena）</text>
+<rect x="420" y="306.33333333333337" width="14.2" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="450.2" y="338.33333333333337" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 47</text>
+<text x="60" y="401.0" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">USDS（Sky）</text>
+<rect x="420" y="373.0" width="12.4" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="448.4" y="405.0" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 41</text>
+<text x="60" y="467.6666666666667" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">DAI（Sky）</text>
+<rect x="420" y="439.6666666666667" width="10.9" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="446.9" y="471.6666666666667" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 36</text>
+<text x="60" y="534.3333333333334" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">RLUSD（Ripple）</text>
+<rect x="420" y="506.33333333333337" width="8.8" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="444.8" y="538.3333333333334" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">約 29</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">DefiLlama 2026/12/12 數字</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

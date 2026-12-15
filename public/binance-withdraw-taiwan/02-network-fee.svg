@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">幣安 USDT 提領費：選對網路差很多</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">單位 USDT，以幣安提幣畫面顯示為準</text>
+<text x="60" y="201.0" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">BSC（BEP20）</text>
+<rect x="420" y="173.0" width="8" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="444" y="205.0" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">0.01</text>
+<text x="60" y="267.6666666666667" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">Polygon</text>
+<rect x="420" y="239.66666666666669" width="8" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="444" y="271.6666666666667" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">0.03</text>
+<text x="60" y="334.33333333333337" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">Arbitrum One</text>
+<rect x="420" y="306.33333333333337" width="78.0" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="514.0" y="338.33333333333337" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">0.3</text>
+<text x="60" y="401.0" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">Ethereum（ERC20）</text>
+<rect x="420" y="373.0" width="156.0" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="592.0" y="405.0" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">0.6</text>
+<text x="60" y="467.6666666666667" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">Solana</text>
+<rect x="420" y="439.6666666666667" width="182.0" height="44" rx="10" fill="#f7c89c" stroke="#f7c89c" stroke-width="0"/>
+<text x="618.0" y="471.6666666666667" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">0.7</text>
+<text x="60" y="534.3333333333334" font-size="22" font-weight="700" fill="#2b2320" text-anchor="start">Tron（TRC20）</text>
+<rect x="420" y="506.33333333333337" width="520.0" height="44" rx="10" fill="#e8722a" stroke="#e8722a" stroke-width="0"/>
+<text x="956.0" y="538.3333333333334" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">2</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">依幣礦誌 2026/12/05 整理的幣安公開資料</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">已登記業者的過渡期</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">施行前已完成洗錢防制登記的業者</text>
+<rect x="60" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">12 個月內</text>
+<text x="84" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">向金管會申請許可</text>
+<text x="84" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">逾期沒申請就不能繼續做</text>
+<rect x="427" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="451" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">21 個月內</text>
+<text x="451" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">取得許可證照</text>
+<text x="451" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">必要時可延長 3 個月、限一次</text>
+<rect x="793" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="817" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">你要盯的事</text>
+<text x="817" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">你用的交易所</text>
+<text x="817" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">有沒有認真走合法程序</text>
+<text x="817" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">2026/11 底已登記 11 家</text>
+<text x="1140" y="645" font-size="20" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

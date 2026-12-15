@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">金管會洗錢防制登記：11 家名單</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">名單上寫的是公司名，下面對照常見品牌</text>
+<rect x="60" y="158" width="1080" height="448.0" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="80" y="183" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">登記公司名</text>
+<text x="410" y="183" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">品牌 / App</text>
+<text x="830" y="183" font-size="22" font-weight="700" fill="#e8722a" text-anchor="start">類型</text>
+<line x1="74" y1="197" x2="1126" y2="197" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="220" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">現代財富科技</text>
+<text x="410" y="220" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">MAX（MaiCoin）</text>
+<text x="830" y="220" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">交易所</text>
+<line x1="74" y1="233" x2="1126" y2="233" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="257" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">幣託科技</text>
+<text x="410" y="257" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">BitoPro（幣託）</text>
+<text x="830" y="257" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">交易所</text>
+<line x1="74" y1="270" x2="1126" y2="270" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="294" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">鏈科</text>
+<text x="410" y="294" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">XREX</text>
+<text x="830" y="294" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">交易所</text>
+<line x1="74" y1="307" x2="1126" y2="307" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="330" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">禾亞數位科技</text>
+<text x="410" y="330" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">HOYA BIT</text>
+<text x="830" y="330" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">交易所</text>
+<line x1="74" y1="343" x2="1126" y2="343" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="367" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">拓荒數碼科技</text>
+<text x="410" y="367" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">ZONE Wallet</text>
+<text x="830" y="367" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">錢包型交易所</text>
+<line x1="74" y1="380" x2="1126" y2="380" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="404" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">重量科技</text>
+<text x="410" y="404" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">KryptoGO</text>
+<text x="830" y="404" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">資產移轉 / 錢包</text>
+<line x1="74" y1="417" x2="1126" y2="417" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="440" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">跨鏈科技</text>
+<text x="410" y="440" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">Chainss（App：Atrix）</text>
+<text x="830" y="440" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">企業跨境支付</text>
+<line x1="74" y1="453" x2="1126" y2="453" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="477" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">富昇數位</text>
+<text x="410" y="477" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">TWEX</text>
+<text x="830" y="477" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">交易所</text>
+<line x1="74" y1="490" x2="1126" y2="490" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="514" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">台鋼數位資產管理</text>
+<text x="410" y="514" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">以官方公告為準</text>
+<text x="830" y="514" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">2026 年新增</text>
+<line x1="74" y1="527" x2="1126" y2="527" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="550" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">優答台灣</text>
+<text x="410" y="550" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">以官方公告為準</text>
+<text x="830" y="550" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">2026 年新增</text>
+<line x1="74" y1="563" x2="1126" y2="563" stroke="#f6dcc4" stroke-width="1.5" stroke-linecap="round"/>
+<text x="80" y="587" font-size="21" font-weight="700" fill="#2b2320" text-anchor="start">三川通證</text>
+<text x="410" y="587" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">BitstreetX</text>
+<text x="830" y="587" font-size="21" font-weight="400" fill="#2b2320" text-anchor="start">2026/9/29 完成登記</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">名單會變動，以證期局「提供虛擬資產服務之事業或人員」專區最新公告為準</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>

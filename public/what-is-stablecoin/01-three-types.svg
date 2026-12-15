@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="42" font-weight="700" fill="#2b2320" text-anchor="start">穩定幣的三種類型</text>
+<text x="60" y="128" font-size="22" font-weight="400" fill="#8a7a6d" text-anchor="start">依照怎麼維持價格來分</text>
+<rect x="60" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">法幣抵押型</text>
+<text x="84" y="302" font-size="23" font-weight="700" fill="#2b2320" text-anchor="start">持有等值美元、國庫券當準備</text>
+<text x="84" y="374" font-size="23" font-weight="400" fill="#2b2320" text-anchor="start">代表：USDT、USDC、PYUSD</text>
+<text x="84" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">要相信發行公司真的有準備金</text>
+<rect x="427" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="451" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">加密資產抵押型</text>
+<text x="451" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">用超額的以太幣等資產抵押</text>
+<text x="451" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">代表：DAI、USDS</text>
+<text x="451" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">抵押品暴跌時可能清算不及</text>
+<rect x="793" y="160" width="347" height="400" rx="16" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="817" y="206" font-size="26" font-weight="700" fill="#e8722a" text-anchor="start">演算法或合成型</text>
+<text x="817" y="302" font-size="24" font-weight="700" fill="#2b2320" text-anchor="start">用演算法、衍生品避險</text>
+<text x="817" y="374" font-size="24" font-weight="400" fill="#2b2320" text-anchor="start">代表：USDe</text>
+<text x="817" y="538" font-size="19" font-weight="400" fill="#8a7a6d" text-anchor="start">極端行情下可能失靈</text>
+<text x="60" y="645" font-size="18" font-weight="400" fill="#8a7a6d" text-anchor="start">2022 年的 UST 是演算法穩定幣，崩盤後接近歸零</text>
+<text x="1140" y="645" font-size="18" font-weight="700" fill="#e8722a" text-anchor="end">小狐狸區塊鏈 fox-blockchain.com</text>
+</svg>
