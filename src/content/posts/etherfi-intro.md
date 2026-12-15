@@ -7,6 +7,10 @@ platform: "etherfi"
 author: "小狐狸"
 pubDate: 2026-06-10
 updatedDate: 2026-06-10
+video:
+  url: "https://www.youtube.com/watch?v=Dk89RZ__1Nk"
+  title: "不用換外幣、刷卡固定 3% 回饋？2026 支付新主流：Ｕ卡"
+  uploadDate: 2026-01-24
 glyph: "Ξ"
 faqs:
   - q: "EtherFi 跟在交易所質押 ETH 有什麼不同？"

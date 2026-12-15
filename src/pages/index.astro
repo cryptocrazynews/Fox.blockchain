@@ -8,6 +8,7 @@ import Newsletter from "../components/Newsletter.astro";
 import LatestVideo from "../components/LatestVideo.astro";
 import { SITE } from "../config";
 import { getCollection } from "astro:content";
+import { coverOf } from "../utils/cover";
 
 const fmt = (d: Date) => d.toISOString().slice(0, 10);
 
@@ -47,11 +48,15 @@ const recent = rest.slice(0, 6);
   <div class="wrap">
     {lead && (
       <a class="lead" href={`/posts/${lead.id}/`}>
-        <div class="lead-cover">
-          <span class="glyph">{lead.data.glyph ?? "₿"}</span>
-          <span class="cat">{lead.data.category}</span>
+        <div class={coverOf(lead) ? "lead-cover has-img" : "lead-cover"}>
+          {coverOf(lead) ? (
+            <img src={coverOf(lead)} alt="" loading="eager" decoding="async" />
+          ) : (
+            <span class="glyph">{lead.data.glyph ?? "₿"}</span>
+          )}
         </div>
         <div class="lead-body">
+          <span class="cat">{lead.data.category}</span>
           <h2>{lead.data.title}</h2>
           <p class="ex">{lead.data.excerpt}</p>
           <p class="meta">更新於 {fmt(lead.data.updatedDate ?? lead.data.pubDate)} · {lead.data.author ?? SITE.author}</p>
@@ -68,6 +73,13 @@ const recent = rest.slice(0, 6);
         <div class="grid">
           {recent.map((p) => (
             <a class="card" href={`/posts/${p.id}/`}>
+              <div class="card-cover">
+                {coverOf(p) ? (
+                  <img src={coverOf(p)} alt="" loading="lazy" decoding="async" />
+                ) : (
+                  <span class="glyph">{p.data.glyph ?? "₿"}</span>
+                )}
+              </div>
               <span class="cat">{p.data.category}</span>
               <h4>{p.data.title}</h4>
               <p class="ex">{p.data.excerpt}</p>

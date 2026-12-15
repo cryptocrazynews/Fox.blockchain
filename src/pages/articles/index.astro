@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { SITE } from "../../config";
 import { getCollection } from "astro:content";
+import { coverOf } from "../../utils/cover";
 
 const fmt = (d: Date) => d.toISOString().slice(0, 10);
 
@@ -74,6 +75,13 @@ const metaOf = (name: string) =>
           <div class="grid">
             {list.map((p) => (
               <a class="card" href={`/posts/${p.id}/`}>
+                <div class="card-cover">
+                  {coverOf(p) ? (
+                    <img src={coverOf(p)} alt="" loading="lazy" decoding="async" />
+                  ) : (
+                    <span class="glyph">{p.data.glyph ?? "₿"}</span>
+                  )}
+                </div>
                 <span class="cat">{p.data.category}</span>
                 <h4>{p.data.title}</h4>
                 <p class="ex">{p.data.excerpt}</p>

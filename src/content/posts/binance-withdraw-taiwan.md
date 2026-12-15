@@ -28,6 +28,8 @@ faqs:
 
 很多人在幣安賺到錢，準備領出來的時候才發現，幣安的出金選單裡沒有台幣銀行匯款。這不是你找不到，是幣安本來就沒有這個管道。台灣人要把錢領回來，得先把幣轉到台灣的合規交易所，在那裡換成台幣。
 
+<img src="/binance-withdraw-taiwan/00-cover.png" alt="幣安出金到台灣銀行封面：轉 MAX、幣託換台幣 4 步驟，1,000 USDT 走 BEP20 轉 MAX 出金到 Bankee 約 53 元" loading="lazy" />
+
 這篇用 2026 年 12 月的最新費率，把整條路拆成 4 個步驟，每一步該選什麼、會花多少錢、要等多久，還有最容易被騙的出金話術，都直接寫給你。
 
 如果你是要反過來把台幣放進幣安，看 [MAX 轉幣安教學](/posts/max-to-binance-usdt/)；還沒開幣安的話，先看 [幣安註冊教學](/posts/binance-register-guide/)。
@@ -35,6 +37,8 @@ faqs:
 ---
 
 ## 幣安出金到台灣銀行 4 步驟總覽
+
+<img src="/binance-withdraw-taiwan/01-four-steps.png" alt="幣安出金 4 步驟：在幣安換成 USDT、用 BEP20 提幣到 MAX 或幣託、賣成台幣、提領到本人銀行帳戶" loading="lazy" />
 
 | 步驟 | 在哪裡做 | 要做什麼 | 大概多久 | 費用 |
 |---|---|---|---|---|
@@ -56,6 +60,8 @@ faqs:
 ---
 
 ## 步驟二：從幣安提幣到 MAX 或幣託
+
+<img src="/binance-withdraw-taiwan/02-network-fee.png" alt="幣安 USDT 提領費比較：BEP20 0.01、Polygon 0.03、Arbitrum 0.3、ERC20 0.6、Solana 0.7、TRC20 2 USDT" loading="lazy" />
 
 這一步最重要，也最容易出錯。
 
@@ -116,6 +122,8 @@ MAX 註冊時填推薦碼有前 6 個月 8 折，開 MAX Token 折抵再 7 折�
 
 ## 總成本試算：1,000 USDT 從幣安領回台灣
 
+<img src="/binance-withdraw-taiwan/03-total-cost.png" alt="1,000 USDT 出金總成本：BEP20 轉 MAX 出金到 Bankee 約 53 元，TRC20 轉 MAX 市價賣約 149 元" loading="lazy" />
+
 假設你在幣安已經有 1,000 USDT，1 USDT 約 33 元，不計買賣價差：
 
 | 路線 | 幣安提領 | 賣 USDT 手續費 | 台幣提領 | 合計 | 占比 |
@@ -141,6 +149,8 @@ MAX 註冊時填推薦碼有前 6 個月 8 折，開 MAX Token 折抵再 7 折�
 ---
 
 ## 出金詐騙：看到這幾句話立刻停手
+
+<img src="/binance-withdraw-taiwan/04-scam.png" alt="幣安出金詐騙警訊：要先繳稅金或保證金、帳戶異常要匯解凍費、客服要你提供驗證碼" loading="lazy" />
 
 - 「出金前要先繳稅金或保證金」
 - 「帳戶異常，要先匯解凍費」

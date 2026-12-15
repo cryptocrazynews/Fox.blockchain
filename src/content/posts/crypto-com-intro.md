@@ -7,6 +7,10 @@ platform: "crypto-com"
 author: "編輯部"
 pubDate: 2026-06-10
 updatedDate: 2026-06-10
+video:
+  url: "https://www.youtube.com/watch?v=M6CHChvoD_Y"
+  title: "日本福岡旅行全用 U 卡付錢！U 卡要不要報稅？Ether.fi、RedotPay、Crypto.com 實測"
+  uploadDate: 2026-05-18
 glyph: "C"
 faqs:
   - q: "Crypto.com 的 $50 獎勵是直接送嗎？"

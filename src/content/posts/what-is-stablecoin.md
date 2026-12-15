@@ -27,7 +27,11 @@ faqs:
 
 比特幣一天可以漲跌 10%，這對想拿加密貨幣來付款、轉帳或暫時停泊資金的人很不方便。穩定幣就是為了解決這個問題出現的。這篇整理穩定幣的運作方式、主要種類、真實發生過的風險，以及台灣這一年的立法進度。
 
+<img src="/what-is-stablecoin/00-cover.png" alt="穩定幣是什麼封面：USDT、USDC 差在哪、會不會脫鉤，全球穩定幣市值約 2,788 億美元" loading="lazy" />
+
 ## 穩定幣怎麼做到「穩定」？三種類型
+
+<img src="/what-is-stablecoin/01-three-types.png" alt="穩定幣三種類型：法幣抵押型 USDT、USDC，加密資產抵押型 DAI、USDS，演算法或合成型 USDe" loading="lazy" />
 
 穩定幣不是一種東西，依照怎麼維持價格，可以分成三類：
 
@@ -42,6 +46,8 @@ faqs:
 2022 年的 UST 是演算法穩定幣，靠另一顆幣 LUNA 來維持價格，結果在市場恐慌時兩顆幣一起崩到接近歸零，是穩定幣史上最大的失敗案例。
 
 ## 2026 年主要穩定幣有哪些？
+
+<img src="/what-is-stablecoin/02-market-cap.png" alt="2026 年主要穩定幣市值：USDT 約 1,722 億美元、USDC 約 697 億、USDe 約 47 億、USDS 約 41 億、DAI 約 36 億、RLUSD 約 29 億" loading="lazy" />
 
 DefiLlama 2026 年 12 月 12 日的數字，全球穩定幣市值約 **2,788 億美元**，前幾名是：
 
@@ -61,6 +67,8 @@ DefiLlama 2026 年 12 月 12 日的數字，全球穩定幣市值約 **2,788 億
 
 ## USDT 和 USDC 差在哪？
 
+<img src="/what-is-stablecoin/03-usdt-vs-usdc.png" alt="USDT 和 USDC 比較表：發行公司、市值、監理、準備金揭露與台灣交易所支援程度" loading="lazy" />
+
 這是最常被問的問題。
 
 | 比較 | USDT | USDC |
@@ -75,6 +83,8 @@ DefiLlama 2026 年 12 月 12 日的數字，全球穩定幣市值約 **2,788 億
 **在台灣用新台幣進出加密貨幣，USDT 最方便**，因為 MAX、幣託都有新台幣直接買 USDT 的交易對。USDT 的完整介紹、怎麼買、選哪條鏈，看 [USDT 是什麼](/posts/what-is-usdt/)。
 
 ## 穩定幣真的穩定嗎？三次真實的脫鉤
+
+<img src="/what-is-stablecoin/04-depeg.png" alt="穩定幣脫鉤三案例：2022 年 5 月 UST 崩盤、USDT 短暫跌到約 0.95 美元，2023 年 3 月 USDC 跌到約 0.88 美元" loading="lazy" />
 
 穩定幣「設計上」是 1 美元，但歷史上出過事：
 

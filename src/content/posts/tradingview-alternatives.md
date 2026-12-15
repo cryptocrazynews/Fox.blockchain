@@ -6,6 +6,10 @@ answer: "如果你主要看加密貨幣，OpenMarket 和 Velo 的免費版已經
 platform: "binance"
 author: "小狐狸"
 pubDate: 2026-11-29
+video:
+  url: "https://www.youtube.com/watch?v=gvERYs4GgW4"
+  title: "TradingView 越來越難用？我找到的免費替代品！"
+  uploadDate: 2026-11-29
 glyph: "📈"
 faqs:
   - q: "TradingView 免費版現在有哪些限制？"

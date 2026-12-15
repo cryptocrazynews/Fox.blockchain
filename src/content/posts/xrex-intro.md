@@ -7,6 +7,10 @@ platform: "xrex"
 author: "小狐狸"
 pubDate: 2026-06-11
 updatedDate: 2026-06-11
+video:
+  url: "https://www.youtube.com/watch?v=erDAkI0V_pg"
+  title: "【XREX 開箱】台灣最強資安交易所？4.1 億洗錢案後，還能開戶嗎？｜2026 台灣交易所評測 EP3"
+  uploadDate: 2026-06-05
 glyph: "X"
 faqs:
   - q: "XREX 安全嗎？創辦人洗錢案後還能開戶嗎？"

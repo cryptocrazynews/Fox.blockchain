@@ -5,6 +5,10 @@ excerpt: "Polymarket 是全球最大的預測市場，讓你用加密貨幣對�
 answer: "Polymarket 是全球最大的去中心化預測市場，2020 年在 Polygon 鏈上線、用 USDC 穩定幣結算，讓用戶對選舉、體育、加密等真實事件以「Yes/No」合約下注，價格即代表市場預期的機率。它在 2025 年底透過收購 CFTC 持牌交易所重返美國、推出受監理的 Polymarket US。台灣不在其官方開放名單內，台灣用戶實務上多透過自託管錢包與 USDC 參與國際版，需自行承擔法律與資金風險。"
 author: "小狐狸"
 pubDate: 2026-06-18
+video:
+  url: "https://www.youtube.com/watch?v=uldjcSKQLqY"
+  title: "Polymarket 完整教學！台灣人能用嗎？"
+  uploadDate: 2026-03-19
 glyph: "📊"
 faqs:
   - q: "Polymarket 是什麼？是賭博嗎？"

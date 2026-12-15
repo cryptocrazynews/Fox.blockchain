@@ -6,6 +6,10 @@ answer: "用歷史數據看，想精準「抄到最低點」幾乎不可能，�
 author: "小狐狸"
 pubDate: 2026-06-21
 updatedDate: 2026-12-13
+video:
+  url: "https://www.youtube.com/watch?v=UugjO-Q6U0o"
+  title: "比特幣熊市結束了嗎？我現在會買入的五個理由"
+  uploadDate: 2026-09-05
 glyph: "📉"
 faqs:
   - q: "比特幣可以抄底嗎？"

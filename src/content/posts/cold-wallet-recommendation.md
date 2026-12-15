@@ -27,9 +27,13 @@ faqs:
 
 如果你還不確定自己需不需要冷錢包，先看 [冷錢包熱錢包是什麼](/posts/2026-07-18-冷錢包熱錢包是什麼/)，那篇講的是觀念：私鑰放在哪、為什麼放交易所不算自己保管、多少金額才值得買。這篇接著回答下一個問題：**到底要買哪一台，去哪裡買。**
 
+<img src="/cold-wallet-recommendation/00-cover.png" alt="冷錢包推薦 2026 封面：Ledger、Trezor、CoolWallet 三品牌 9 款比較，入門價 59 美元起，約新台幣 1,900 元" loading="lazy" />
+
 這篇是依各品牌官網和評測網站的公開資料整理的比較，不是每一台都實際開箱過，價格和規格以各官網為準。
 
 ## 2026 年冷錢包推薦一張表
+
+<img src="/cold-wallet-recommendation/01-price.png" alt="冷錢包價格比較圖：Trezor Safe 3 約 59 到 79 美元、Ledger Nano S Plus 79 美元、Trezor Safe 5 約 129 美元、Ledger Nano X 和 CoolWallet Pro 149 美元、Ledger Flex 249 美元、Ledger Stax 399 美元" loading="lazy" />
 
 價格是美元官網售價，台幣以 1 美元約 33 元估算。
 
@@ -58,6 +62,8 @@ Ledger 是法國品牌，產品線從 79 美元的 Nano S Plus 到 399 美元的
 
 **適合：** 想要一家廠商把軟硬體都做好、幣種支援最多的人。新手入門選 Nano S Plus，常用手機選 Nano X。
 
+延伸閱讀：[Ledger 漏洞怎麼辦？Taproot 自查 3 步驟](/posts/ledger-taproot-check/)
+
 ### Trezor：韌體開源，入門價格最低
 
 Trezor 是捷克品牌，也是最早的硬體錢包之一。它的特色是**韌體完全開源**，全世界的工程師都能檢查程式碼有沒有後門。Safe 系列加了安全晶片，最新的 Safe 7 同時用 TROPIC01 和 OPTIGA 兩顆晶片，也支援藍牙。
@@ -75,6 +81,8 @@ CoolWallet 是台灣公司 CoolBitX（酷必得）的產品，最大特色是**�
 
 ## 台灣人買冷錢包，最重要的是去哪裡買
 
+<img src="/cold-wallet-recommendation/02-where-to-buy.png" alt="台灣人買冷錢包三條規則：只在品牌官網或授權經銷商買、不買二手、收到先檢查包裝與助記詞" loading="lazy" />
+
 **2026 年 10 月的 Ledger 經銷商植入事件，是今年最該記住的教訓。**
 
 依 The Block 2026 年 10 月 13 日報導，東南亞經銷商 CryptoBilis 販售的部分 Ledger 被植入了 LTE 模組，會在使用者設定時偷走 24 個助記詞，估計損失超過 8,600 萬美元，這個數字 Ledger 尚未證實。植入的模組沒有動到 Ledger 的安全晶片，問題出在**買到被動過手腳的裝置，助記詞在設定當下就被偷看**。事件後德國連鎖家電通路 MediaMarkt Saturn 暫停販售 Ledger，Trezor 把 CryptoBilis 從經銷商名單移除，OneKey 也終止了它的授權。
@@ -88,6 +96,8 @@ CoolWallet 是台灣公司 CoolBitX（酷必得）的產品，最大特色是**�
 跨國從官網訂購要多等運費和時間，但這是買冷錢包唯一不能省的地方。
 
 ## 買回來之後：設定冷錢包的五個步驟
+
+<img src="/cold-wallet-recommendation/03-setup.png" alt="設定冷錢包五步驟：只從官網下載 App、讓裝置自己產生助記詞、助記詞不碰網路、先轉小額測試、再轉大額" loading="lazy" />
 
 1. **只從官網下載 App。** Ledger Live、Trezor Suite、CoolWallet App 都從官網或官方應用程式商店下載，不要點廣告或私訊給的連結。
 2. **讓裝置自己產生助記詞。** 12 或 24 個英文單字，親手抄在紙上，抄完照裝置指示驗證一次。

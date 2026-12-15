@@ -27,7 +27,11 @@ faqs:
 
 這篇是給「已經決定要開境外交易所帳戶、只差選哪間」的你。我把四間主流平台的現貨手續費、平台幣折抵、推薦碼補填和新戶獎勵門檻整理成一張表，數字都附上查證日期。活動和費率會調整，本文會定期更新，實際以你帳戶內顯示為準。
 
+<img src="/exchange-comparison-2026/00-cover.png" alt="交易所手續費比較 2026 封面：幣安、OKX、Gate、Crypto.com 費率與新戶優惠，最低吃單 0.075%" loading="lazy" />
+
 ## 一張表看完四家手續費
+
+<img src="/exchange-comparison-2026/01-fee-table.png" alt="四家交易所現貨手續費表：幣安掛單吃單 0.1%、OKX 掛單 0.08% 吃單 0.1%、Gate 0.1%、Crypto.com 掛單 0.065% 吃單 0.12%" loading="lazy" />
 
 以下是**一般用戶（VIP 0 或第一級）現貨費率**，查證時間是 2026 年 12 月。
 
@@ -43,6 +47,8 @@ faqs:
 資料來源：幣安費率見本站 [幣安手續費全攻略](/posts/binance-fees/)（2026/12/02 查證）；OKX 見 [OKX 推薦碼](/posts/okx-referral-code/)（2026/12/03）；Gate 見 [Gate 推薦碼](/posts/gate-referral-code/)（2026/12/05）；Crypto.com Exchange 為官方費率頁 2026/12/13 版本。
 
 ## 用實際金額算給你看
+
+<img src="/exchange-comparison-2026/02-year-calc.png" alt="每月吃單 10,000 USDT 一年手續費：幣安開 BNB 折抵 90 USDT，幣安未折抵、OKX、Gate 各 120 USDT，Crypto.com 144 USDT" loading="lazy" />
 
 假設你一個月用市價單（吃單）買賣合計 10,000 USDT：
 
@@ -60,6 +66,8 @@ faqs:
 
 ## 按需求直接給結論
 
+<img src="/exchange-comparison-2026/03-pick.png" alt="依需求選交易所：新手選幣安、常掛限價單選 OKX、買新幣選 Gate、要加密卡選 Crypto.com" loading="lazy" />
+
 **完全新手、只想開一間**：幣安。生態最完整、中文資源最多。註冊時填推薦碼，進帳戶後馬上開 BNB 折抵，手續費當天就降下來。註冊步驟看 [幣安註冊教學](/posts/binance-register-guide/)，推薦碼看 [幣安推薦碼](/posts/binance-referral-code/)。
 
 **常掛限價單、之後想玩鏈上**：OKX。掛單 0.08% 比幣安低，交易所和 Web3 錢包在同一個 App。要注意 OKX 的推薦碼一定要在建立帳號前填，建好就改不了，詳見 [OKX 推薦碼](/posts/okx-referral-code/)。兩家完整比較看 [OKX vs 幣安](/posts/okx-vs-binance/)。
@@ -69,6 +77,8 @@ faqs:
 **想要一張能刷的加密卡**：Crypto.com。卡片等級和獎勵都跟 CRO 鎖倉掛鉤，用推薦碼註冊就不能再領另一檔 App 新手獎勵，兩者只能選一個，先讀 [Crypto.com 介紹](/posts/crypto-com-intro/) 再決定。
 
 ## 境外交易所在台灣的兩個風險
+
+<img src="/exchange-comparison-2026/04-risks.png" alt="境外交易所兩個風險：未在台灣完成洗錢防制登記，以及幣安 2026 年 10 月底熱錢包被盜的資安事件" loading="lazy" />
 
 **第一，合規。** 這四間都不是在台灣完成洗錢防制登記的業者。台灣法律沒有禁止個人使用，但出了糾紛金管會管不到，也不在《虛擬資產服務法》的保護範圍內。依數位時代 2026 年 8 月 11 日報導，中華民國虛擬通貨商業同業公會的警示名單列了幣安、OKX、Gate.io 等境外平台，認為它們未在台登記，不應招攬台灣客戶。新法上路後的影響看 [虛擬資產服務法完全指南](/posts/2026-07-06-虛擬資產服務法完全指南/)。
 

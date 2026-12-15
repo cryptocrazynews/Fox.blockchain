@@ -26,9 +26,13 @@ faqs:
 
 搜「交易所排名」的時候，前幾名多半是 CoinMarketCap、CoinGecko 這類全球排行榜。那些表很完整，但對台灣人有兩個問題：第一，看不出哪家在台灣合規、哪家被警示；第二，台灣交易所不知道排在哪裡。
 
+<img src="/crypto-exchange-ranking/00-cover.png" alt="加密貨幣交易所排名 2026 封面：CoinGecko 2026/12/13 資料，全球第 1 是 Coinbase，前 15 名沒有一家在台灣合規名單內" loading="lazy" />
+
 所以這篇我直接用 [CoinGecko 交易平台排名](https://www.coingecko.com/zh-tw/%E4%BA%A4%E6%98%93%E5%B9%B3%E5%8F%B0)（2026 年 12 月 13 日查詢）的資料，整理全球前 15 名，再把台灣人常用的交易所排第幾一起列出來，最後告訴你這份排名怎麼用才不會選錯。
 
 ## 全球加密貨幣交易所排名：CoinGecko 前 15 名
+
+<img src="/crypto-exchange-ranking/01-global-top10.png" alt="CoinGecko 全球交易所排名前 10 名表：Coinbase、OKX、Kraken、幣安、Gate、Bitget、Bitstamp、Crypto.com、Bitvavo、KuCoin 的信任分數、交易量與台灣狀態" loading="lazy" />
 
 CoinGecko 的排名是綜合 **信任分數（Trust Score）**、24 小時交易量、幣種與交易對數量、網站流量等指標排出來的，不是單純比交易量。所以你會看到交易量最大的幣安排第 4，而不是第 1。
 
@@ -60,7 +64,11 @@ CoinGecko 的排名是綜合 **信任分數（Trust Score）**、24 小時交易
 
 **三，信任分數 10/10 也會出事。** 2026 年 10 月 30 日幣安熱錢包被盜約 63 億美元，官方表示由 SAFU 基金與公司資金承擔（[中央社](https://www.cna.com.tw/news/newsworld/20261030n004.aspx)）。排名高代表規模大、資料透明，不代表你的資產不會有風險。
 
+<img src="/crypto-exchange-ranking/02-volume-vs-rank.png" alt="24 小時交易量比較：幣安 70,610 BTC 排第 4、派網 25,422 排第 36、Coinbase 14,198 排第 1、幣託 88 排第 45、MAX 57 排第 70" loading="lazy" />
+
 ## 台灣人常用的交易所排第幾？
+
+<img src="/crypto-exchange-ranking/03-taiwan-used.png" alt="台灣人常用交易所排名表：MEXC 第 19、Bybit 第 21、派網第 36、幣託第 45、MAX 第 70，幣託、MAX、XREX、HOYA BIT 完成洗錢防制登記" loading="lazy" />
 
 這張是台灣人最常問的幾家，同樣是 CoinGecko 2026 年 12 月 13 日的資料：
 
@@ -101,6 +109,8 @@ CoinGecko 的排名是綜合 **信任分數（Trust Score）**、24 小時交易
 要注意，這份是「洗錢防制登記」，不是新法的許可證。《虛擬資產服務法》2026 年 6 月 30 日三讀，預計 2027 年第一季施行，之後要拿到許可才能營業，名單會再洗牌一次。新法整理在 [虛擬資產服務法完全指南](/posts/2026-07-06-虛擬資產服務法完全指南/)。
 
 ## 這份排名怎麼用？三個步驟
+
+<img src="/crypto-exchange-ranking/04-how-to-use.png" alt="交易所排名使用三步驟：先開台灣合規交易所、有需要再加境外大所、比較手續費出金速度幣種與介面" loading="lazy" />
 
 **第一步，先決定你需不需要台幣出入金。** 幾乎每個台灣人都需要，所以至少要有一個台灣合規交易所的帳戶。MAX 和幣託最常用，比較可以看 [MAX 和幣託哪個好](/posts/max-vs-bitopro/)。
 
