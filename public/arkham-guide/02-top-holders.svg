@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs><rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="44" font-weight="900" fill="#2b2320">誰持有最多比特幣？Arkham 實體頁統計</text>
+<text x="60" y="128" font-size="23" fill="#8a7a6d">2026 年 12 月 15 日，單位：萬顆 BTC，為 Arkham 已辨識部分或估計值</text>
+<text x="60" y="208" font-size="24" font-weight="700" fill="#2b2320">中本聰（估計）</text>
+<text x="60" y="232" font-size="18" fill="#8a7a6d">個人，依早期挖礦特徵</text>
+<rect x="330" y="182" width="640" height="44" rx="10" fill="#e8722a"/>
+<text x="980" y="214" font-size="24" font-weight="700" fill="#2b2320">109.4 萬</text>
+<text x="60" y="274" font-size="24" font-weight="700" fill="#2b2320">Coinbase</text>
+<text x="60" y="298" font-size="18" fill="#8a7a6d">交易所</text>
+<rect x="330" y="248" width="524" height="44" rx="10" fill="#e8722a"/>
+<text x="864" y="280" font-size="24" font-weight="700" fill="#2b2320">89.6 萬</text>
+<text x="60" y="340" font-size="24" font-weight="700" fill="#2b2320">Strategy</text>
+<text x="60" y="364" font-size="18" fill="#8a7a6d">上市公司</text>
+<rect x="330" y="314" width="499" height="44" rx="10" fill="#e8722a"/>
+<text x="839" y="346" font-size="24" font-weight="700" fill="#2b2320">85.3 萬</text>
+<text x="60" y="406" font-size="24" font-weight="700" fill="#2b2320">貝萊德 BlackRock</text>
+<text x="60" y="430" font-size="18" fill="#8a7a6d">ETF 發行商</text>
+<rect x="330" y="380" width="416" height="44" rx="10" fill="#e8722a"/>
+<text x="756" y="412" font-size="24" font-weight="700" fill="#2b2320">71.1 萬</text>
+<text x="60" y="472" font-size="24" font-weight="700" fill="#2b2320">幣安 Binance</text>
+<text x="60" y="496" font-size="18" fill="#8a7a6d">交易所</text>
+<rect x="330" y="446" width="412" height="44" rx="10" fill="#e8722a"/>
+<text x="752" y="478" font-size="24" font-weight="700" fill="#2b2320">70.5 萬</text>
+<text x="60" y="538" font-size="24" font-weight="700" fill="#2b2320">美國政府</text>
+<text x="60" y="562" font-size="18" fill="#8a7a6d">政府，多為查扣</text>
+<rect x="330" y="512" width="180" height="44" rx="10" fill="#e8722a"/>
+<text x="520" y="544" font-size="24" font-weight="700" fill="#2b2320">30.7 萬</text>
+<text x="60" y="600" font-size="22" fill="#2b2320">Strategy 約 18.4 萬顆由富達託管，鏈上只辨識出一部分。實體頁數字不是審計報告。</text>
+<text x="1160" y="652" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text></svg>

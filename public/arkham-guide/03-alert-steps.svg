@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs><rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="88" font-size="44" font-weight="900" fill="#2b2320">Arkham 巨鯨通知怎麼設？6 步驟</text>
+<text x="60" y="128" font-size="23" fill="#8a7a6d">依 Arkham 官方 Alerts 說明，範例：比特幣 1,000 萬美元以上轉帳</text>
+<rect x="60" y="170" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="104" cy="216" r="26" fill="#e8722a"/><text x="104" y="225" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">1</text>
+<text x="146" y="226" font-size="28" font-weight="700" fill="#2b2320">New Alert</text>
+<text x="84" y="282" font-size="21" fill="#2b2320">登入後進 Alerts</text>
+<text x="84" y="318" font-size="21" fill="#8a7a6d">按 New Alert 開始</text>
+<polygon points="406,252 424,262 406,272" fill="#f0a35e"/>
+<rect x="430" y="170" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="474" cy="216" r="26" fill="#e8722a"/><text x="474" y="225" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">2</text>
+<text x="516" y="226" font-size="28" font-weight="700" fill="#2b2320">Counterparty</text>
+<text x="454" y="282" font-size="21" fill="#2b2320">選要追的實體或地址</text>
+<text x="454" y="318" font-size="21" fill="#8a7a6d">例：巨鯨地址、幣安</text>
+<polygon points="776,252 794,262 776,272" fill="#f0a35e"/>
+<rect x="800" y="170" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="844" cy="216" r="26" fill="#e8722a"/><text x="844" y="225" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">3</text>
+<text x="886" y="226" font-size="28" font-weight="700" fill="#2b2320">Token</text>
+<text x="824" y="282" font-size="21" fill="#2b2320">選幣種</text>
+<text x="824" y="318" font-size="21" fill="#8a7a6d">例：BTC，選包含</text>
+<rect x="60" y="385" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="104" cy="431" r="26" fill="#e8722a"/><text x="104" y="440" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">4</text>
+<text x="146" y="441" font-size="28" font-weight="700" fill="#2b2320">Amount</text>
+<text x="84" y="497" font-size="21" fill="#2b2320">選美元或幣量</text>
+<text x="84" y="533" font-size="21" fill="#8a7a6d">例：1,000 萬美元以上</text>
+<polygon points="406,467 424,477 406,487" fill="#f0a35e"/>
+<rect x="430" y="385" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="474" cy="431" r="26" fill="#e8722a"/><text x="474" y="440" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">5</text>
+<text x="516" y="441" font-size="28" font-weight="700" fill="#2b2320">Network</text>
+<text x="454" y="497" font-size="21" fill="#2b2320">選區塊鏈</text>
+<text x="454" y="533" font-size="21" fill="#8a7a6d">例：Bitcoin</text>
+<polygon points="776,467 794,477 776,487" fill="#f0a35e"/>
+<rect x="800" y="385" width="340" height="185" rx="18" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<circle cx="844" cy="431" r="26" fill="#e8722a"/><text x="844" y="440" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">6</text>
+<text x="886" y="441" font-size="28" font-weight="700" fill="#2b2320">命名並建立</text>
+<text x="824" y="497" font-size="21" fill="#2b2320">選 Email、Telegram 等</text>
+<text x="824" y="533" font-size="21" fill="#8a7a6d">按 Create Alert</text>
+<text x="60" y="618" font-size="21" fill="#2b2320">通知額度看 Alerts 頁左下角。用實體設通知，一次涵蓋它底下所有地址。</text>
+<text x="1160" y="652" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text></svg>
