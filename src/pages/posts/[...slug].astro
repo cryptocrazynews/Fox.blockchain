@@ -142,6 +142,13 @@ const others = (await getCollection("posts", ({ data: d }) => !d.draft))
 
       <PromoCTA platformId={data.platform} />
 
+      {author === SITE.author && (
+        <aside class="author-box">
+          <span class="lab">關於作者</span>
+          <p><a href="/author/" rel="author">小狐狸</a>｜2018 年進入幣圈，曾任職 DeFi 項目方、預測市場與加密貨幣交易所。現在經營小狐狸區塊鏈，整理台灣人用得到的交易所、U 卡、報稅與法規資訊。</p>
+        </aside>
+      )}
+
       {data.faqs.length > 0 && (
         <div class="faq">
           <h2 class="lab">常見問題</h2>

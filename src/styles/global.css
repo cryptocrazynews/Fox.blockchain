@@ -100,6 +100,12 @@ img{max-width:100%}
 .answer .lab .d{width:7px;height:7px;border-radius:50%;background:var(--cobalt);display:inline-block}
 .answer p{margin:9px 0 0;font-size:17px;font-weight:500;color:var(--ink);line-height:1.5}
 
+/* 文章底部作者欄 */
+.author-box{margin:40px 0 0;border-top:1px solid var(--line);padding:20px 0 0}
+.author-box .lab{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--slate);font-weight:600}
+.author-box p{margin:8px 0 0;font-size:15px;line-height:1.65;color:var(--ink-soft)}
+.author-box a{color:var(--ink);font-weight:600;text-decoration:none}
+
 /* article body (markdown) */
 .body{font-size:17px;color:var(--ink-soft);line-height:1.78}
 .body :is(p,ul,ol){margin:0 0 20px}

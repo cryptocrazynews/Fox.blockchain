@@ -4,12 +4,11 @@ import { SITE } from "../config";
 import { getCollection } from "astro:content";
 
 // 作者頁：Google 評估金融類內容時很看重「誰寫的、憑什麼」。
-// 下面「關於小狐狸」那段只寫了網站與頻道上公開的事。
-// 如果你願意公開更多經歷（入圈年份、相關工作或證照、曾受訪的媒體），
-// 直接加在那段的 <p> 裡，並同步改 desc 這一行。
+// 「關於小狐狸」和「我寫文章的原則」是作者本人定稿的文字；要改經歷時，同步改 desc 這一行。
+const EMAIL = "chaininplain@gmail.com";
 
 const desc =
-  "小狐狸是《小狐狸區塊鏈》網站與 YouTube 頻道的作者，用白話文寫台灣加密貨幣教學：交易所開戶與出入金、手續費、錢包保管與法規。這裡是作者介紹、寫作原則與所有文章。";
+  "小狐狸 2018 年進入幣圈，曾任職 DeFi 項目方、預測市場與加密貨幣交易所，現在經營《小狐狸區塊鏈》網站與 YouTube 頻道，整理台灣人用得到的交易所、U 卡、報稅與法規資訊。這裡是作者介紹、寫作原則與所有文章。";
 
 const fmt = (d: Date) => d.toISOString().slice(0, 10);
 
@@ -36,6 +35,7 @@ const personSchema = {
     url: authorUrl,
     description: desc,
     sameAs: [SITE.youtube],
+    email: `mailto:${EMAIL}`,
     worksFor: { "@type": "Organization", name: SITE.name, url: SITE.url },
     knowsAbout: ["加密貨幣", "比特幣", "加密貨幣交易所", "穩定幣", "冷錢包", "虛擬資產服務法"],
   },
@@ -50,9 +50,11 @@ const personSchema = {
 
       <div class="body" style="margin-top:30px">
         <h2>關於小狐狸</h2>
-        <p>我是小狐狸，《小狐狸區塊鏈》網站和 <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube 頻道</a>的作者。頻道做的是把加密貨幣新聞、交易所和工具講成一般人聽得懂的話，網站則把這些內容整理成隨時查得到的教學。</p>
+        <p>我是小狐狸。</p>
+        <p>2018 年進入幣圈，到現在 9 年了。這些年我待過 DeFi 項目方、預測市場和加密貨幣交易所，客服、社群經營、SEO 都做過，參與過項目方怎麼設計機制，經歷了三輪的牛熊市。</p>
+        <p>在業內最常遇到的，是新手因為知識門檻過高，踩過坑、看不懂報導在講什麼。所以我在 2026 開始經營 <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube 頻道</a>和這個網站，把我實際用過、查證過的資訊整理成台灣人看得懂的教學。</p>
         <p>頻道的核心是實測開箱：台灣交易所一間一間實際開戶（MAX、BitoPro、XREX），也把 U 卡帶去日本福岡，從機票、住宿到叫車整趟實際刷過一輪，再回來告訴你哪裡好用、哪裡會卡關。</p>
-        {/* 想補上更多經歷（入圈年份、相關工作、證照、受訪媒體），寫在這裡 */}
+        <p>聯絡我：<a href={`mailto:${EMAIL}`}>{EMAIL}</a>｜YouTube：<a href={SITE.youtube} target="_blank" rel="noopener noreferrer">@Fox.blockchain</a></p>
 
         <h2>我寫什麼</h2>
         <ul>
@@ -62,16 +64,20 @@ const personSchema = {
           <li><strong>法規：</strong><a href="/posts/2026-07-06-虛擬資產服務法完全指南/">虛擬資產服務法完全指南</a>和每週的法規整理。</li>
         </ul>
 
-        <h2>我怎麼寫</h2>
-        <p><strong>數字有日期、有來源。</strong>費率、限額、價格都會寫查核日期，並盡量連到官方幫助中心或公告。官方沒寫的數字，我會直接說沒查到。</p>
-        <p><strong>實測和資料整理分開講。</strong>自己走過的流程會寫成實測；沒有實際用過、只是整理官方規格與公開資料的，文章裡會明說。</p>
-        <p><strong>風險寫在前面。</strong>加密貨幣是高風險資產，每篇都有風險聲明。任何要你「先繳稅、先付保證金才能出金」的，都是詐騙。</p>
+        <h2>我寫文章的原則</h2>
+        <ul>
+          <li>每篇文章標註資料來源和更新日期。</li>
+          <li>交易所與 U 卡教學，是我實際開戶、入金、操作過才寫。</li>
+          <li>有推薦碼或合作關係的頁面，一律標示清楚。</li>
+          <li>不喊單，不保證獲利。</li>
+        </ul>
+        <p>加密貨幣是高風險資產，每篇都有風險聲明。任何要你「先繳稅、先付保證金才能出金」的，都是詐騙。</p>
 
         <h2>利益揭露</h2>
         <p>部分文章含交易所推薦連結與推薦碼，你透過它註冊，我可能拿到返佣，你的費率不會因此變高。推薦連結在網頁裡都標示為贊助連結。平台的缺點和風險我一樣照寫。</p>
 
         <h2>發現內容過期或寫錯？</h2>
-        <p>交易所的活動和費率變得很快。如果你發現哪篇文章的數字過期或寫錯，歡迎到 <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube 頻道</a>留言或私訊告訴我，我確認後會更新內容和更新日期。</p>
+        <p>交易所的活動和費率變得很快。如果你發現哪篇文章的數字過期或寫錯，歡迎寄信到 <a href={`mailto:${EMAIL}`}>{EMAIL}</a>，或到 <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube 頻道</a>留言告訴我，我確認後會更新內容和更新日期。</p>
 
         <h2>最近更新的文章</h2>
         <p>目前共 {posts.length} 篇，完整清單在 <a href="/articles/">全部文章</a>。</p>

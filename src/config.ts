@@ -107,9 +107,10 @@ export const PLATFORMS: Platform[] = [
     type: "錢包",
     code: "R2Z63B",
     url: "https://link.metamask.io/rewards?referral=R2Z63B",
-    benefit: "Rewards 點數計畫：交易、刷卡、推薦都累點",
-    activity: "用推薦碼加入 Rewards 起手點數加倍（250 → 500 點）",
-    activityNote: "點數規則依當季 Season 為準，部分地區不適用",
+    // 2026/12/16 查 MetaMask 官方說明：Rewards Season 1 已結束，沒有新季度計畫，推薦碼改成手續費返還
+    benefit: "前 30 天合格交易返還 50% MetaMask 手續費",
+    activity: "用推薦碼加入，前 30 天 Swap、永續合約等合格交易返還 50% MetaMask 手續費",
+    activityNote: "Rewards Season 1 已結束，目前以活動為主；適用交易依地區而定",
     post: "metamask-intro",
   },
   {
