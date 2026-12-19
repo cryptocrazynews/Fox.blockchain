@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Serif CJK TC','Noto Serif TC','Source Han Serif TC','Songti TC','PMingLiU',serif">
+<rect width="1200" height="675" fill="#1a1512"/>
+<text x="64" y="66" font-size="17" letter-spacing="7" fill="#d03a2a">XSTOCKS · ONDO · ROBINHOOD · 2027 比較</text>
+<text x="88" y="250" font-size="104" font-weight="500" fill="#f3ebe0">美股代幣</text>
+<text x="88" y="378" font-size="92" font-weight="500" fill="#f3ebe0">買到的<tspan fill="#d03a2a">不是股票</tspan></text>
+<text x="92" y="468" font-size="27" fill="#a39a92">台灣人怎麼買 · 三條路成本 · 6 個風險</text>
+<g transform="translate(1015,300)" fill="none">
+<circle r="150" stroke="#3a332e" stroke-width="2"/>
+<circle r="122" stroke="#7a2a20" stroke-width="2.5"/>
+<circle r="90" stroke="#a83324" stroke-width="2.5"/>
+<line x1="0" y1="0" x2="110" y2="-120" stroke="#a83324" stroke-width="2"/>
+<line x1="0" y1="0" x2="-118" y2="96" stroke="#3a332e" stroke-width="2"/>
+<line x1="0" y1="0" x2="120" y2="105" stroke="#a83324" stroke-width="2"/>
+<circle cx="110" cy="-120" r="11" fill="#f3ebe0"/>
+<circle cx="-118" cy="96" r="8" fill="#5a524c"/>
+<circle cx="120" cy="105" r="11" fill="#f3ebe0"/>
+<circle r="46" fill="#d03a2a"/>
+<circle cx="12" cy="-12" r="10" fill="#f3ebe0"/>
+</g>
+<text x="1136" y="628" text-anchor="end" font-size="18" letter-spacing="3" fill="#8a8079">NASDAQ 2027 Q2 · CBOE × ONDO · 查核 12/19</text>
+</svg>
