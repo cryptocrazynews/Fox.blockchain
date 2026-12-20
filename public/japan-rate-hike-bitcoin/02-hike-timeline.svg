@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="84" font-size="44" font-weight="900" fill="#2b2320">日本升息時間軸：比特幣當下怎麼反應？</text>
+<text x="60" y="124" font-size="23" fill="#8a7a6d">日銀政策利率（柱高）與升息當下的日圓、比特幣反應，2025 年 1 月 0.5% 省略</text>
+<line x1="80" y1="470" x2="1130" y2="470" stroke="#2b2320" stroke-width="2"/>
+<g font-size="20" fill="#2b2320" text-anchor="middle">
+<rect x="110" y="462" width="110" height="8" rx="3" fill="#f0a35e"/>
+<text x="165" y="448" font-size="24" font-weight="700" fill="#e8722a">約 0%</text>
+<text x="165" y="502" font-weight="700">2024/3/19</text>
+<text x="165" y="530" font-size="18" fill="#8a7a6d">結束負利率</text>
+<text x="165" y="556" font-size="18" fill="#8a7a6d">市場預期內</text>
+
+<rect x="280" y="430" width="110" height="40" rx="3" fill="#c0392b"/>
+<text x="335" y="416" font-size="24" font-weight="700" fill="#c0392b">0.25%</text>
+<text x="335" y="502" font-weight="700">2024/7/31</text>
+<text x="335" y="530" font-size="18" fill="#c0392b">日圓急升 162→145</text>
+<text x="335" y="556" font-size="18" fill="#c0392b">8/5 比特幣兌日圓</text>
+<text x="335" y="580" font-size="18" fill="#c0392b">跌約 15%</text>
+
+<rect x="450" y="350" width="110" height="120" rx="3" fill="#f0a35e"/>
+<text x="505" y="336" font-size="24" font-weight="700" fill="#e8722a">0.75%</text>
+<text x="505" y="502" font-weight="700">2025/12/19</text>
+<text x="505" y="530" font-size="18" fill="#8a7a6d">日圓反而走貶</text>
+<text x="505" y="556" font-size="18" fill="#8a7a6d">比特幣當下平穩</text>
+
+<rect x="620" y="310" width="110" height="160" rx="3" fill="#f0a35e"/>
+<text x="675" y="296" font-size="24" font-weight="700" fill="#e8722a">1.0%</text>
+<text x="675" y="502" font-weight="700">2026/6/16</text>
+<text x="675" y="530" font-size="18" fill="#8a7a6d">短暫下跌</text>
+<text x="675" y="556" font-size="18" fill="#8a7a6d">回到約 6.6 萬美元</text>
+
+<rect x="790" y="270" width="110" height="200" rx="3" fill="#f0a35e"/>
+<text x="845" y="256" font-size="24" font-weight="700" fill="#e8722a">1.25%</text>
+<text x="845" y="502" font-weight="700">2026/9/18</text>
+<text x="845" y="530" font-size="18" fill="#8a7a6d">日圓走貶</text>
+<text x="845" y="556" font-size="18" fill="#8a7a6d">站上約 7.7 萬美元</text>
+
+<rect x="960" y="230" width="110" height="240" rx="3" fill="#e8722a"/>
+<text x="1015" y="216" font-size="24" font-weight="700" fill="#e8722a">1.5%</text>
+<text x="1015" y="502" font-weight="700">2026/12/18</text>
+<text x="1015" y="530" font-size="18" fill="#8a7a6d">日圓 161 附近</text>
+<text x="1015" y="556" font-size="18" fill="#8a7a6d">跌破 4.4 萬後</text>
+<text x="1015" y="580" font-size="18" fill="#8a7a6d">站回 4.5 萬美元</text>
+</g>
+<rect x="60" y="150" width="560" height="96" rx="14" fill="#fff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="84" y="190" font-size="23" font-weight="700" fill="#2b2320">真正引爆平倉的是「日圓急升」</text>
+<text x="84" y="226" font-size="20" fill="#8a7a6d">不是升息幅度：2024 年 7 月只升到 0.25%</text>
+<text x="60" y="625" font-size="18" fill="#8a7a6d">資料：日本銀行、BIS、CoinDesk、CryptoSlate、crypto.news、Cointelegraph，查核 2026/12/20</text>
+<text x="1160" y="652" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text></svg>

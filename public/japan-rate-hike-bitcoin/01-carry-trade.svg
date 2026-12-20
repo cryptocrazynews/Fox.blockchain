@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient>
+<marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#e8722a"/></marker></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="84" font-size="44" font-weight="900" fill="#2b2320">日圓套利交易怎麼運作？</text>
+<text x="60" y="124" font-size="23" fill="#8a7a6d">借便宜日圓，買高報酬資產；日圓一急升，就得賣資產還錢</text>
+<g font-size="22">
+<rect x="60" y="160" width="230" height="130" rx="16" fill="#fff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="175" y="205" text-anchor="middle" font-size="26" font-weight="700" fill="#e8722a">1 借日圓</text>
+<text x="175" y="240" text-anchor="middle" fill="#2b2320">政策利率約 1.5%</text>
+<text x="175" y="270" text-anchor="middle" fill="#8a7a6d" font-size="19">日銀 12/18 決議</text>
+<rect x="340" y="160" width="230" height="130" rx="16" fill="#fff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="455" y="205" text-anchor="middle" font-size="26" font-weight="700" fill="#e8722a">2 換成美元</text>
+<text x="455" y="240" text-anchor="middle" fill="#2b2320">美元兌日圓約 161</text>
+<text x="455" y="270" text-anchor="middle" fill="#8a7a6d" font-size="19">1,610 萬日圓＝10 萬美元</text>
+<rect x="620" y="160" width="250" height="130" rx="16" fill="#fff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="745" y="205" text-anchor="middle" font-size="26" font-weight="700" fill="#e8722a">3 買高報酬資產</text>
+<text x="745" y="240" text-anchor="middle" fill="#2b2320">美債、美股、比特幣</text>
+<text x="745" y="270" text-anchor="middle" fill="#8a7a6d" font-size="19">假設年報酬 4%</text>
+<rect x="920" y="160" width="220" height="130" rx="16" fill="#e8722a"/>
+<text x="1030" y="205" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">4 賺利差</text>
+<text x="1030" y="242" text-anchor="middle" fill="#fff" font-size="24">約 2.5%</text>
+<text x="1030" y="272" text-anchor="middle" fill="#fff" font-size="19">前提：匯率不動</text>
+</g>
+<line x1="292" y1="225" x2="334" y2="225" stroke="#e8722a" stroke-width="4" marker-end="url(#ar)"/>
+<line x1="572" y1="225" x2="614" y2="225" stroke="#e8722a" stroke-width="4" marker-end="url(#ar)"/>
+<line x1="872" y1="225" x2="914" y2="225" stroke="#e8722a" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="60" y="320" width="1080" height="290" rx="16" fill="#fff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="90" y="366" font-size="27" font-weight="700" fill="#2b2320">一年後日圓升值多少，利差就被吃光？</text>
+<g font-size="22" fill="#2b2320">
+<text x="90" y="412" fill="#8a7a6d">一年後美元兌日圓</text><text x="420" y="412" fill="#8a7a6d">日圓升值</text><text x="640" y="412" fill="#8a7a6d">1 倍損益</text><text x="880" y="412" fill="#8a7a6d">5 倍槓桿</text>
+<line x1="90" y1="426" x2="1110" y2="426" stroke="#f2c9a3" stroke-width="2"/>
+<text x="90" y="464">161（不變）</text><text x="420" y="464">0%</text><text x="640" y="464" fill="#2f8a4a" font-weight="700">賺 2.5%</text><text x="880" y="464" fill="#2f8a4a" font-weight="700">賺 12.5%</text>
+<text x="90" y="508">153</text><text x="420" y="508">約 5.2%</text><text x="640" y="508" fill="#c0392b" font-weight="700">虧 2.8%</text><text x="880" y="508" fill="#c0392b" font-weight="700">虧 14%</text>
+<text x="90" y="552">145（2024 年 8 月水準）</text><text x="420" y="552">約 11%</text><text x="640" y="552" fill="#c0392b" font-weight="700">虧 8.7%</text><text x="880" y="552" fill="#c0392b" font-weight="700">虧約 43%</text>
+</g>
+<text x="90" y="594" font-size="19" fill="#8a7a6d">小狐狸試算：借 1.5%、投資報酬 4%，忽略手續費與稅。槓桿虧損以本金計。</text>
+<text x="1160" y="652" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text></svg>
