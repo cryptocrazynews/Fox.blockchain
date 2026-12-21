@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e8722a"/></marker></defs><rect width="1200" height="675" fill="url(#bg)"/><g font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<text x="60" y="80" font-size="44" font-weight="700" fill="#2b2320">台灣用戶的 KuCoin 應對流程</text>
+<text x="60" y="122" font-size="23" fill="#8a7a6d">先看身分，再看要不要轉出</text>
+<rect x="400" y="150" width="400" height="70" rx="12" fill="#e8722a"/>
+<text x="600" y="195" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">你有歐盟居住或國籍嗎？</text>
+<path d="M500 220 L320 280" stroke="#e8722a" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<path d="M700 220 L880 280" stroke="#e8722a" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<text x="320" y="248" font-size="20" fill="#8a7a6d">有</text>
+<text x="855" y="248" font-size="20" fill="#8a7a6d">沒有</text>
+<rect x="60" y="285" width="500" height="150" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="85" y="330" font-size="24" font-weight="700" fill="#e8722a">在禁令範圍內</text>
+<text x="85" y="370" font-size="20" fill="#2b2320">KuCoin 建議 2027/1/7 前提走資產</text>
+<text x="85" y="405" font-size="20" fill="#2b2320">盡早處理，不要拖到最後一週</text>
+<rect x="640" y="285" width="500" height="150" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="665" y="330" font-size="24" font-weight="700" fill="#e8722a">帳戶照常可用</text>
+<text x="665" y="370" font-size="20" fill="#2b2320">要轉出前，先查接收平台公告</text>
+<text x="665" y="405" font-size="20" fill="#2b2320">沒公告就問客服，再小額測試</text>
+<rect x="60" y="465" width="1080" height="170" rx="12" fill="#ffffff" stroke="#f2c9a3" stroke-width="2"/>
+<text x="85" y="508" font-size="24" font-weight="700" fill="#2b2320">兩種人都要記得</text>
+<text x="85" y="548" font-size="20" fill="#2b2320">1. 不要用中間錢包繞道轉進已封鎖的平台，可能被扣留或關帳戶</text>
+<text x="85" y="583" font-size="20" fill="#2b2320">2. 已經卡住：找 TxID、聯絡雙方客服、不要重送</text>
+<text x="85" y="618" font-size="20" fill="#2b2320">3. 官方不會要密碼或 2FA，說要付費解凍的都是詐騙</text>
+</g></svg>

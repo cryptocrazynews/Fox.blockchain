@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<rect width="1200" height="675" fill="#1a1512"/>
+<g font-family="'Noto Serif CJK TC','Noto Serif TC','Source Han Serif TC','Songti TC','PMingLiU',serif">
+<text x="80" y="110" font-size="17" letter-spacing="7" fill="#d03a2a">KUCOIN · 歐盟制裁 · 2026 查核</text>
+<line x1="80" y1="138" x2="160" y2="138" stroke="#a83324" stroke-width="2"/>
+<text x="76" y="290" font-size="104" font-weight="500" fill="#f3ebe0">KuCoin 被制裁</text>
+<text x="76" y="415" font-size="104" font-weight="500" fill="#f3ebe0">台灣人<tspan fill="#d03a2a">怎麼辦？</tspan></text>
+<text x="82" y="490" font-size="26" fill="#a39a92">幣安、Bybit 已擋轉帳，Crypto.com 查無公告</text>
+<text x="1120" y="610" font-size="17" letter-spacing="5" fill="#8a8079" text-anchor="end">12.17 通過 · 12.18 生效 · 1.7 期限</text>
+</g>
+<g transform="translate(975,300)">
+<circle r="150" fill="none" stroke="#3a332e" stroke-width="1.5"/>
+<circle r="112" fill="none" stroke="#3a332e" stroke-width="1.5"/>
+<circle r="74" fill="none" stroke="#7a2a20" stroke-width="2"/>
+<line x1="-118" y1="118" x2="118" y2="-118" stroke="#d03a2a" stroke-width="3"/>
+<circle r="42" fill="#d03a2a"/>
+<circle cx="12" cy="-10" r="9" fill="#f3ebe0"/>
+<circle cx="-150" cy="0" r="5" fill="#a39a92"/><circle cx="150" cy="0" r="5" fill="#a39a92"/>
+<circle cx="0" cy="-150" r="5" fill="#a39a92"/><circle cx="0" cy="150" r="5" fill="#a39a92"/>
+</g></svg>
