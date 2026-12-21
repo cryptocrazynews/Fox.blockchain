@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Sans CJK TC','Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs><rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="76" font-size="42" font-weight="700" fill="#2b2320">12/25 到期：合約擠在哪些價位？</text>
+<text x="60" y="114" font-size="23" fill="#8a7a6d">Deribit 比特幣選擇權未平倉量（顆），依履約價，2026/12/21 08:05 台北時間</text>
+<rect x="60" y="140" width="22" height="22" rx="4" fill="#e8722a"/><text x="92" y="159" font-size="20" fill="#2b2320">買權 Call 合計約 12.1 萬顆</text>
+<rect x="380" y="140" width="22" height="22" rx="4" fill="#8a7a6d"/><text x="412" y="159" font-size="20" fill="#2b2320">賣權 Put 合計約 8.9 萬顆</text>
+<line x1="110" y1="540.0" x2="1150" y2="540.0" stroke="#f2c9a3" stroke-width="1"/>
+<text x="100" y="546.0" text-anchor="end" font-size="18" fill="#8a7a6d">0</text>
+<line x1="110" y1="467.8" x2="1150" y2="467.8" stroke="#f2c9a3" stroke-width="1"/>
+<text x="100" y="473.8" text-anchor="end" font-size="18" fill="#8a7a6d">2,000</text>
+<line x1="110" y1="395.6" x2="1150" y2="395.6" stroke="#f2c9a3" stroke-width="1"/>
+<text x="100" y="401.6" text-anchor="end" font-size="18" fill="#8a7a6d">4,000</text>
+<line x1="110" y1="323.3" x2="1150" y2="323.3" stroke="#f2c9a3" stroke-width="1"/>
+<text x="100" y="329.3" text-anchor="end" font-size="18" fill="#8a7a6d">6,000</text>
+<line x1="110" y1="251.1" x2="1150" y2="251.1" stroke="#f2c9a3" stroke-width="1"/>
+<text x="100" y="257.1" text-anchor="end" font-size="18" fill="#8a7a6d">8,000</text>
+<rect x="118.8" y="527.7" width="20.8" height="12.3" fill="#e8722a"/>
+<rect x="141.6" y="424.6" width="20.8" height="115.4" fill="#8a7a6d"/>
+<text x="140.6" y="568" text-anchor="middle" font-size="18" fill="#2b2320">30K</text>
+<rect x="180.0" y="536.5" width="20.8" height="3.5" fill="#e8722a"/>
+<rect x="202.8" y="257.5" width="20.8" height="282.5" fill="#8a7a6d"/>
+<text x="201.8" y="568" text-anchor="middle" font-size="18" fill="#2b2320">35K</text>
+<rect x="241.1" y="529.4" width="20.8" height="10.6" fill="#e8722a"/>
+<rect x="263.9" y="239.3" width="20.8" height="300.7" fill="#8a7a6d"/>
+<text x="262.9" y="568" text-anchor="middle" font-size="18" fill="#2b2320">40K</text>
+<rect x="302.3" y="505.5" width="20.8" height="34.5" fill="#e8722a"/>
+<rect x="325.1" y="309.9" width="20.8" height="230.1" fill="#8a7a6d"/>
+<text x="324.1" y="568" text-anchor="middle" font-size="18" fill="#2b2320">45K</text>
+<rect x="363.5" y="457.7" width="20.8" height="82.3" fill="#e8722a"/>
+<rect x="386.3" y="356.7" width="20.8" height="183.3" fill="#8a7a6d"/>
+<text x="385.3" y="568" text-anchor="middle" font-size="18" fill="#2b2320">50K</text>
+<rect x="424.7" y="477.8" width="20.8" height="62.2" fill="#e8722a"/>
+<rect x="447.5" y="415.4" width="20.8" height="124.6" fill="#8a7a6d"/>
+<text x="446.5" y="568" text-anchor="middle" font-size="18" fill="#2b2320">55K</text>
+<rect x="485.8" y="305.4" width="20.8" height="234.6" fill="#e8722a"/>
+<rect x="508.6" y="350.3" width="20.8" height="189.7" fill="#8a7a6d"/>
+<text x="507.6" y="568" text-anchor="middle" font-size="18" fill="#2b2320">60K</text>
+<rect x="547.0" y="429.0" width="20.8" height="111.0" fill="#e8722a"/>
+<rect x="569.8" y="497.3" width="20.8" height="42.7" fill="#8a7a6d"/>
+<text x="568.8" y="568" text-anchor="middle" font-size="18" fill="#2b2320">65K</text>
+<rect x="608.2" y="424.7" width="20.8" height="115.3" fill="#e8722a"/>
+<rect x="631.0" y="447.1" width="20.8" height="92.9" fill="#8a7a6d"/>
+<text x="630.0" y="568" text-anchor="middle" font-size="18" fill="#2b2320">70K</text>
+<rect x="669.4" y="431.1" width="20.8" height="108.9" fill="#e8722a"/>
+<rect x="692.2" y="456.8" width="20.8" height="83.2" fill="#8a7a6d"/>
+<text x="691.2" y="568" text-anchor="middle" font-size="18" fill="#2b2320">75K</text>
+<rect x="730.6" y="241.7" width="20.8" height="298.3" fill="#e8722a"/>
+<rect x="753.4" y="422.7" width="20.8" height="117.3" fill="#8a7a6d"/>
+<text x="752.4" y="568" text-anchor="middle" font-size="18" fill="#2b2320">80K</text>
+<rect x="791.7" y="442.6" width="20.8" height="97.4" fill="#e8722a"/>
+<rect x="814.5" y="514.8" width="20.8" height="25.2" fill="#8a7a6d"/>
+<text x="813.5" y="568" text-anchor="middle" font-size="18" fill="#2b2320">85K</text>
+<rect x="852.9" y="335.8" width="20.8" height="204.2" fill="#e8722a"/>
+<rect x="875.7" y="518.1" width="20.8" height="21.9" fill="#8a7a6d"/>
+<text x="874.7" y="568" text-anchor="middle" font-size="18" fill="#2b2320">90K</text>
+<rect x="914.1" y="456.3" width="20.8" height="83.7" fill="#e8722a"/>
+<rect x="936.9" y="536.9" width="20.8" height="3.1" fill="#8a7a6d"/>
+<text x="935.9" y="568" text-anchor="middle" font-size="18" fill="#2b2320">95K</text>
+<rect x="975.3" y="311.1" width="20.8" height="228.9" fill="#e8722a"/>
+<rect x="998.1" y="530.1" width="20.8" height="9.9" fill="#8a7a6d"/>
+<text x="997.1" y="568" text-anchor="middle" font-size="18" fill="#2b2320">100K</text>
+<rect x="1036.4" y="434.1" width="20.8" height="105.9" fill="#e8722a"/>
+<rect x="1059.2" y="537.1" width="20.8" height="2.9" fill="#8a7a6d"/>
+<text x="1058.2" y="568" text-anchor="middle" font-size="18" fill="#2b2320">110K</text>
+<rect x="1097.6" y="334.7" width="20.8" height="205.3" fill="#e8722a"/>
+<rect x="1120.4" y="538.9" width="20.8" height="1.1" fill="#8a7a6d"/>
+<text x="1119.4" y="568" text-anchor="middle" font-size="18" fill="#2b2320">120K</text>
+<line x1="341.6" y1="205" x2="341.6" y2="540" stroke="#2b2320" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="349.6" y="223" font-size="19" font-weight="700" fill="#2b2320">指數 46,431</text>
+<line x1="532.1" y1="205" x2="532.1" y2="540" stroke="#e8722a" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="540.1" y="223" font-size="19" font-weight="700" fill="#e8722a">最大痛點 62,000</text>
+<text x="60" y="608" font-size="20" fill="#2b2320">現價下方堆滿賣權（35K、40K、45K 合計約 2.25 萬顆），上方 80K、100K、120K 買權約 2 萬顆多半會歸零</text>
+<text x="1160" y="652" text-anchor="end" font-size="18" fill="#8a7a6d">小狐狸區塊鏈 fox-blockchain.com</text></svg>

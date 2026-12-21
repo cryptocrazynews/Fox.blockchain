@@ -197,6 +197,8 @@ CoinGlass 在 [清算水平頁](https://www.coinglass.com/zh-TW/liquidation-leve
 
 **多空比** 是開多帳戶與開空帳戶的比例。要注意它算的是「人數」不是「金額」，一個大戶開空和一百個散戶開多，多空比會顯示多方很多，但金額可能是空方大。我只把它當輔助。
 
+延伸閱讀：[Deribit 是什麼？聖誕節近百億美元選擇權到期，最大痛點怎麼看](/posts/deribit-options-expiry/)
+
 ## 我怎麼把 4 個數據放在一起看？
 
 我自己在大跌或大漲時打開 CoinGlass，順序是這樣：
