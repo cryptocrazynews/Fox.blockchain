@@ -188,7 +188,7 @@ TradingView 免費版的限制：依 [官方方案頁](https://www.tradingview.c
 
 想直接在交易所看資金費率或做合約的人，通常會用 OKX 或幣安。**OKX 推薦碼 5758217**，[OKX 註冊連結](https://okx.com/join/5758217) 自動帶入；依 [OKX 推薦計畫 FAQ](https://www.okx.com/en-gb/help/what-is-okx-referral-program)，推薦碼必須在建立帳號前填，建立後不能新增或更改，新戶獎勵以推薦頁與帳號內顯示為準。細節在 [OKX 推薦碼](/posts/okx-referral-code/)。
 
-要誠實提醒：OKX、幣安都不在證期局 [虛擬資產服務提供者洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8) 內，目前名單是 11 家。《虛擬資產服務法》預計 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)），之後未取得許可的業者不得在台招攬，境外平台的服務可能調整。新法重點看 [虛擬資產服務法懶人包](/posts/taiwan-vasp-act/)。看資金費率其實不用開戶，CoinGlass 就看得到。
+要誠實提醒：OKX、幣安都不在證期局 [虛擬資產服務提供者洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8) 內，目前名單是 11 家。《虛擬資產服務法》預計 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)），之後未取得許可的業者不得在台招攬，境外平台的服務可能調整。新法重點看 [虛擬資產服務法懶人包](/posts/2026-07-06-虛擬資產服務法完全指南/)。看資金費率其實不用開戶，CoinGlass 就看得到。
 
 ## 小狐狸的建議
 

@@ -62,8 +62,6 @@ Ledger 是法國品牌，產品線從 79 美元的 Nano S Plus 到 399 美元的
 
 **適合：** 想要一家廠商把軟硬體都做好、幣種支援最多的人。新手入門選 Nano S Plus，常用手機選 Nano X。
 
-延伸閱讀：[Ledger 漏洞怎麼辦？Taproot 自查 3 步驟](/posts/ledger-taproot-check/)
-
 ### Trezor：韌體開源，入門價格最低
 
 Trezor 是捷克品牌，也是最早的硬體錢包之一。它的特色是**韌體完全開源**，全世界的工程師都能檢查程式碼有沒有後門。Safe 系列加了安全晶片，最新的 Safe 7 同時用 TROPIC01 和 OPTIGA 兩顆晶片，也支援藍牙。

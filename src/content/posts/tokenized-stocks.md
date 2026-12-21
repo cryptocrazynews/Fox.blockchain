@@ -166,7 +166,7 @@ MAX 的費率細節可以看 [MAX 手續費全攻略](/posts/max-fees/)，USDT �
 
 ### 風險 5：台灣法規保護不到
 
-Gate、OKX 都不在證期局 [虛擬資產服務提供者洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8) 內，名單目前共 11 家；台灣虛擬通貨公會也把 OKX、Gate 等未登記的境外平台列進警示名單（[動區](https://www.blocktempo.com/binance-taiwan-vasp-association-warning-list-aml-registration/)）。金管會推動的代幣化是債券、黃金優先，基金暫緩（[聯合新聞網](https://udn.com/news/story/7239/9486482)），台灣並沒有核准任何股票代幣。《虛擬資產服務法》預計 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)），之後未取得許可的業者不得在台招攬，境外平台對台灣用戶的服務可能調整。新法重點看 [虛擬資產服務法懶人包](/posts/taiwan-vasp-act/)。
+Gate、OKX 都不在證期局 [虛擬資產服務提供者洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8) 內，名單目前共 11 家；台灣虛擬通貨公會也把 OKX、Gate 等未登記的境外平台列進警示名單（[動區](https://www.blocktempo.com/binance-taiwan-vasp-association-warning-list-aml-registration/)）。金管會推動的代幣化是債券、黃金優先，基金暫緩（[聯合新聞網](https://udn.com/news/story/7239/9486482)），台灣並沒有核准任何股票代幣。《虛擬資產服務法》預計 2027 年第 1 季施行（[經濟日報](https://money.udn.com/money/story/5613/9871143)），之後未取得許可的業者不得在台招攬，境外平台對台灣用戶的服務可能調整。新法重點看 [虛擬資產服務法懶人包](/posts/2026-07-06-虛擬資產服務法完全指南/)。
 
 稅的部分，台灣目前沒有針對代幣化股票的專門規定。境外平台的獲利通常要從海外所得的角度看，金額大的人建議保留完整交易紀錄，並先問國稅局或會計師。
 
