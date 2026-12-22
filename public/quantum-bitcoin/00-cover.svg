@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Serif CJK TC','Noto Serif TC','Source Han Serif TC','Songti TC','PMingLiU',serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8f1"/><stop offset="1" stop-color="#fdeede"/></linearGradient></defs><rect width="1200" height="675" fill="#1a1512"/>
+<text x="64" y="66" font-size="17" letter-spacing="7" fill="#d03a2a">QUANTUM · 比特幣 · 2027 錢包自查</text>
+<text x="86" y="250" font-size="106" font-weight="500" fill="#f3ebe0">量子電腦</text>
+<text x="86" y="380" font-size="88" font-weight="500" fill="#f3ebe0">會破解<tspan fill="#d03a2a">比特幣</tspan>嗎？</text>
+<text x="90" y="468" font-size="27" fill="#a39a92">抗量子進度 · 錢包自查 3 步驟</text>
+<g transform="translate(1010,318)" fill="none">
+<circle r="168" stroke="#3a332e" stroke-width="2"/>
+<circle r="140" stroke="#7a2a20" stroke-width="2.5"/>
+<circle r="104" stroke="#a83324" stroke-width="2.5"/>
+<line x1="-168" y1="0" x2="168" y2="0" stroke="#3a332e" stroke-width="1.5"/>
+<line x1="0" y1="-168" x2="0" y2="168" stroke="#3a332e" stroke-width="1.5"/>
+<line x1="0" y1="0" x2="118" y2="-118" stroke="#a83324" stroke-width="2"/>
+<line x1="0" y1="0" x2="-126" y2="98" stroke="#a83324" stroke-width="2"/>
+<circle cx="118" cy="-118" r="11" fill="#f3ebe0"/>
+<circle cx="-126" cy="98" r="11" fill="#f3ebe0"/>
+<circle cx="140" cy="0" r="7" fill="#5a524c"/>
+<circle cx="0" cy="140" r="7" fill="#5a524c"/>
+<circle r="52" fill="#d03a2a"/>
+<circle cx="14" cy="-14" r="11" fill="#f3ebe0"/>
+</g>
+<text x="1136" y="628" text-anchor="end" font-size="18" letter-spacing="3" fill="#8a8079">公鑰 · 地址 · 遷移 · 防詐</text>
+</svg>
