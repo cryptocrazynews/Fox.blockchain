@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Noto Serif CJK TC','Noto Serif TC','Source Han Serif TC','Songti TC','PMingLiU',serif">
+<rect width="1200" height="675" fill="#1a1512"/>
+<text x="64" y="66" font-size="17" letter-spacing="7" fill="#d03a2a">SCAM ALERT · 虛擬貨幣詐騙 · 2026 總整理</text>
+<text x="88" y="250" font-size="104" font-weight="500" fill="#f3ebe0">虛擬貨幣詐騙</text>
+<text x="88" y="378" font-size="92" font-weight="500" fill="#f3ebe0">你<tspan fill="#d03a2a">認得出</tspan>嗎？</text>
+<text x="92" y="468" font-size="27" fill="#a39a92">假客服 · 假交易所 · 殺豬盤 · 外洩釣魚</text>
+<g transform="translate(985,330)" fill="none">
+<circle r="180" stroke="#3a332e" stroke-width="2"/>
+<circle r="150" stroke="#7a2a20" stroke-width="2.5" stroke-dasharray="14 10"/>
+<circle r="110" stroke="#a83324" stroke-width="2.5"/>
+<line x1="-180" y1="0" x2="-125" y2="0" stroke="#a83324" stroke-width="2"/>
+<line x1="125" y1="0" x2="180" y2="0" stroke="#a83324" stroke-width="2"/>
+<line x1="0" y1="-180" x2="0" y2="-125" stroke="#a83324" stroke-width="2"/>
+<line x1="0" y1="125" x2="0" y2="180" stroke="#a83324" stroke-width="2"/>
+<circle r="58" fill="#d03a2a"/>
+<circle cx="15" cy="-15" r="11" fill="#f3ebe0"/>
+</g>
+<text x="1136" y="628" text-anchor="end" font-size="18" letter-spacing="3" fill="#8a8079">6 種手法 · 3 個查證工具 · 6 步止損</text>
+</svg>
