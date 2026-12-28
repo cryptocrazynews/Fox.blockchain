@@ -112,6 +112,8 @@ SHRINCS 的取捨是簽章比較大：錢包不記錄簽過幾次時，簽章最
 
 這代表一件很實際的事：**今天沒有任何「抗量子比特幣地址」可以讓你搬過去。** 任何人說「現在把幣轉到量子安全地址」，不是搞錯就是詐騙。比特幣上一次大升級 Taproot 從提案到啟用花了好幾年，這次就算加速，也要經過審查、測試和全網共識。協助過把 Schnorr 簽章帶進比特幣的密碼學家 Tim Ruffing 12 月 12 日也說，換新的簽章密碼學 [應該是比特幣的首要任務](https://theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046)，但他講的是開發優先順序，不是叫大家恐慌。
 
+延伸閱讀：Zcash 已在 12 月 17 日啟用抗量子的 Bonsai 透明地址，跟比特幣的進度比較，看 [ZEC 是什麼？Zcash 逆勢大漲原因與台灣怎麼買](/posts/zcash-zec/)。
+
 ## 交易所在做什麼？放交易所的幣要不要擔心
 
 放在交易所的比特幣，地址由交易所管理，你沒辦法也不需要自己換。下面是三家和台灣人最相關的交易所目前公開的說法：
