@@ -1,0 +1,53 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+import { SITE_EN } from "../../i18n/en";
+import { getCollection } from "astro:content";
+
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
+const when = (p: any) => p.data.updatedDate ?? p.data.pubDate;
+const posts = (await getCollection("en", ({ data }) => !data.draft)).sort(
+  (a, b) => when(b).valueOf() - when(a).valueOf()
+);
+---
+
+<Base lang="en" path="/en/" altPath="/">
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Independent · Based in Taiwan</span>
+      <h1>Crypto in Taiwan, in plain English</h1>
+      <p>
+        Which exchanges are registered, what the courts say, how foreign residents can buy with New Taiwan dollars, and
+        which tools are worth your time. Written by the team behind the Chinese-language YouTube channel
+        <a href={SITE.youtube} target="_blank" rel="noopener noreferrer" style="color:var(--cobalt);text-decoration:underline">Fox.blockchain</a>.
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-top:36px">
+    <div class="section-h">
+      <h2 class="en-h2">Latest articles</h2>
+      <span>{posts.length} articles</span>
+    </div>
+    <div class="grid">
+      {posts.map((p) => (
+        <a class="card" href={`/en/posts/${p.id}/`}>
+          <div class="card-cover">
+            {p.data.cover ? <img src={p.data.cover} alt="" loading="lazy" decoding="async" /> : <span class="glyph">₿</span>}
+          </div>
+          <span class="cat">{p.data.category}</span>
+          <h3 class="en-h3">{p.data.title}</h3>
+          <p class="ex">{p.data.excerpt}</p>
+          <span class="meta">Updated {fmt(when(p))}</span>
+        </a>
+      ))}
+    </div>
+    <p style="color:var(--slate);font-size:15px;padding-bottom:56px;margin:0">
+      Read Chinese? The <a href="/" hreflang="zh-TW" style="color:var(--cobalt);text-decoration:underline">Chinese edition</a> has far more articles than {SITE_EN.name} in English.
+    </p>
+  </div>
+  <style>
+    .en-h2{font-family:var(--serif);font-weight:600;font-size:22px;margin:0}
+    .en-h3{font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.2;margin:12px 0 0;color:var(--ink)}
+  </style>
+</Base>

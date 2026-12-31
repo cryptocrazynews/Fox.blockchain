@@ -1,0 +1,150 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { SITE } from "../../../config";
+import { SITE_EN, getCtaEn } from "../../../i18n/en";
+import { getCollection, render } from "astro:content";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("en", ({ data }) => !data.draft);
+  return posts.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const updated = data.updatedDate ?? data.pubDate;
+const cta = getCtaEn(data.platform);
+const path = `/en/posts/${entry.id}/`;
+const canonical = new URL(path, SITE.url).href;
+
+// zh 欄位要對應到真的存在、而且不是草稿的中文文章，否則建置直接失敗，避免 hreflang 指到 404
+const zhPosts = await getCollection("posts", ({ data: d }) => !d.draft);
+if (data.zh && !zhPosts.some((p) => p.id === data.zh)) {
+  throw new Error(`英文文章 ${entry.id} 的 zh「${data.zh}」找不到對應的中文文章`);
+}
+const altPath = data.zh ? `/posts/${data.zh}/` : undefined;
+
+const abs = (p: string) => new URL(p, SITE.url).href;
+const publisher = {
+  "@type": "Organization",
+  name: SITE_EN.name,
+  url: abs("/en/"),
+  logo: { "@type": "ImageObject", url: abs("/favicon.png"), width: 512, height: 512 },
+};
+const schemas: object[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: data.title,
+    description: data.answer ?? data.excerpt,
+    datePublished: data.pubDate.toISOString(),
+    dateModified: updated.toISOString(),
+    inLanguage: "en",
+    author: { "@type": "Person", name: SITE_EN.author, alternateName: SITE.author, url: abs("/author/") },
+    publisher,
+    image: abs(data.cover ?? "/og-image.png"),
+    mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: abs("/en/") },
+      { "@type": "ListItem", position: 2, name: data.title, item: canonical },
+    ],
+  },
+];
+if (data.faqs.length > 0) {
+  schemas.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: data.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  });
+}
+
+const others = (await getCollection("en", ({ data: d }) => !d.draft)).filter((p) => p.id !== entry.id).slice(0, 3);
+---
+
+<Base lang="en" title={data.title} description={data.excerpt} ogType="article" path={path} image={data.cover} altPath={altPath}>
+  <article class="article">
+    <div class="read">
+      <a class="back" href="/en/">← All articles</a>
+      <span class="art-cat">{data.category}</span>
+      <h1 class="art-title">{data.title}</h1>
+      <div class="art-meta">
+        <a href="/author/" rel="author">{SITE_EN.author}</a>
+        <span>Updated {fmt(updated)}</span>
+      </div>
+
+      {data.answer && (
+        <div class="answer">
+          <span class="lab"><span class="d"></span> Short answer</span>
+          <p>{data.answer}</p>
+        </div>
+      )}
+
+      <div class="body"><Content /></div>
+
+      {cta && (
+        <div class="cta">
+          <span class="cta-lab">Referral offer · Taiwan residents</span>
+          <h3>{cta.name}: {cta.benefit}</h3>
+          <p class="sub">{cta.note}</p>
+          <div class="code-row">
+            <span class="code-chip">{cta.code}</span>
+            <a class="cta-go" href={cta.url} data-track={`en_article_cta:${cta.id}`} target="_blank" rel="sponsored nofollow noopener noreferrer">Sign up ↗</a>
+          </div>
+        </div>
+      )}
+
+      <aside class="author-box">
+        <span class="lab">About the author</span>
+        <p><a href="/author/" rel="author">Fox</a> has been in crypto since 2018 and has worked at a DeFi project, a prediction market and a crypto exchange. Fox now runs the Fox.blockchain YouTube channel and this site from Taiwan.</p>
+      </aside>
+
+      {data.faqs.length > 0 && (
+        <div class="faq">
+          <h2 class="lab">FAQ</h2>
+          <div style="margin-top:14px">
+            {data.faqs.map((f) => (
+              <details class="faq-item">
+                <summary><h3 class="faq-q">{f.q}</h3><span class="pm">+</span></summary>
+                <p class="faq-a">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <p class="disclaimer">
+        Risk notice: this article is general information, not investment or legal advice. Crypto is volatile and you can lose all of your money. Any message asking you to pay a tax or deposit before you can withdraw is almost certainly a scam.
+      </p>
+
+      {others.length > 0 && (
+        <>
+          <div class="section-h" style="margin-top:56px"><h3>Keep reading</h3></div>
+          <div class="grid" style="grid-template-columns:1fr;padding-bottom:0">
+            {others.map((p) => (
+              <a class="card card-row" href={`/en/posts/${p.id}/`} style="min-height:0">
+                <div class="card-cover">
+                  {p.data.cover ? <img src={p.data.cover} alt="" loading="lazy" decoding="async" /> : <span class="glyph">₿</span>}
+                </div>
+                <div class="card-row-text">
+                  <span class="cat">{p.data.category}</span>
+                  <h4>{p.data.title}</h4>
+                </div>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  </article>
+
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+</Base>

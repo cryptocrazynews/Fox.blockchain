@@ -1,5 +1,6 @@
 ---
 import { SITE } from "../config";
+import { SITE_EN } from "../i18n/en";
 import "../styles/global.css";
 
 interface Props {
@@ -8,10 +9,16 @@ interface Props {
   ogType?: string;
   path?: string;
   image?: string;
+  // 語言：預設中文，英文頁傳 "en"
+  lang?: "zh" | "en";
+  // 對應的另一種語言頁面路徑：有傳才輸出 hreflang，語言切換也會連過去
+  altPath?: string;
 }
 const {
   title,
-  description = SITE.description,
+  lang = "zh",
+  altPath,
+  description = lang === "en" ? SITE_EN.description : SITE.description,
   ogType = "website",
   path = Astro.url.pathname,
   image,
@@ -20,16 +27,25 @@ const {
 // 分享縮圖：有傳 image 就用文章圖片，沒有就用預設的 og-image（logo）
 const ogImage = new URL(image ?? "/og-image.png", SITE.url).href;
 
-const fullTitle = title ? `${title}｜${SITE.name}` : `${SITE.name}｜${SITE.tagline}`;
+const isEn = lang === "en";
+const S = isEn ? { ...SITE, ...SITE_EN } : SITE;
+const sep = isEn ? " | " : "｜";
+const fullTitle = title ? `${title}${sep}${S.name}` : `${S.name}${sep}${S.tagline}`;
 const canonical = new URL(path, SITE.url).href;
+
+// hreflang：兩邊都有對應頁面才輸出，其他語言的讀者預設看英文版
+const altUrl = altPath ? new URL(altPath, SITE.url).href : undefined;
+const enUrl = isEn ? canonical : altUrl;
+const zhUrl = isEn ? altUrl : canonical;
+const switchHref = altPath ?? (isEn ? "/" : "/en/");
 
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: SITE.name,
-  url: SITE.url,
-  description: SITE.description,
-  inLanguage: SITE.locale,
+  name: S.name,
+  url: isEn ? new URL("/en/", SITE.url).href : SITE.url,
+  description: S.description,
+  inLanguage: S.locale,
   publisher: {
     "@type": "Organization",
     name: SITE.name,
@@ -41,7 +57,7 @@ const websiteSchema = {
 ---
 
 <!doctype html>
-<html lang={SITE.locale}>
+<html lang={S.locale}>
   <head>
     <script is:inline>
       (function(){try{var t=localStorage.getItem("theme");if(!t){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
@@ -51,22 +67,31 @@ const websiteSchema = {
       .brand-fox{width:38px;height:38px;display:block;flex:none}
       .brand-tag{margin-left:2px}
       @media(max-width:460px){.brand-fox{width:32px;height:32px}}
+      /* 手機寬度：多了語言切換後，隱藏「新手入門」（頁尾仍有）避免擠出畫面 */
+      @media(max-width:560px){.nav-start,.pill-x{display:none}.bar .brand-mark{font-size:18px;white-space:nowrap}.bar .promo-pill{white-space:nowrap;padding:8px 11px;font-size:12px;gap:4px}.bar nav{gap:8px !important}.bar-in{gap:8px}.bar .brand{gap:6px}}
     </style>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {altUrl && (
+      <>
+        <link rel="alternate" hreflang="zh-TW" href={zhUrl} />
+        <link rel="alternate" hreflang="en" href={enUrl} />
+        <link rel="alternate" hreflang="x-default" href={enUrl} />
+      </>
+    )}
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={S.name} href={isEn ? "/en/rss.xml" : "/rss.xml"} />
 
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content={SITE.name} />
-    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:site_name" content={S.name} />
+    <meta property="og:locale" content={isEn ? "en_US" : "zh_TW"} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
@@ -97,15 +122,16 @@ const websiteSchema = {
   <body>
     <header class="bar">
       <div class="wrap bar-in">
-        <a class="brand" href="/" aria-label={SITE.name}>
+        <a class="brand" href={isEn ? "/en/" : "/"} aria-label={S.name}>
           <img src="/fox-head.png" alt="" class="brand-fox" width="38" height="38" />
-          <span class="brand-mark">{SITE.name}</span>
-          <span class="brand-tag">{SITE.tagline}</span>
+          <span class="brand-mark">{S.name}</span>
+          <span class="brand-tag">{S.tagline}</span>
         </a>
         <nav style="display:flex;gap:14px;align-items:center">
-          <a href="/start/" style="font-size:13.5px;font-weight:600;color:var(--slate)">新手入門</a>
-          <button class="theme-btn" id="theme-toggle" aria-label="切換深淺色模式" title="切換深淺色模式">🌙</button>
-          <a class="promo-pill" href={SITE.youtube} target="_blank" rel="noopener noreferrer">▶ 看 YouTube 頻道</a>
+          {!isEn && <a class="nav-start" href="/start/" style="font-size:13.5px;font-weight:600;color:var(--slate)">新手入門</a>}
+          <a class="lang-switch" href={switchHref} hreflang={isEn ? "zh-TW" : "en"} lang={isEn ? "zh-TW" : "en"} style="font-size:13.5px;font-weight:600;color:var(--slate);white-space:nowrap">{isEn ? "中文" : "English"}</a>
+          <button class="theme-btn" id="theme-toggle" aria-label={isEn ? "Toggle dark mode" : "切換深淺色模式"} title={isEn ? "Toggle dark mode" : "切換深淺色模式"}>🌙</button>
+          <a class="promo-pill" href={SITE.youtube} target="_blank" rel="noopener noreferrer">▶ {!isEn && <span class="pill-x">看</span>} YouTube {!isEn && <span class="pill-x">頻道</span>}</a>
         </nav>
       </div>
     </header>
@@ -116,21 +142,36 @@ const websiteSchema = {
 
     <footer class="foot">
       <div class="wrap foot-in">
-        <span class="name">{SITE.name}</span>
+        <span class="name">{S.name}</span>
         <div class="links">
-          <a href="/">首頁</a>
-          <a href="/start/">新手入門</a>
-          <a href="/play/">小遊戲</a>
-          <a href="/about/">關於我們</a>
-          <a href="/author/">作者介紹</a>
-          <a href="/disclaimer/">免責聲明</a>
-          <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a href="/rss.xml">RSS</a>
+          {isEn ? (
+            <>
+              <a href="/en/">Home</a>
+              <a href="/en/disclaimer/">Disclaimer</a>
+              <a href="/">中文版</a>
+              <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a href="/en/rss.xml">RSS</a>
+            </>
+          ) : (
+            <>
+              <a href="/">首頁</a>
+              <a href="/start/">新手入門</a>
+              <a href="/play/">小遊戲</a>
+              <a href="/about/">關於我們</a>
+              <a href="/author/">作者介紹</a>
+              <a href="/disclaimer/">免責聲明</a>
+              <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a href="/rss.xml">RSS</a>
+              <a href="/en/">English</a>
+            </>
+          )}
         </div>
       </div>
       <div class="wrap" style="padding-bottom:22px">
         <p style="font-size:12px;color:#909aa8;line-height:1.7;margin:0">
-          利益揭露：本站文章含推薦連結，透過連結註冊本站可能獲得返佣，這不會增加你的成本，且不影響你獲得的優惠。加密貨幣為高風險資產，本站內容均非投資建議。
+          {isEn
+            ? "Disclosure: some articles contain referral links. If you sign up through one, this site may earn a commission at no extra cost to you. Crypto is high risk. Nothing here is investment, legal or tax advice."
+            : "利益揭露：本站文章含推薦連結，透過連結註冊本站可能獲得返佣，這不會增加你的成本，且不影響你獲得的優惠。加密貨幣為高風險資產，本站內容均非投資建議。"}
         </p>
       </div>
     </footer>

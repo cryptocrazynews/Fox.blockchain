@@ -93,13 +93,17 @@ const faqSchema =
       }
     : null;
 
+// 有對應的英文版就互相標 hreflang（英文文章 frontmatter 的 zh 欄位指向本文 id）
+const enPost = (await getCollection("en", ({ data: d }) => !d.draft)).find((p) => p.data.zh === entry.id);
+const enPath = enPost ? `/en/posts/${enPost.id}/` : undefined;
+
 // 其他文章（繼續閱讀）
 const others = (await getCollection("posts", ({ data: d }) => !d.draft))
   .filter((p) => p.id !== entry.id)
   .slice(0, 2);
 ---
 
-<Base title={data.title} description={data.excerpt} ogType="article" path={`/posts/${entry.id}/`} image={ogImage}>
+<Base title={data.title} description={data.excerpt} ogType="article" path={`/posts/${entry.id}/`} image={ogImage} altPath={enPath}>
   <article class="article">
     <div class="read">
       <a class="back" href="/">← 回到首頁</a>

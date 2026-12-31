@@ -31,4 +31,24 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { posts };
+// 英文文章：獨立一個 collection，中文列表、RSS、站內統計都不會混到英文
+const en = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/en" }),
+  schema: z.object({
+    title: z.string(),
+    category: z.string(),
+    excerpt: z.string(),
+    answer: z.string().optional(),
+    // 對應的中文文章 id（小寫檔名）。填了就會互相加 hreflang 與語言切換；內容不對等的文章不要填
+    zh: z.string().optional(),
+    // 目前只有 src/i18n/en.ts 裡 CTA_EN 列出的平台會顯示推薦卡片
+    platform: z.string().optional(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    draft: z.boolean().default(false),
+    cover: z.string().optional(),
+  }),
+});
+
+export const collections = { posts, en };

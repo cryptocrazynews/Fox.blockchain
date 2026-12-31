@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import rehypeExternalLinks from "rehype-external-links";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, parse } from "node:path";
 import { SITE, PLATFORMS } from "./src/config.ts";
 
@@ -20,6 +20,18 @@ for (const file of readdirSync(POSTS_DIR)) {
   lastmodBySlug[parse(file).name.toLowerCase()] = new Date(dates[dates.length - 1]).toISOString();
 }
 
+// 英文文章（src/content/en）的 lastmod，鍵值加上 en/ 前綴，避免和同名中文文章混在一起
+const EN_DIR = "./src/content/en";
+for (const file of existsSync(EN_DIR) ? readdirSync(EN_DIR) : []) {
+  if (!/\.md$/.test(file)) continue;
+  const fm = readFileSync(join(EN_DIR, file), "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? "";
+  const dates = ["updatedDate", "pubDate"]
+    .map((k) => fm.match(new RegExp(`^${k}:\\s*["']?(\\d{4}-\\d{2}-\\d{2})`, "m"))?.[1])
+    .filter(Boolean)
+    .sort();
+  if (dates.length) lastmodBySlug[`en/${parse(file).name.toLowerCase()}`] = new Date(dates[dates.length - 1]).toISOString();
+}
+
 // ── 推薦連結判斷：網址含 config.ts 裡任何一個推薦碼，或帶 ref / referrer 等參數 ──
 const AFFILIATE_CODES = PLATFORMS.map((p) => p.code).filter((c) => c && c.length >= 6);
 const isAffiliate = (href = "") =>
@@ -31,8 +43,8 @@ export default defineConfig({
   integrations: [
     sitemap({
       serialize(item) {
-        const m = decodeURI(new URL(item.url).pathname).match(/^\/posts\/([^/]+)\/?$/);
-        const lastmod = m && lastmodBySlug[m[1].toLowerCase()];
+        const m = decodeURI(new URL(item.url).pathname).match(/^\/(en\/)?posts\/([^/]+)\/?$/);
+        const lastmod = m && lastmodBySlug[(m[1] ?? "") + m[2].toLowerCase()];
         if (lastmod) item.lastmod = lastmod;
         return item;
       },
