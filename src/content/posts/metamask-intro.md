@@ -206,6 +206,8 @@ MetaMask 在 2026 年 12 月 11 日宣布，自家的 **Validator Staking 與 Po
 
 解除與領回都要付一般網路費。官方沒有說明停止原因；媒體把它和 2026 年 9 月 30 日的質押基礎設施事件連在一起報導（[crypto.news](https://crypto.news/metamask-staking-shutdown-ethereum-withdrawals/)）。小狐狸的建議是不要等到最後一週，現在就處理。之後想繼續質押 ETH，可以參考 [EtherFi 介紹](/posts/etherfi-intro/)，但任何質押都有智能合約風險。
 
+延伸閱讀：用 Lido 質押、stETH 解除要排多久，看 [Lido 是什麼？以太坊質押 stETH 教學 2027](/posts/lido-staking/)。
+
 ## MetaMask 防詐 6 條
 
 <img src="/metamask-intro/04-safety.png" alt="MetaMask 小狐狸錢包防詐 6 條：只從官方下載、助記詞不給任何人、看不懂的簽名不簽、定期撤銷授權、地址比對完整、大額放硬體錢包" loading="lazy" />
