@@ -101,6 +101,8 @@ faqs:
 
 第一次用 MAX 的人，入金額度可能比較低：[Grenade 整理](https://grenade.tw/blog/what-is-max-exchange/) 寫個人新戶單筆與單日上限 10 萬元，實際以 App 顯示為準。完全沒買過幣的，先看 [第一次買加密貨幣完整流程](/posts/2026-07-11-第一次買加密貨幣完整流程/)。
 
+延伸閱讀：[USDT 怎麼買？2027 台灣買泰達幣 4 種方式與成本比較](/posts/buy-usdt-taiwan/)
+
 ### 步驟 3：到幣安複製充值地址
 
 依 [幣安充值說明](https://www.binance.com/en/support/faq/how-to-deposit-crypto-to-binance-115003764971)：

@@ -178,7 +178,7 @@ MAX 依 [官方 API](https://max-api.maicoin.com/api/v3/currencies)，幣託依 
 幣託還有兩個 MAX 比不上的特色：
 
 - **全家點數換幣**：零成本體驗加密貨幣，很適合第一次接觸的人。
-- **美元直接換 USDT**：2026 年 10 月跟遠東商銀 Bankee 合作推出，10 到 12 月完成指定美元加值最高可拿 200 USDT（[動區](https://www.blocktempo.com/bitopro-far-eastern-bank-bankee-usd-deposit-usdt-direct-conversion/)），門檻與名額以官方活動頁為準。
+- **美元直接換 USDT**：2026 年 10 月跟遠東商銀 Bankee 合作推出（[動區](https://www.blocktempo.com/bitopro-far-eastern-bank-bankee-usd-deposit-usdt-direct-conversion/)），10 到 12 月完成指定美元加值最高 200 USDT 的活動已在 2026 年 12 月 31 日結束，之後的活動以官方公告為準。
 
 MAX 的特色則是 **有實體門市**（[MAX 2026 年公告](https://maicoin2.freshdesk.com/zh-TW/support/solutions/articles/32000036662) 仍有門市營運），遇到問題找得到人，另外還有借幣功能。借幣有清算風險，新手不要碰。
 
