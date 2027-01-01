@@ -6,6 +6,7 @@ answer: "凱基跟幣安合作是真的，但簽約的是凱基金控，不是�
 platform: "bitopro"
 author: "小狐狸"
 pubDate: 2026-12-25
+updatedDate: 2027-01-01
 glyph: "🤝"
 faqs:
   - q: "凱基銀行真的跟幣安合作了嗎？"
@@ -15,7 +16,7 @@ faqs:
   - q: "MOU 是什麼？簽了就一定會推出產品嗎？"
     a: "MOU 是合作備忘錄，通常用來表達合作意願與討論範圍，屬於初步階段。這次的新聞稿用的字眼是探索潛在合作機會，沒有公布產品、金額或時間表，所以不能當成產品已經確定會推出。"
   - q: "凱基跟幣安合作，代表幣安在台灣合法了嗎？"
-    a: "不代表。幣安目前不在金管會完成洗錢防制登記的 11 家業者名單內。《虛擬資產服務法》上路後，境外業者要在台灣營業，必須設立分支機構並取得金管會許可，跟金控簽備忘錄不能取代這道程序。"
+    a: "不代表。幣安目前不在金管會完成洗錢防制登記名單內。《虛擬資產服務法》上路後，境外業者要在台灣營業，必須設立分支機構並取得金管會許可，跟金控簽備忘錄不能取代這道程序。"
   - q: "凱基的 kTW50 代幣，台灣人買得到嗎？"
     a: "買不到。kTW50 是 DigiFT 在以太坊上發行的代幣，連結凱基台灣 TOP 50 ETF（009816），最低申購 1 萬美元，只開放新加坡法規定義的合格與機構投資人。台灣投資人想投資同一個標的，可以透過證券戶直接買 009816。"
   - q: "幣安用戶現在需要做什麼嗎？"
@@ -98,7 +99,7 @@ faqs:
 
 依 [經濟日報 2 月的報導](https://money.udn.com/money/story/5613/9311099)，首批合作的有 5 家平台：幣託、XREX、HOYA BIT、跨鏈科技，以及 ZONE Wallet。這些平台把部分虛擬資產轉存到凱基的冷錢包。
 
-這裡要提醒一件事：**有銀行合作，不等於平台不會出事。** 名單裡的 ZONE Wallet 已經從 12 月 14 日起[暫停營業](https://miner.tw/taiwan-registered-crypto-exchange-list/)。銀行保管的只是一部分資產，平台本身的經營風險還是存在。看到「幣安跟凱基合作」時，也請用同一個標準看待。
+這裡要提醒一件事：**有銀行合作，不等於平台不會出事。** 這 5 家裡已經有 2 家退場：ZONE Wallet 從 12 月 14 日起暫停營業，跨鏈科技在 12 月 28 日被金管會廢止洗錢防制登記（[中央社](https://www.cna.com.tw/news/afe/202612280262.aspx)）。銀行保管的只是一部分資產，平台本身的經營風險還是存在。看到「幣安跟凱基合作」時，也請用同一個標準看待。
 
 ### kTW50 是這次合作最好的參考案例
 
@@ -117,7 +118,7 @@ faqs:
 
 目前沒有任何公告說可以。這件事要成真，至少要跨過兩關。
 
-**第一關是法規。** 幣安不在金管會的 [洗錢防制登記名單](https://miner.tw/taiwan-registered-crypto-exchange-list/) 內，這份名單截至 12 月 14 日的更新共有 11 家。台灣的 VASP 公會也在 8 月把幣安 [列入警示名單](https://www.blocktempo.com/binance-taiwan-vasp-association-warning-list-aml-registration/)。
+**第一關是法規。** 幣安不在金管會的 [洗錢防制登記名單](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0,8) 內，這份名單在 12 月 28 日更新後共有 10 家。台灣的 VASP 公會也在 8 月把幣安 [列入警示名單](https://www.blocktempo.com/binance-taiwan-vasp-association-warning-list-aml-registration/)。
 
 《虛擬資產服務法》預計 2027 年第一季施行。依 [加密城市的整理](https://www.cryptocity.tw/project/virtual-asset-service-act/offshore-crypto-exchange-taiwan-legal)，境外業者要服務台灣人，必須在台灣設立分支機構並取得許可，沒有許可就不能在境內招攬。同一份整理也提到，專法規範的是業者，沒有處罰使用者的規定。
 

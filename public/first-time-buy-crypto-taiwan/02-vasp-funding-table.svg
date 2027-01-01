@@ -1,8 +1,8 @@
 <svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
   <rect width="1200" height="675" fill="#fbf6f0"/>
   <rect x="0" y="0" width="1200" height="10" fill="#e8722a"/>
-  <text x="60" y="76" font-size="42" font-weight="700" fill="#2b2320">台灣 8 家合規交易所．台幣入金一覽</text>
-  <text x="60" y="116" font-size="22" fill="#8a7a6d">皆已完成金管會洗錢防制登記，各自合作銀行不同</text>
+  <text x="60" y="76" font-size="42" font-weight="700" fill="#2b2320">台灣合規交易所．台幣入金一覽</text>
+  <text x="60" y="116" font-size="22" fill="#8a7a6d">2026/12/28 名單共 10 家，其中 ZONE Wallet 已暫停營業，請勿開戶</text>
 
   <!-- Header row -->
   <rect x="60" y="150" width="1080" height="56" fill="#e8722a"/>
@@ -38,7 +38,7 @@
     <text x="840" y="448" fill="#8a7a6d">偏跨境支付導向</text>
 
     <rect x="60" y="466" width="1080" height="52" fill="#fdf0e4"/>
-    <text x="90" y="500" font-weight="700" font-size="20">KryptoGO・拓荒數碼・Chainss</text>
+    <text x="90" y="500" font-weight="700" font-size="20">KryptoGO・TSG EX・BitstreetX</text>
     <text x="490" y="500" fill="#5a4d43" font-size="20">同為合規登記業者</text>
     <text x="840" y="500" fill="#8a7a6d">下載前先認明官方名單</text>
   </g>

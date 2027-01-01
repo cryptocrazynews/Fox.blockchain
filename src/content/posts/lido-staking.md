@@ -100,7 +100,7 @@ Lido 估計，如果這些驗證者一直離線到移轉完成，罰款加上少
 
 Lido 不收台幣，要先有 ETH。MAX 有 ETH/TWD 交易對，12 月 31 日 08:02 成交價 52,769.7 元。
 
-在 MAX 註冊時填推薦碼 **35d1aa4c**（[MAX 註冊連結](https://max.maicoin.com/?r=35d1aa4c)），註冊後六個月內交易手續費 8 折。為什麼用它：台幣直接買 ETH，不用先換 USDT；而且 MAX 營運公司現代財富科技在金管會 12 月 28 日更新後剩下的 9 家洗錢防制登記業者名單內（[工商時報](https://www.ctee.com.tw/news/20261229700084-439901)）。推薦碼細節看 [MAX 推薦碼](/posts/max-referral-code/)，費率看 [MAX 手續費全攻略](/posts/max-fees/)。
+在 MAX 註冊時填推薦碼 **35d1aa4c**（[MAX 註冊連結](https://max.maicoin.com/?r=35d1aa4c)），註冊後六個月內交易手續費 8 折。為什麼用它：台幣直接買 ETH，不用先換 USDT；而且 MAX 營運公司現代財富科技在金管會 12 月 28 日更新的洗錢防制登記名單內，名單共 10 家，其中 1 家已暫停營業（[中央社](https://www.cna.com.tw/news/afe/202612280262.aspx)）。推薦碼細節看 [MAX 推薦碼](/posts/max-referral-code/)，費率看 [MAX 手續費全攻略](/posts/max-fees/)。
 
 買 1 顆 ETH，吃單 0.16% 推薦碼 8 折後手續費約 67.5 元，再開 MAX Token 折抵約 47.3 元。
 
