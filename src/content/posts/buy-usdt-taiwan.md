@@ -202,6 +202,8 @@ USDT 同時跑在很多條鏈上，提領時要選鏈，**收款方支援哪條�
 
 USDT 放在交易所不會生利息，價格跟著美元走，所以它也有匯率風險：新台幣升值，你的 U 換回台幣就變少。USDT 本身的風險（Tether 儲備、凍結權）我在 [USDT 是什麼](/posts/what-is-usdt/) 與 [穩定幣 5 項安全自查](/posts/usd1-stablecoin/) 寫過。
 
+延伸閱讀：想把 USDC 直接拿去刷卡，看 [EtherFi 是什麼？2027 以太坊質押、Cash 卡與推薦碼](/posts/etherfi-intro/)。
+
 ### 換回台幣
 
 在同一家交易所把 USDT 賣成台幣，再出金到綁定的銀行帳戶。MAX 每筆 30 元、綁 Bankee 免費，幣託每筆 30 元。
