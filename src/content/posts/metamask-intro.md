@@ -221,6 +221,8 @@ MetaMask 在 2026 年 12 月 11 日宣布，自家的 **Validator Staking 與 Po
 
 更多手法與被騙後的止損步驟，看 [虛擬貨幣詐騙 2026 總整理](/posts/crypto-scam-taiwan/)。
 
+延伸閱讀：跨鏈服務 Relay 1 月 1 日出事，用過的人該不該撤銷授權，看 [Relay 被駭事件整理](/posts/relay-hack/)。
+
 ## 小狐狸的建議
 
 1. **先在台灣交易所買幣再轉進來**：MAX 推薦碼 **35d1aa4c**（[註冊連結](https://max.maicoin.com/?r=35d1aa4c)），USDT 走 Arbitrum 提領 0.11 USDT，順便提一點 ETH 當 gas。
